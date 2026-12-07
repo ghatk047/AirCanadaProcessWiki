@@ -1,10 +1,10 @@
 # -*- coding: utf-8 -*-
-"""Pilot batch: six processes spanning domains, each anchored on a real Air Canada pain point."""
+"""Pilot batch: six processes spanning domains, each anchored on a real Alpha Air pain point."""
 from content_lib import P, S
 
 # ────────────────────────────────────────────────────────────────────────────
 P("AC-CX-CR-02",
-  desc="Air Canada determines whether a disrupted passenger is owed compensation under the Air Passenger "
+  desc="Alpha Air determines whether a disrupted passenger is owed compensation under the Air Passenger "
        "Protection Regulations, based on the disruption reason code, the length of delay at arrival and the "
        "carrier size band. The determination is assembled by hand from the PNR, the operational record and "
        "the flight's coded delay reason, then keyed into the Salesforce case as a reasoned decision.",
@@ -14,7 +14,7 @@ P("AC-CX-CR-02",
       "refusal issued to the passenger, and an evidence trail capable of surviving CTA review.",
   note="This is the highest-exposure customer process in the estate. The CTA complaint backlog runs to roughly "
        "92,500 files, the Agency issued a CA$426,000 administrative monetary penalty in March 2026 for 71 "
-       "violations of APPR section 18(1.1), and Air Canada opened a third-party arbitration pilot covering an "
+       "violations of APPR section 18(1.1), and Alpha Air opened a third-party arbitration pilot covering an "
        "initial 500 cases. Entitlement is calculated manually from the PNR plus the disruption reason and then "
        "re-keyed into the case tool. That re-key is the single most defensible automation target in the "
        "customer estate, provided the adjudicator remains the decision-maker of record.",
@@ -87,11 +87,11 @@ P("AC-CX-CR-02",
     "into a regulated determination",
     "English and French parity failures on issued reasons creating a separate Official Languages exposure",
   ],
-  extra_systems=["Amazon Connect", "aircanada.com"])
+  extra_systems=["Amazon Connect", "alpha.example"])
 
 # ────────────────────────────────────────────────────────────────────────────
 P("AC-FO-OC-05",
-  desc="During irregular operations, disruption data for Air Canada Express flights operated by Jazz Aviation "
+  desc="During irregular operations, disruption data for Alpha Air Express flights operated by Alpha Regional "
        "and PAL Airlines must be reconciled into the mainline operational picture at the Toronto operations "
        "centre. The operators run their own crew, ops-control and maintenance systems, so the reconciliation "
        "happens at a seam rather than inside a shared system of record.",
@@ -99,7 +99,7 @@ P("AC-FO-OC-05",
        "capacity from an Express operator.",
   out="A single reconciled operational picture covering mainline and Express flights, with consistent delay "
       "reason codes, passenger disposition and a recovery plan the operator has accepted.",
-  note="This is the highest-value integration seam in the Air Canada estate. Jazz and PAL fly Air Canada "
+  note="This is the highest-value integration seam in the Alpha Air estate. Alpha Regional and PAL fly Alpha Air "
        "Express under capacity purchase agreements on their own systems, and disruption data crosses the "
        "boundary today by spreadsheet, email and phone. The seam matters twice over: it delays recovery, and "
        "because APPR entitlement depends on the disruption reason code, an inconsistent code at the seam "
@@ -110,11 +110,11 @@ P("AC-FO-OC-05",
       "Flight watch alert or operator notification","Logged irregularity against the Express leg",
       "Irregularity detected within 5 minutes of the operator event","N","N",
       "Mainline flight watch does not receive Express operator telemetry in real time"),
-    S("1.2","Contact operator operations control","Operations Control Duty Manager","Jazz and PAL Operator Interface",
+    S("1.2","Contact operator operations control","Operations Control Duty Manager","Alpha Regional and PAL Operator Interface",
       "Flight identifier and observed status","Verbal confirmation of operator status and cause",
       "Operator contact established within 10 minutes","N","N",
       "First contact is by telephone because there is no shared operational channel"),
-    S("1.3","Capture operator disruption reason","Operations Control Analyst","Jazz and PAL Operator Interface",
+    S("1.3","Capture operator disruption reason","Operations Control Analyst","Alpha Regional and PAL Operator Interface",
       "Operator delay narrative","Disruption reason recorded against the mainline leg",
       "Reason captured for 100 percent of Express irregularities","N","N",
       "Operator reason taxonomies do not map cleanly to the mainline code set"),
@@ -130,7 +130,7 @@ P("AC-FO-OC-05",
       "Impact assessment and available capacity","Selected recovery option",
       "Recovery decision within 30 minutes of irregularity","Y","N",
       "Recovery options spanning mainline and Express cannot be optimised in one system"),
-    S("2.3","Confirm operator crew and aircraft availability","Operations Control Analyst","Jazz and PAL Operator Interface",
+    S("2.3","Confirm operator crew and aircraft availability","Operations Control Analyst","Alpha Regional and PAL Operator Interface",
       "Proposed recovery plan","Operator confirmation of crew legality and tail availability",
       "Operator confirmation within 20 minutes of request","N","N",
       "Operator crew legality is invisible to mainline and must be asked for every time"),
@@ -142,7 +142,7 @@ P("AC-FO-OC-05",
       "Confirmed recovery plan","Reissued itineraries for affected passengers",
       "Reaccommodation completed for 95 percent of passengers within 60 minutes","N","N",
       "Passenger recovery covers the mainline leg cleanly but handles the operator leg inconsistently"),
-    S("3.2","Notify passengers and stations","Customer Communications Analyst","Air Canada Mobile App",
+    S("3.2","Notify passengers and stations","Customer Communications Analyst","Alpha Air Mobile App",
       "Confirmed disposition","Bilingual passenger notification and station brief",
       "Notification issued within 30 minutes of the recovery decision","N","N",
       "Notification content is assembled manually and must be produced in English and French"),
@@ -174,17 +174,17 @@ P("AC-FO-OC-05",
 
 # ────────────────────────────────────────────────────────────────────────────
 P("AC-IT-AI-03",
-  desc="Every customer-facing or decision-supporting model at Air Canada is put through a governance gate that "
+  desc="Every customer-facing or decision-supporting model at Alpha Air is put through a governance gate that "
        "fixes where a human makes the decision, what sources the model may ground on, and how failures escalate. "
        "The control design is a condition of deployment, not a post-launch review.",
   trig="An AI use case passes value assessment and requests deployment approval, or an existing model is "
        "materially retrained or its scope extended.",
   out="An approved control design naming the human decision point, the permitted grounding sources, the "
       "escalation path and the accountable owner, recorded before the model reaches a customer.",
-  note="This process exists because of Moffatt v. Air Canada, 2024 BCCRT 149. The tribunal held Air Canada "
+  note="This process exists because of Moffatt v. Alpha Air, 2024 BCCRT 149. The tribunal held Alpha Air "
        "liable for negligent misrepresentation after its website assistant gave incorrect bereavement-fare "
        "guidance, and expressly rejected the argument that the chatbot was a separate legal entity. The bot "
-       "was withdrawn around April 2024. The operative lesson is that Air Canada owns everything its automation "
+       "was withdrawn around April 2024. The operative lesson is that Alpha Air owns everything its automation "
        "says, so a defined human-in-loop point, restricted grounding, a logged escalation path and named "
        "ownership are hard requirements on any customer-facing agent rather than design options.",
   phases=["Control design", "Assurance and approval", "Production monitoring and review"],
@@ -253,18 +253,18 @@ P("AC-IT-AI-03",
     "Languages exposure alongside the accuracy exposure",
     "Absent response-to-case traceability preventing defence of a specific interaction under challenge",
   ],
-  extra_systems=["Air Canada Virtual Assistant", "Salesforce Service Cloud"])
+  extra_systems=["Alpha Air Virtual Assistant", "Salesforce Service Cloud"])
 
 # ────────────────────────────────────────────────────────────────────────────
 P("AC-CG-CP-04",
-  desc="Air Canada Cargo is migrating onto CHAMP Cargospot neo across booking, handling, mobile and revenue "
+  desc="Alpha Air Cargo is migrating onto CHAMP Cargospot neo across booking, handling, mobile and revenue "
        "accounting. Cutover control governs how each station and capability moves, how the interim double-entry "
        "period is managed, and how the migration is reversed if a wave fails.",
   trig="A migration wave reaches its go or no-go decision gate, or a defect in a migrated station forces a "
        "rollback assessment.",
   out="A station or capability operating on Cargospot neo with reconciled shipment and revenue data, or a "
       "controlled rollback to the legacy platform with no lost consignments.",
-  note="Air Canada Cargo selected CHAMP Cargospot neo in 2026, covering Cargospot neo Airline, Handling, "
+  note="Alpha Air Cargo selected CHAMP Cargospot neo in 2026, covering Cargospot neo Airline, Handling, "
        "Mobile and Revenue Accounting. The commercially important detail is that the migration is in flight "
        "right now, which means an interim period where consignment data is entered twice, once in the legacy "
        "platform and once in Cargospot. That double entry is a live re-key risk with direct revenue-accounting "
@@ -338,7 +338,7 @@ P("AC-CG-CP-04",
 
 # ────────────────────────────────────────────────────────────────────────────
 P("AC-MR-LM-01",
-  desc="Air Canada Technical Services raises, plans and closes line maintenance work orders in TRAX against "
+  desc="Alpha Air Technical Services raises, plans and closes line maintenance work orders in TRAX against "
        "aircraft on turnaround at the hubs and line stations. The process covers scheduled transit tasks and "
        "unscheduled defects arising from the technical log, and it governs the release of the aircraft back to "
        "service.",
@@ -346,7 +346,7 @@ P("AC-MR-LM-01",
        "technical log on arrival.",
   out="A closed work order with certified task completion, parts and labour recorded against the tail, and the "
       "aircraft released to service or deferred under the minimum equipment list.",
-  note="Air Canada's maintenance and engineering core is TRAX. The recurring operational constraint is at the "
+  note="Alpha Air's maintenance and engineering core is TRAX. The recurring operational constraint is at the "
        "aircraft rather than in the system of record: technicians work a turnaround against a short ground time, "
        "and the more the work order requires a return to a terminal to transact, the more that ground time is "
        "consumed. TRAX eMobility exists to close that gap. The maintenance opportunity itself is set upstream in "
@@ -422,25 +422,25 @@ P("AC-MR-LM-01",
 
 # ────────────────────────────────────────────────────────────────────────────
 P("AC-AP-PA-01",
-  desc="Aeroplan points earned on co-branded credit cards issued by TD, CIBC and American Express are received, "
+  desc="Alpha Rewards points earned on co-branded credit cards issued by TD, CIBC and Alpha Card are received, "
        "validated and posted to the member's points ledger. The process governs the accrual file exchange, the "
        "posting itself, and the financial settlement of the points the issuer has purchased.",
   trig="A co-brand issuer transmits a scheduled accrual file, or a member disputes a missing or incorrect "
        "card-earned accrual.",
   out="Points posted to the correct member account within the service window, with a matched settlement "
       "position against the issuer and a reconciled points liability.",
-  note="Aeroplan was reacquired from Aimia and relaunched in November 2020 as an in-house platform, with member "
+  note="Alpha Rewards was reacquired from Aimia and relaunched in November 2020 as an in-house platform, with member "
        "identity consolidated onto SAP Customer Data Cloud. Co-brand accrual is the commercial engine of the "
        "programme: the issuers buy points, and the points liability that results is a material balance-sheet "
        "item rather than a marketing metric. Posting latency is the most visible failure to the member, and "
        "identity mismatch is the most common cause of it.",
   phases=["File receipt and validation", "Posting and exception handling", "Settlement and liability reconciliation"],
   steps=[
-    S("1.1","Receive issuer accrual file","Loyalty Operations Analyst","Aeroplan Partner Interfaces",
-      "Scheduled accrual file from TD, CIBC or Amex","Received file logged with control totals",
+    S("1.1","Receive issuer accrual file","Loyalty Operations Analyst","Alpha Rewards Partner Interfaces",
+      "Scheduled accrual file from TD, CIBC or Alpha Card","Received file logged with control totals",
       "Files received on schedule at 99.5 percent","N","N",
       "Each issuer sends a different format on a different schedule"),
-    S("1.2","Validate file structure and control totals","Loyalty Operations Analyst","Aeroplan Partner Interfaces",
+    S("1.2","Validate file structure and control totals","Loyalty Operations Analyst","Alpha Rewards Partner Interfaces",
       "Raw accrual file","Validated file or rejection notice to the issuer",
       "Structural validation completed within 1 hour of receipt","Y","N",
       "A late-arriving file silently pushes the whole posting window"),
@@ -448,31 +448,31 @@ P("AC-AP-PA-01",
       "Member identifiers in the accrual record","Matched member account or unmatched exception",
       "First-pass identity match above 98 percent","Y","N",
       "Identity mismatch is the single largest cause of accrual exceptions and member complaints"),
-    S("1.4","Screen for duplicate and out-of-period records","Loyalty Operations Analyst","Aeroplan Platform",
+    S("1.4","Screen for duplicate and out-of-period records","Loyalty Operations Analyst","Alpha Rewards Platform",
       "Validated accrual records","Deduplicated accrual set",
       "Duplicate posting rate below 0.05 percent","N","N",
       "Issuer re-sends after a failed run are not always flagged as replacements"),
-    S("2.1","Calculate points from qualifying spend","Loyalty Operations Analyst","Aeroplan Platform",
+    S("2.1","Calculate points from qualifying spend","Loyalty Operations Analyst","Alpha Rewards Platform",
       "Qualifying transaction amounts and card product","Calculated points per member record",
       "Calculation variance against the issuer statement below 0.1 percent","N","N",
       "Promotional multiplier rules are configured per campaign and are easy to misapply"),
-    S("2.2","Post points to the member ledger","Loyalty Operations Analyst","Aeroplan Platform",
+    S("2.2","Post points to the member ledger","Loyalty Operations Analyst","Alpha Rewards Platform",
       "Calculated accrual records","Points posted and visible to the member",
       "Points posted and visible within 48 hours of file receipt","N","N",
       "Posting runs are batch, so a member who transacts just after a run waits a full cycle"),
-    S("2.3","Route unmatched records to exception handling","Loyalty Operations Analyst","Aeroplan Platform",
+    S("2.3","Route unmatched records to exception handling","Loyalty Operations Analyst","Alpha Rewards Platform",
       "Unmatched accrual records","Exception queue with an assigned owner",
       "Exception queue cleared within 5 business days","N","Y",
       "Exception volume is driven by upstream identity quality that this process cannot fix"),
-    S("2.4","Update member-visible activity and notify","Loyalty Operations Analyst","Air Canada Mobile App",
+    S("2.4","Update member-visible activity and notify","Loyalty Operations Analyst","Alpha Air Mobile App",
       "Posted accrual","Member activity statement updated",
       "Member activity reflects posting within 1 hour of ledger update","N","N",
       "Members see the card statement before the points, which drives avoidable contact volume"),
-    S("2.5","Investigate member accrual dispute","Aeroplan Member Services Agent","Aeroplan Platform",
+    S("2.5","Investigate member accrual dispute","Alpha Rewards Member Services Agent","Alpha Rewards Platform",
       "Member claim of missing or incorrect points","Resolved dispute with a points adjustment or explanation",
       "Disputes resolved within 10 business days at 95 percent","N","N",
       "Agents cannot see the issuer file that should have carried the transaction"),
-    S("3.1","Reconcile posted points to the issuer statement","Loyalty Finance Analyst","Aeroplan Partner Interfaces",
+    S("3.1","Reconcile posted points to the issuer statement","Loyalty Finance Analyst","Alpha Rewards Partner Interfaces",
       "Posted accrual totals and issuer statement","Reconciliation with a variance report",
       "Reconciliation variance below 0.1 percent per issuer per period","Y","N",
       "Reconciliation spans the loyalty ledger and the finance ledger with no shared key"),

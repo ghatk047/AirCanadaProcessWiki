@@ -18,7 +18,7 @@ import ac_systems
 
 BUILD_DATE = datetime.date.today().isoformat()
 
-# Lane colours: Air Canada red family plus neutral supports.
+# Lane colours: Alpha Air red family plus neutral supports.
 LANE_COLORS = ["#D2001F", "#1A1A1A", "#C9963E", "#6B6B6B", "#A8001A",
                "#2D2D2D", "#8A5A1E", "#4A4A4A", "#E04A60", "#5A5A5A"]
 

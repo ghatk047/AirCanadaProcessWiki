@@ -1,5 +1,5 @@
 /* ============================================================
-   Air Canada Process Wiki - client behaviour
+   Alpha Air Process Wiki - client behaviour
    Single clean implementation. Every page sets window.AC_ROOT
    (relative prefix to the site root) before loading this file.
    ============================================================ */

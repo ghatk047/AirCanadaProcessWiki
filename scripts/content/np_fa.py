@@ -9,7 +9,7 @@ P("AC-NP-FA-01",
        "available type mix mid-cycle.",
   out="A leg-by-leg fleet assignment that maximises contribution within the available fleet, feasible for "
       "rotation building.",
-  note="Air Canada is mid-renewal across 777, 787, 737 MAX, A220, A319, A320 and A321, so the assignable "
+  note="Alpha Air is mid-renewal across 777, 787, 737 MAX, A220, A319, A320 and A321, so the assignable "
        "fleet itself moves between seasons. Assignment has to optimise against a target that is not fixed.",
   phases=["Demand and fleet input", "Assignment optimisation", "Feasibility and commitment"],
   steps=[
@@ -249,7 +249,7 @@ P("AC-NP-FA-05",
          "Unit cost comparison at typical load factor masking a poor shoulder-season result"])
 
 P("AC-NP-FA-06",
-  desc="Express operator capacity purchased from Jazz Aviation and PAL Airlines is allocated across regional "
+  desc="Express operator capacity purchased from Alpha Regional and PAL Airlines is allocated across regional "
        "routes within the contracted capacity purchase agreement limits.",
   trig="Seasonal schedule build reaches Express allocation, or a change in regional demand requires "
        "reallocation within the contract.",
@@ -265,7 +265,7 @@ P("AC-NP-FA-06",
       "Demand reviewed at the start of the allocation cycle","N","N",
       "Regional demand data is thinner than mainline and harder to forecast confidently"),
     S("1.2","Confirm capacity purchase agreement limits","Fleet Planner","Lufthansa Systems NetLine",
-      "Jazz and PAL contracted capacity","Confirmed contract limits by operator",
+      "Alpha Regional and PAL contracted capacity","Confirmed contract limits by operator",
       "Limits confirmed before allocation begins at 100 percent","N","N",
       "Contract limits and actual operator fleet availability are not always the same number"),
     S("2.1","Allocate routes within contracted limits","Fleet Planner","Lufthansa Systems NetLine",
@@ -293,10 +293,10 @@ P("AC-NP-FA-06",
          "Operator scheduling constraints conflicting with the mainline connecting bank window",
          "Contract limits and actual operator fleet availability diverging without notice",
          "Late regional demand shifts unable to be absorbed once allocation is committed"],
-  extra_systems=["Jazz and PAL Operator Interface"])
+  extra_systems=["Alpha Regional and PAL Operator Interface"])
 
 P("AC-NP-FA-07",
-  desc="Air Canada's multi-year fleet renewal programme, spanning 777, 787, 737 MAX, A220 and A320 family "
+  desc="Alpha Air's multi-year fleet renewal programme, spanning 777, 787, 737 MAX, A220 and A320 family "
        "deliveries and retirements, is translated into its schedule and network planning impact each season.",
   trig="A fleet delivery or retirement date is confirmed or changes, or the annual renewal programme review "
        "updates the multi-year plan.",
@@ -309,7 +309,7 @@ P("AC-NP-FA-07",
     S("1.1","Track delivery and retirement schedule","Fleet Planner","NetLine/Plan",
       "Manufacturer delivery position and retirement plan","Current delivery and retirement schedule",
       "Schedule refreshed monthly at 100 percent","N","N",
-      "Manufacturer delivery slippage is communicated on the manufacturer's cycle, not Air Canada's"),
+      "Manufacturer delivery slippage is communicated on the manufacturer's cycle, not Alpha Air's"),
     S("1.2","Assess network capacity impact of timing changes","Network Planning Analyst","NetLine/Plan",
       "Updated delivery schedule","Capacity impact assessment by season",
       "Impact assessed within 5 business days of a confirmed change","N","N",
@@ -342,7 +342,7 @@ P("AC-NP-FA-07",
   extra_systems=["TRAX"])
 
 P("AC-NP-FA-08",
-  desc="Air Canada Jetz and other charter or premium sub-fleet capacity is scheduled separately from the "
+  desc="Alpha Air Jetz and other charter or premium sub-fleet capacity is scheduled separately from the "
        "core mainline assignment process, against irregular and event-driven demand.",
   trig="A charter request is received, or a premium sub-fleet block is requested for a specific event or "
        "season.",

@@ -46,7 +46,7 @@ P("AC-CG-CS-02",
   out="Complete, accurate customs declarations filed and cleared, allowing the shipment to proceed through "
       "customs without delay.",
   note="Customs declaration accuracy has consequences beyond a single shipment delay, since a pattern of "
-      "declaration errors can trigger heightened scrutiny of Air Canada Cargo's future shipments by the "
+      "declaration errors can trigger heightened scrutiny of Alpha Air Cargo's future shipments by the "
       "relevant customs authority.",
   phases=["Declaration preparation", "Filing", "Clearance confirmation"],
   steps=[
@@ -61,7 +61,7 @@ P("AC-CG-CS-02",
     S("2.2","Respond to a customs query or inspection hold","Cargo Compliance Agent","CHAMP Cargospot neo",
       "Flagged declaration","Resolved query or hold",
       "Resolved within the customs authority's response window at 90 percent","N","Y",
-      "A pattern of declaration errors can trigger heightened scrutiny of future Air Canada Cargo shipments"),
+      "A pattern of declaration errors can trigger heightened scrutiny of future Alpha Air Cargo shipments"),
     S("3.1","Confirm customs clearance","Cargo Compliance Agent","CHAMP Cargospot neo",
       "Resolved declaration","Confirmed clearance",
       "Confirmed before the shipment proceeds at 100 percent","N","N",
@@ -71,7 +71,7 @@ P("AC-CG-CS-02",
         "Filed within the required timeframe at 100 percent",
         "Resolved within the customs authority's response window at 90 percent",
         "Declaration error rate below target across all customs authorities"],
-  risks=["A pattern of declaration errors triggering heightened scrutiny of future Air Canada Cargo shipments",
+  risks=["A pattern of declaration errors triggering heightened scrutiny of future Alpha Air Cargo shipments",
          "Commodity classification for customs purposes requiring specific expertise that varies by product category",
          "Filing requirements and formats differing meaningfully by origin and destination customs authority",
          "A shipment proceeding without confirmed clearance risking a customs violation at the destination"])
@@ -302,12 +302,12 @@ P("AC-CG-CP-03",
 
 P("AC-CG-CP-05",
   desc="Cargo partner and general sales agent performance is reviewed against commercial targets, covering "
-       "the network of agents selling Air Canada Cargo capacity on commission.",
+       "the network of agents selling Alpha Air Cargo capacity on commission.",
   trig="The recurring cargo partner performance review cycle runs, or a partner underperformance pattern is "
        "identified.",
   out="Partner and GSA performance assessed against commercial targets, with underperformance addressed "
       "and strong performers recognised for continued or expanded relationship.",
-  note="General sales agents extend Air Canada Cargo's commercial reach into markets a direct sales team "
+  note="General sales agents extend Alpha Air Cargo's commercial reach into markets a direct sales team "
       "cannot economically cover, which makes partner performance management a genuine extension of the "
       "cargo sales function rather than a separate contract administration exercise.",
   phases=["Performance data compilation", "Target assessment", "Relationship action"],

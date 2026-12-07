@@ -158,7 +158,7 @@ P("AC-CG-BK-05",
   out="A negotiated agreement with committed capacity terms, managed against actual utilisation through the "
       "agreement period.",
   note="A block space commitment trades pricing certainty for the customer against a capacity commitment "
-      "for Air Canada Cargo that has to be honoured even if spot market rates move more favourably during "
+      "for Alpha Air Cargo that has to be honoured even if spot market rates move more favourably during "
       "the agreement period.",
   phases=["Agreement negotiation", "Capacity commitment", "Utilisation management"],
   steps=[
@@ -325,7 +325,7 @@ P("AC-CG-GH-04",
     S("3.1","Confirm handoff to connecting flight or interline partner","Cargo Warehouse Agent","Cargospot neo Handling",
       "Physically transferred cargo","Confirmed handoff",
       "Confirmed before the connecting flight or partner's cutoff at 90 percent","N","N",
-      "An interline partner handoff depends on their own systems and processes outside Air Canada's direct control"),
+      "An interline partner handoff depends on their own systems and processes outside Alpha Air's direct control"),
   ],
   kpis=["Identified within 30 minutes of arrival at 95 percent",
         "Verified for 100 percent of transfers before physical movement at 100 percent",
@@ -333,7 +333,7 @@ P("AC-CG-GH-04",
         "Confirmed before the connecting flight or partner's cutoff at 90 percent"],
   risks=["Documentation, including customs status, needing to move correctly alongside the physical shipment",
          "A short connect time leaving little margin for any documentation or physical handling delay",
-         "An interline partner handoff depending on their own systems and processes outside Air Canada's control",
+         "An interline partner handoff depending on their own systems and processes outside Alpha Air's control",
          "Identification speed on arrival directly consuming the connect time available for the transfer"])
 
 P("AC-CG-GH-05",

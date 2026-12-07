@@ -1,0 +1,467 @@
+<!DOCTYPE html>
+<html lang="en" data-theme="light">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>AC-CG-CP-02 Cargo Yield and Capacity Utilisation Review &middot; Alpha Air Process Wiki</title>
+<meta name="description" content="Alpha Air business process and systems reference. AC-CG-CP-02 Cargo Yield and Capacity Utilisation Review.">
+<link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'><text y='.9em' font-size='90'>&#127809;</text></svg>">
+<link rel="stylesheet" href="../../../assets/css/wiki.css">
+<script>window.AC_ROOT="../../../";window.AC_NAV={prev:"../../../alpha-air-cargo/cargo-revenue-performance/ac-cg-cp-01/",next:"../../../alpha-air-cargo/cargo-revenue-performance/ac-cg-cp-03/"};
+(function(){try{var t=localStorage.getItem('ac-theme');
+if(!t)t=matchMedia('(prefers-color-scheme: dark)').matches?'dark':'light';
+document.documentElement.setAttribute('data-theme',t);}catch(e){}})();</script>
+</head>
+<body>
+<div id="progress-bar"></div>
+<header class="topbar">
+  <button class="tb-btn" id="mob-menu" style="display:none" aria-label="Menu">&#9776;</button>
+  <a class="brand" href="../../../index.html"><span class="leaf">&#127809;</span>
+    <span><span class="ac">Alpha Air</span> Process Wiki</span></a>
+  <span class="badge-alpha-rewards">Alpha Rewards</span>
+  <div class="spacer"></div>
+  <div class="tb-search">
+    <input id="search-input" type="search" placeholder="Search processes, steps, systems&hellip;"
+           autocomplete="off" spellcheck="false" aria-label="Search">
+    <span class="kbd">/</span>
+  </div>
+  <button class="tb-btn" id="theme-btn" aria-label="Toggle theme">&#127769; <span class="lbl">Dark</span></button>
+  <a class="tb-btn" href="../../../ea-diagrams/">&#128506; <span class="lbl">EA</span></a>
+</header>
+<div id="search-results"></div>
+<aside class="sidebar" id="sidebar">
+<div class="sb-head">
+<button class="sb-toggle" id="sb-toggle" title="Toggle sidebar  [" aria-label="Toggle sidebar">&#9776;</button>
+<span class="sb-title">Process Domains</span>
+</div>
+<nav>
+<div class="l1-block"><a class="l1-link" href="../../../network-planning-scheduling/"><span class="ic">🗺</span><span class="sb-label">Network Planning &amp; Scheduling</span><span class="cnt">30</span></a>
+<div class="l2-block">
+<a class="l2-link" href="../../../network-planning-scheduling/schedule-planning-design/">Schedule Planning &amp; Design</a>
+<a class="l2-link" href="../../../network-planning-scheduling/fleet-assignment-rotation/">Fleet Assignment &amp; Rotation</a>
+<a class="l2-link" href="../../../network-planning-scheduling/slots-alliance-codeshare/">Slots, Alliance &amp; Codeshare</a>
+<a class="l2-link" href="../../../network-planning-scheduling/network-performance-monitoring/">Network Performance &amp; Monitoring</a>
+</div></div>
+<div class="l1-block"><a class="l1-link" href="../../../revenue-management-pricing/"><span class="ic">📈</span><span class="sb-label">Revenue Management &amp; Pricing</span><span class="cnt">30</span></a>
+<div class="l2-block">
+<a class="l2-link" href="../../../revenue-management-pricing/inventory-yield-control/">Inventory &amp; Yield Control</a>
+<a class="l2-link" href="../../../revenue-management-pricing/pricing-fare-filing/">Pricing &amp; Fare Filing</a>
+<a class="l2-link" href="../../../revenue-management-pricing/ancillary-merchandising/">Ancillary &amp; Merchandising</a>
+<a class="l2-link" href="../../../revenue-management-pricing/rm-analytics-performance/">RM Analytics &amp; Performance</a>
+</div></div>
+<div class="l1-block"><a class="l1-link" href="../../../alpha-rewards-loyalty/"><span class="ic">🍁</span><span class="sb-label">Alpha Rewards Loyalty</span><span class="cnt">24</span></a>
+<div class="l2-block">
+<a class="l2-link" href="../../../alpha-rewards-loyalty/enrolment-member-identity/">Enrolment &amp; Member Identity</a>
+<a class="l2-link" href="../../../alpha-rewards-loyalty/redemption/">Redemption</a>
+<a class="l2-link" href="../../../alpha-rewards-loyalty/partner-co-brand-accrual/">Partner &amp; Co-Brand Accrual</a>
+<a class="l2-link" href="../../../alpha-rewards-loyalty/alpha-tier-management/">Alpha Tier Management</a>
+</div></div>
+<div class="l1-block"><a class="l1-link" href="../../../customer-experience-channels/"><span class="ic">💬</span><span class="sb-label">Customer Experience &amp; Channels</span><span class="cnt">24</span></a>
+<div class="l2-block">
+<a class="l2-link" href="../../../customer-experience-channels/digital-channels/">Digital Channels</a>
+<a class="l2-link" href="../../../customer-experience-channels/contact-centre/">Contact Centre</a>
+<a class="l2-link" href="../../../customer-experience-channels/special-services-accessibility/">Special Services &amp; Accessibility</a>
+<a class="l2-link" href="../../../customer-experience-channels/complaints-appr-claims/">Complaints, APPR &amp; Claims</a>
+</div></div>
+<div class="l1-block"><a class="l1-link" href="../../../flight-operations-dispatch/"><span class="ic">✈</span><span class="sb-label">Flight Operations &amp; Dispatch</span><span class="cnt">24</span></a>
+<div class="l2-block">
+<a class="l2-link" href="../../../flight-operations-dispatch/flight-planning-dispatch/">Flight Planning &amp; Dispatch</a>
+<a class="l2-link" href="../../../flight-operations-dispatch/weather-notam-nav-data/">Weather, NOTAM &amp; Nav Data</a>
+<a class="l2-link" href="../../../flight-operations-dispatch/ops-control-irrop-recovery/">Ops Control &amp; IRROP Recovery</a>
+<a class="l2-link" href="../../../flight-operations-dispatch/safety-occurrence-reporting/">Safety &amp; Occurrence Reporting</a>
+</div></div>
+<div class="l1-block"><a class="l1-link" href="../../../crew-management/"><span class="ic">👨‍✈</span><span class="sb-label">Crew Management</span><span class="cnt">24</span></a>
+<div class="l2-block">
+<a class="l2-link" href="../../../crew-management/crew-planning-pairing/">Crew Planning &amp; Pairing</a>
+<a class="l2-link" href="../../../crew-management/rostering-bidding/">Rostering &amp; Bidding</a>
+<a class="l2-link" href="../../../crew-management/day-of-operations-crew-tracking/">Day-of-Operations Crew Tracking</a>
+<a class="l2-link" href="../../../crew-management/crew-compliance-training-pay/">Crew Compliance, Training &amp; Pay</a>
+</div></div>
+<div class="l1-block"><a class="l1-link" href="../../../ground-operations-airports/"><span class="ic">🛫</span><span class="sb-label">Ground Operations &amp; Airports</span><span class="cnt">24</span></a>
+<div class="l2-block">
+<a class="l2-link" href="../../../ground-operations-airports/check-in-dcs-boarding/">Check-In, DCS &amp; Boarding</a>
+<a class="l2-link" href="../../../ground-operations-airports/baggage/">Baggage</a>
+<a class="l2-link" href="../../../ground-operations-airports/gate-turnaround-resource/">Gate, Turnaround &amp; Resource</a>
+<a class="l2-link" href="../../../ground-operations-airports/premium-lounge-vip-handling/">Premium, Lounge &amp; VIP Handling</a>
+</div></div>
+<div class="l1-block"><a class="l1-link" href="../../../maintenance-engineering/"><span class="ic">🔧</span><span class="sb-label">Maintenance &amp; Engineering</span><span class="cnt">24</span></a>
+<div class="l2-block">
+<a class="l2-link" href="../../../maintenance-engineering/line-maintenance/">Line Maintenance</a>
+<a class="l2-link" href="../../../maintenance-engineering/heavy-base-maintenance/">Heavy &amp; Base Maintenance</a>
+<a class="l2-link" href="../../../maintenance-engineering/engineering-reliability/">Engineering &amp; Reliability</a>
+<a class="l2-link" href="../../../maintenance-engineering/airworthiness-records-quality/">Airworthiness, Records &amp; Quality</a>
+</div></div>
+<div class="l1-block"><a class="l1-link active" href="../../../alpha-air-cargo/"><span class="ic">📦</span><span class="sb-label">Alpha Air Cargo</span><span class="cnt">20</span></a>
+<div class="l2-block">
+<a class="l2-link" href="../../../alpha-air-cargo/capacity-booking/">Capacity &amp; Booking</a>
+<a class="l2-link" href="../../../alpha-air-cargo/ground-handling-uld/">Ground Handling &amp; ULD</a>
+<a class="l2-link" href="../../../alpha-air-cargo/customs-pact-dangerous-goods/">Customs, PACT &amp; Dangerous Goods</a>
+<a class="l2-link active" href="../../../alpha-air-cargo/cargo-revenue-performance/">Cargo Revenue &amp; Performance</a>
+<a class="l3-link" href="../../../alpha-air-cargo/cargo-revenue-performance/ac-cg-cp-01/">Cargo Revenue Accounting and CASS Settlement</a>
+<a class="l3-link active" href="../../../alpha-air-cargo/cargo-revenue-performance/ac-cg-cp-02/">Cargo Yield and Capacity Utilisation Review</a>
+<a class="l3-link" href="../../../alpha-air-cargo/cargo-revenue-performance/ac-cg-cp-03/">Cargo Claims and Damage Settlement</a>
+<a class="l3-link" href="../../../alpha-air-cargo/cargo-revenue-performance/ac-cg-cp-04/">Cargospot neo Migration Cutover Control</a>
+<a class="l3-link" href="../../../alpha-air-cargo/cargo-revenue-performance/ac-cg-cp-05/">Cargo Partner and GSA Performance Review</a>
+</div></div>
+<div class="l1-block"><a class="l1-link" href="../../../information-technology-security/"><span class="ic">🖥</span><span class="sb-label">Information Technology &amp; Security</span><span class="cnt">20</span></a>
+<div class="l2-block">
+<a class="l2-link" href="../../../information-technology-security/service-management-user-support/">Service Management &amp; User Support</a>
+<a class="l2-link" href="../../../information-technology-security/cybersecurity-identity/">Cybersecurity &amp; Identity</a>
+<a class="l2-link" href="../../../information-technology-security/data-engineering-integration/">Data Engineering &amp; Integration</a>
+<a class="l2-link" href="../../../information-technology-security/ai-ml-platform/">AI &amp; ML Platform</a>
+</div></div>
+<div class="l1-block"><a class="l1-link" href="../../../finance-procurement-treasury/"><span class="ic">💰</span><span class="sb-label">Finance, Procurement &amp; Treasury</span><span class="cnt">20</span></a>
+<div class="l2-block">
+<a class="l2-link" href="../../../finance-procurement-treasury/revenue-accounting/">Revenue Accounting</a>
+<a class="l2-link" href="../../../finance-procurement-treasury/procure-to-pay/">Procure-to-Pay</a>
+<a class="l2-link" href="../../../finance-procurement-treasury/treasury-risk/">Treasury &amp; Risk</a>
+<a class="l2-link" href="../../../finance-procurement-treasury/planning-analysis/">Planning &amp; Analysis</a>
+</div></div>
+<div class="l1-block"><a class="l1-link" href="../../../human-resources-labour/"><span class="ic">👥</span><span class="sb-label">Human Resources &amp; Labour</span><span class="cnt">20</span></a>
+<div class="l2-block">
+<a class="l2-link" href="../../../human-resources-labour/talent-acquisition/">Talent Acquisition</a>
+<a class="l2-link" href="../../../human-resources-labour/workforce-management-payroll/">Workforce Management &amp; Payroll</a>
+<a class="l2-link" href="../../../human-resources-labour/labour-relations/">Labour Relations</a>
+<a class="l2-link" href="../../../human-resources-labour/engagement-learning-inclusion/">Engagement, Learning &amp; Inclusion</a>
+</div></div>
+<div class="sb-section-title">Enterprise Architecture</div>
+<div class="l1-block"><a class="l1-link" href="../../../ea-diagrams/"><span class="ic">&#128506;</span><span class="sb-label">EA Diagrams</span><span class="cnt">28</span></a></div>
+</nav></aside>
+<div class="breadcrumb"><a href="../../../index.html">Home</a><span class="sep">&rsaquo;</span><a href="../../">Alpha Air Cargo</a><span class="sep">&rsaquo;</span><a href="../">Cargo Revenue &amp; Performance</a><span class="sep">&rsaquo;</span><span class="cur">AC-CG-CP-02</span></div>
+<main class="content">
+<div class="page has-toc">
+<div class="page-main"><div class="page-head">
+  <button class="pid-badge" data-pid="AC-CG-CP-02" title="Click to copy the process ID">
+    AC-CG-CP-02<span class="copy-ic">&#128203;</span></button>
+  <span class="updated">Updated 2026-08-21</span>
+</div>
+<h1>Cargo Yield and Capacity Utilisation Review</h1>
+<h2 id="bpmn">Process flow</h2>
+<div class="diagram-wrap"><span class="dg-hint">Click to zoom</span><img src="../../../assets/img/ac-cg-cp-02.png" alt="Cargo Yield and Capacity Utilisation Review process flow" loading="lazy"></div>
+
+<h2 id="steps">Process steps</h2>
+<div class="phase-group" data-phase-id="AC-CG-CP-02-1">
+  <div class="phase-head"><span class="ph-chev">&#9660;</span>
+    <span class="ph-name">Phase 1 &mdash; Data Collection</span>
+    <span class="ph-n">4 steps</span></div>
+  <div class="phase-body"><div class="tbl-wrap"><table>
+  <thead><tr><th>Step</th><th>Activity</th><th>Role</th><th>System</th><th>Input</th>
+  <th>Output</th><th>KPI</th><th>Dec</th><th>Exc</th><th>Pain point</th></tr></thead>
+  <tbody><tr>
+<td class="c-step">1.1</td>
+<td><b>Collect daily cargo booking data from CHAMP Cargospot neo.</b></td>
+<td>Cargo Compliance Agent</td>
+<td><span class="tag champ" data-tooltip="Cargo booking, capacity and documentation. Selected 2026 and currently in implementation. [CHAMP - evidence A]">CHAMP Cargospot neo<span class="tier tier-A" title="Confirmed - vendor or Alpha Air public source">A</span></span></td>
+<td>Daily cargo bookings</td>
+<td>Collected cargo booking data</td>
+<td>100% accuracy of data collection within 30 minutes</td>
+<td class="c-flag"><span class="no">N</span></td>
+<td class="c-flag"><span class="yes">Y</span></td>
+<td>System downtime affects data collection, leading to delays.</td>
+</tr><tr>
+<td class="c-step">1.2</td>
+<td><b>Review capacity availability from Cargospot neo Handling.</b></td>
+<td>Cargo Compliance Agent</td>
+<td><span class="tag champ" data-tooltip="Cargo warehouse and ground handling execution, ULD build-up and breakdown. [CHAMP - evidence A]">Cargospot neo Handling<span class="tier tier-A" title="Confirmed - vendor or Alpha Air public source">A</span></span></td>
+<td>Collected cargo booking data</td>
+<td>Capacity availability report</td>
+<td>95% capacity utilization within 1 hour</td>
+<td class="c-flag"><span class="yes">Y</span></td>
+<td class="c-flag"><span class="no">N</span></td>
+<td>Inaccurate capacity reporting due to system integration issues.</td>
+</tr><tr>
+<td class="c-step">1.3</td>
+<td><b>Verify data consistency between CHAMP and legacy systems.</b></td>
+<td>Cargo Compliance Agent</td>
+<td><span class="tag champ" data-tooltip="Cargo booking, capacity and documentation. Selected 2026 and currently in implementation. [CHAMP - evidence A]">CHAMP Cargospot neo<span class="tier tier-A" title="Confirmed - vendor or Alpha Air public source">A</span></span></td>
+<td>Collected cargo booking data, legacy system data</td>
+<td>Consistency check report</td>
+<td>90% consistent data within 2 hours</td>
+<td class="c-flag"><span class="yes">Y</span></td>
+<td class="c-flag"><span class="no">N</span></td>
+<td>Data discrepancies between systems causing confusion.</td>
+</tr><tr>
+<td class="c-step">1.4</td>
+<td><b>Prepare capacity assessment report.</b></td>
+<td>Cargo Compliance Agent</td>
+<td><span class="tag champ" data-tooltip="Cargo warehouse and ground handling execution, ULD build-up and breakdown. [CHAMP - evidence A]">Cargospot neo Handling<span class="tier tier-A" title="Confirmed - vendor or Alpha Air public source">A</span></span></td>
+<td>Capacity availability report, consistency check report</td>
+<td>Capacity assessment report</td>
+<td>85% accuracy of capacity assessment within 3 hours</td>
+<td class="c-flag"><span class="no">N</span></td>
+<td class="c-flag"><span class="yes">Y</span></td>
+<td>Manual adjustments required for complex scenarios.</td>
+</tr></tbody></table></div></div>
+</div><div class="phase-group" data-phase-id="AC-CG-CP-02-2">
+  <div class="phase-head"><span class="ph-chev">&#9660;</span>
+    <span class="ph-name">Phase 2 &mdash; Capacity Assessment</span>
+    <span class="ph-n">4 steps</span></div>
+  <div class="phase-body"><div class="tbl-wrap"><table>
+  <thead><tr><th>Step</th><th>Activity</th><th>Role</th><th>System</th><th>Input</th>
+  <th>Output</th><th>KPI</th><th>Dec</th><th>Exc</th><th>Pain point</th></tr></thead>
+  <tbody><tr>
+<td class="c-step">2.1</td>
+<td><b>Conduct yield analysis on collected cargo booking data.</b></td>
+<td>Alpha Rewards Member Services Agent</td>
+<td><span class="tag champ" data-tooltip="Cargo booking, capacity and documentation. Selected 2026 and currently in implementation. [CHAMP - evidence A]">CHAMP Cargospot neo<span class="tier tier-A" title="Confirmed - vendor or Alpha Air public source">A</span></span></td>
+<td>Collected cargo booking data, capacity assessment report</td>
+<td>Yield analysis report</td>
+<td>80% accurate yield prediction within 2 hours</td>
+<td class="c-flag"><span class="no">N</span></td>
+<td class="c-flag"><span class="yes">Y</span></td>
+<td>Data discrepancies between CHAMP and legacy systems causing inaccurate predictions.</td>
+</tr><tr>
+<td class="c-step">2.2</td>
+<td><b>Review yield analysis report for optimization opportunities.</b></td>
+<td>Cargo Revenue &amp; Performance Analyst</td>
+<td><span class="tag champ" data-tooltip="Cargo booking, capacity and documentation. Selected 2026 and currently in implementation. [CHAMP - evidence A]">CHAMP Cargospot neo<span class="tier tier-A" title="Confirmed - vendor or Alpha Air public source">A</span></span></td>
+<td>Yield analysis report</td>
+<td>Optimization recommendations</td>
+<td>50% implementation of optimization recommendations within 1 day</td>
+<td class="c-flag"><span class="yes">Y</span></td>
+<td class="c-flag"><span class="no">N</span></td>
+<td>Resource allocation constraints affecting the ability to implement all recommendations.</td>
+</tr><tr>
+<td class="c-step">2.3</td>
+<td><b>Identify potential revenue improvements based on yield analysis.</b></td>
+<td>Cargo Revenue &amp; Performance Analyst</td>
+<td><span class="tag champ" data-tooltip="Cargo booking, capacity and documentation. Selected 2026 and currently in implementation. [CHAMP - evidence A]">CHAMP Cargospot neo<span class="tier tier-A" title="Confirmed - vendor or Alpha Air public source">A</span></span></td>
+<td>Yield analysis report, optimization recommendations</td>
+<td>Revenue improvement plan</td>
+<td>70% implementation of revenue improvement plan within 1 week</td>
+<td class="c-flag"><span class="no">N</span></td>
+<td class="c-flag"><span class="yes">Y</span></td>
+<td>Complexity in implementing multiple optimizations simultaneously.</td>
+</tr><tr>
+<td class="c-step">2.4</td>
+<td><b>Document the yield analysis and optimization process.</b></td>
+<td>Cargo Compliance Agent</td>
+<td><span class="tag champ" data-tooltip="Cargo booking, capacity and documentation. Selected 2026 and currently in implementation. [CHAMP - evidence A]">CHAMP Cargospot neo<span class="tier tier-A" title="Confirmed - vendor or Alpha Air public source">A</span></span></td>
+<td>Yield analysis report, revenue improvement plan</td>
+<td>Documentation of process</td>
+<td>100% complete documentation within 4 hours</td>
+<td class="c-flag"><span class="no">N</span></td>
+<td class="c-flag"><span class="yes">Y</span></td>
+<td>Errors in documentation causing confusion.</td>
+</tr></tbody></table></div></div>
+</div><div class="phase-group" data-phase-id="AC-CG-CP-02-3">
+  <div class="phase-head"><span class="ph-chev">&#9660;</span>
+    <span class="ph-name">Phase 3 &mdash; Yield Analysis</span>
+    <span class="ph-n">4 steps</span></div>
+  <div class="phase-body"><div class="tbl-wrap"><table>
+  <thead><tr><th>Step</th><th>Activity</th><th>Role</th><th>System</th><th>Input</th>
+  <th>Output</th><th>KPI</th><th>Dec</th><th>Exc</th><th>Pain point</th></tr></thead>
+  <tbody><tr>
+<td class="c-step">3.1</td>
+<td><b>Prepare pre-load validation data for Canada PACT filing.</b></td>
+<td>Cargo Compliance Agent</td>
+<td><span class="tag regulator" data-tooltip="CBSA pre-load air cargo targeting. Mandatory pre-load data filing in force since 1 April 2025. [CBSA - evidence B]">Canada PACT<span class="tier tier-B" title="Indicated - job postings, technographics or trade press">B</span></span></td>
+<td>Collected cargo booking data</td>
+<td>Pre-load validation report</td>
+<td>90% successful pre-load data submission within 2 hours</td>
+<td class="c-flag"><span class="yes">Y</span></td>
+<td class="c-flag"><span class="no">N</span></td>
+<td>Interface downtime between CHAMP and Canada PACT causing delays.</td>
+</tr><tr>
+<td class="c-step">3.2</td>
+<td><b>Submit pre-load validation data to Canada PACT.</b></td>
+<td>Cargo Compliance Agent</td>
+<td><span class="tag regulator" data-tooltip="CBSA pre-load air cargo targeting. Mandatory pre-load data filing in force since 1 April 2025. [CBSA - evidence B]">Canada PACT<span class="tier tier-B" title="Indicated - job postings, technographics or trade press">B</span></span></td>
+<td>Pre-load validation report</td>
+<td>Confirmation of submission</td>
+<td>100% successful submissions within 3 hours</td>
+<td class="c-flag"><span class="no">N</span></td>
+<td class="c-flag"><span class="yes">Y</span></td>
+<td>CBSA data validation errors requiring manual correction.</td>
+</tr><tr>
+<td class="c-step">3.3</td>
+<td><b>Review confirmation of pre-load submission.</b></td>
+<td>Cargo Compliance Agent</td>
+<td><span class="tag regulator" data-tooltip="CBSA pre-load air cargo targeting. Mandatory pre-load data filing in force since 1 April 2025. [CBSA - evidence B]">Canada PACT<span class="tier tier-B" title="Indicated - job postings, technographics or trade press">B</span></span></td>
+<td>Confirmation of submission</td>
+<td>Pre-load status report</td>
+<td>100% accurate submission verification within 1 hour</td>
+<td class="c-flag"><span class="yes">Y</span></td>
+<td class="c-flag"><span class="no">N</span></td>
+<td>Manual verification errors causing delays.</td>
+</tr><tr>
+<td class="c-step">3.4</td>
+<td><b>Document the pre-load validation process.</b></td>
+<td>Cargo Compliance Agent</td>
+<td><span class="tag regulator" data-tooltip="CBSA pre-load air cargo targeting. Mandatory pre-load data filing in force since 1 April 2025. [CBSA - evidence B]">Canada PACT<span class="tier tier-B" title="Indicated - job postings, technographics or trade press">B</span></span></td>
+<td>Pre-load status report</td>
+<td>Documentation of process</td>
+<td>100% complete documentation within 2 hours</td>
+<td class="c-flag"><span class="no">N</span></td>
+<td class="c-flag"><span class="yes">Y</span></td>
+<td>Errors in documentation causing confusion.</td>
+</tr></tbody></table></div></div>
+</div><div class="phase-group" data-phase-id="AC-CG-CP-02-4">
+  <div class="phase-head"><span class="ph-chev">&#9660;</span>
+    <span class="ph-name">Phase 4 &mdash; Pre-Load Validation</span>
+    <span class="ph-n">4 steps</span></div>
+  <div class="phase-body"><div class="tbl-wrap"><table>
+  <thead><tr><th>Step</th><th>Activity</th><th>Role</th><th>System</th><th>Input</th>
+  <th>Output</th><th>KPI</th><th>Dec</th><th>Exc</th><th>Pain point</th></tr></thead>
+  <tbody><tr>
+<td class="c-step">4.1</td>
+<td><b>Review dispatch readiness based on capacity assessment.</b></td>
+<td>Cargo Compliance Agent</td>
+<td><span class="tag champ" data-tooltip="Cargo warehouse and ground handling execution, ULD build-up and breakdown. [CHAMP - evidence A]">Cargospot neo Handling<span class="tier tier-A" title="Confirmed - vendor or Alpha Air public source">A</span></span></td>
+<td>Capacity assessment report</td>
+<td>Dispatch readiness status</td>
+<td>95% readiness within 2 hours</td>
+<td class="c-flag"><span class="yes">Y</span></td>
+<td class="c-flag"><span class="no">N</span></td>
+<td>Complex scenarios requiring manual intervention.</td>
+</tr><tr>
+<td class="c-step">4.2</td>
+<td><b>Prepare dispatch approval request.</b></td>
+<td>Cargo Compliance Agent</td>
+<td><span class="tag champ" data-tooltip="Cargo booking, capacity and documentation. Selected 2026 and currently in implementation. [CHAMP - evidence A]">CHAMP Cargospot neo<span class="tier tier-A" title="Confirmed - vendor or Alpha Air public source">A</span></span></td>
+<td>Dispatch readiness status, revenue improvement plan</td>
+<td>Dispatch approval request</td>
+<td>100% complete request within 3 hours</td>
+<td class="c-flag"><span class="no">N</span></td>
+<td class="c-flag"><span class="yes">Y</span></td>
+<td>Missing information causing delays.</td>
+</tr><tr>
+<td class="c-step">4.3</td>
+<td><b>Submit dispatch approval request to relevant stakeholders.</b></td>
+<td>Cargo Compliance Agent</td>
+<td><span class="tag champ" data-tooltip="Cargo booking, capacity and documentation. Selected 2026 and currently in implementation. [CHAMP - evidence A]">CHAMP Cargospot neo<span class="tier tier-A" title="Confirmed - vendor or Alpha Air public source">A</span></span></td>
+<td>Dispatch approval request</td>
+<td>Approval status</td>
+<td>90% approvals within 2 days</td>
+<td class="c-flag"><span class="no">N</span></td>
+<td class="c-flag"><span class="yes">Y</span></td>
+<td>Stakeholder delays in decision-making.</td>
+</tr><tr>
+<td class="c-step">4.4</td>
+<td><b>Document the dispatch approval process.</b></td>
+<td>Cargo Compliance Agent</td>
+<td><span class="tag champ" data-tooltip="Cargo booking, capacity and documentation. Selected 2026 and currently in implementation. [CHAMP - evidence A]">CHAMP Cargospot neo<span class="tier tier-A" title="Confirmed - vendor or Alpha Air public source">A</span></span></td>
+<td>Approval status</td>
+<td>Documentation of process</td>
+<td>100% complete documentation within 2 hours</td>
+<td class="c-flag"><span class="no">N</span></td>
+<td class="c-flag"><span class="yes">Y</span></td>
+<td>Errors in documentation causing confusion.</td>
+</tr></tbody></table></div></div>
+</div><div class="phase-group" data-phase-id="AC-CG-CP-02-5">
+  <div class="phase-head"><span class="ph-chev">&#9660;</span>
+    <span class="ph-name">Phase 5 &mdash; Dispatch Approval</span>
+    <span class="ph-n">4 steps</span></div>
+  <div class="phase-body"><div class="tbl-wrap"><table>
+  <thead><tr><th>Step</th><th>Activity</th><th>Role</th><th>System</th><th>Input</th>
+  <th>Output</th><th>KPI</th><th>Dec</th><th>Exc</th><th>Pain point</th></tr></thead>
+  <tbody><tr>
+<td class="c-step">5.1</td>
+<td><b>Prepare final dispatch instructions based on approval status.</b></td>
+<td>Cargo Compliance Agent</td>
+<td><span class="tag champ" data-tooltip="Cargo booking, capacity and documentation. Selected 2026 and currently in implementation. [CHAMP - evidence A]">CHAMP Cargospot neo<span class="tier tier-A" title="Confirmed - vendor or Alpha Air public source">A</span></span></td>
+<td>Approval status, revenue improvement plan</td>
+<td>Final dispatch instructions</td>
+<td>100% accurate instructions within 1 hour</td>
+<td class="c-flag"><span class="yes">Y</span></td>
+<td class="c-flag"><span class="no">N</span></td>
+<td>Complex scenarios requiring manual intervention.</td>
+</tr><tr>
+<td class="c-step">5.2</td>
+<td><b>Execute final dispatch based on instructions.</b></td>
+<td>Cargospot neo Handling</td>
+<td><span class="tag champ" data-tooltip="Cargo warehouse and ground handling execution, ULD build-up and breakdown. [CHAMP - evidence A]">Cargospot neo Handling<span class="tier tier-A" title="Confirmed - vendor or Alpha Air public source">A</span></span></td>
+<td>Final dispatch instructions</td>
+<td>Dispatch confirmation</td>
+<td>95% successful dispatch within 1 hour</td>
+<td class="c-flag"><span class="no">N</span></td>
+<td class="c-flag"><span class="yes">Y</span></td>
+<td>Handling errors causing delays.</td>
+</tr><tr>
+<td class="c-step">5.3</td>
+<td><b>Review dispatch confirmation for accuracy.</b></td>
+<td>Cargo Compliance Agent</td>
+<td><span class="tag champ" data-tooltip="Cargo warehouse and ground handling execution, ULD build-up and breakdown. [CHAMP - evidence A]">Cargospot neo Handling<span class="tier tier-A" title="Confirmed - vendor or Alpha Air public source">A</span></span></td>
+<td>Dispatch confirmation</td>
+<td>Dispatch status report</td>
+<td>100% accurate review within 2 hours</td>
+<td class="c-flag"><span class="yes">Y</span></td>
+<td class="c-flag"><span class="no">N</span></td>
+<td>Manual review errors causing delays.</td>
+</tr><tr>
+<td class="c-step">5.4</td>
+<td><b>Document the final dispatch process.</b></td>
+<td>Cargo Compliance Agent</td>
+<td><span class="tag champ" data-tooltip="Cargo warehouse and ground handling execution, ULD build-up and breakdown. [CHAMP - evidence A]">Cargospot neo Handling<span class="tier tier-A" title="Confirmed - vendor or Alpha Air public source">A</span></span></td>
+<td>Dispatch status report</td>
+<td>Documentation of process</td>
+<td>100% complete documentation within 2 hours</td>
+<td class="c-flag"><span class="no">N</span></td>
+<td class="c-flag"><span class="yes">Y</span></td>
+<td>Errors in documentation causing confusion.</td>
+</tr></tbody></table></div></div>
+</div>
+
+<h2 id="lanes">Swim lanes</h2>
+<div class="lanes"><div class="lane"><span class="swatch" style="background:#D2001F"></span><span>Cargo Compliance Agent</span><span class="lane-steps">1.1 1.2 1.3 1.4 2.4 3.1 3.2 3.3 3.4 4.1 4.2 4.3 4.4 5.1 5.3 5.4</span></div><div class="lane"><span class="swatch" style="background:#1A1A1A"></span><span>Alpha Rewards Member Services Agent</span><span class="lane-steps">2.1</span></div><div class="lane"><span class="swatch" style="background:#C9963E"></span><span>Cargo Revenue &amp; Performance Analyst</span><span class="lane-steps">2.2 2.3</span></div><div class="lane"><span class="swatch" style="background:#6B6B6B"></span><span>Cargospot neo Handling</span><span class="lane-steps">5.2</span></div></div>
+
+<h2 id="systems">Systems touched</h2>
+<div class="card"><span class="tag champ" data-tooltip="Cargo booking, capacity and documentation. Selected 2026 and currently in implementation. [CHAMP - evidence A]">CHAMP Cargospot neo<span class="tier tier-A" title="Confirmed - vendor or Alpha Air public source">A</span></span><span class="tag champ" data-tooltip="Cargo warehouse and ground handling execution, ULD build-up and breakdown. [CHAMP - evidence A]">Cargospot neo Handling<span class="tier tier-A" title="Confirmed - vendor or Alpha Air public source">A</span></span><span class="tag regulator" data-tooltip="CBSA pre-load air cargo targeting. Mandatory pre-load data filing in force since 1 April 2025. [CBSA - evidence B]">Canada PACT<span class="tier tier-B" title="Indicated - job postings, technographics or trade press">B</span></span></div>
+
+<h2 id="kpis">Key performance indicators</h2>
+<ul class="bullets"><li>95% capacity utilization within 1 hour</li><li>80% accurate yield prediction within 2 hours</li><li>70% implementation of revenue improvement plan within 1 week</li><li>90% successful pre-load data submission within 2 hours</li><li>95% successful dispatch within 1 hour</li></ul>
+
+<h2 id="risks">Risks and control points</h2>
+<ul class="bullets risk"><li>System downtime affecting data collection</li><li>Inaccurate capacity reporting due to system integration issues</li><li>Data discrepancies between systems causing confusion</li><li>Manual adjustments required for complex scenarios</li><li>Interface downtime between CHAMP and Canada PACT causing delays</li></ul>
+
+<div class="pager">
+  <a class="prev" href="../../../alpha-air-cargo/cargo-revenue-performance/ac-cg-cp-01/"><span class="pg-l">&larr; Previous  K</span><span class="pg-n">Cargo Revenue Accounting and CASS Settlement</span></a>
+  <a class="next" href="../../../alpha-air-cargo/cargo-revenue-performance/ac-cg-cp-03/"><span class="pg-l">Next  J &rarr;</span><span class="pg-n">Cargo Claims and Damage Settlement</span></a>
+</div></div><aside class="toc">
+  <div class="toc-t">On this page</div>
+  <a href="#bpmn">Process flow</a>
+  <a href="#steps">Process steps</a>
+  <a href="#lanes">Swim lanes</a>
+  <a href="#systems">Systems</a>
+  <a href="#kpis">KPIs</a>
+  <a href="#risks">Risks</a>
+</aside>
+</div>
+<div class="foot">
+<b>Alpha Air Process Wiki</b> &mdash; process and systems reference compiled from public sources
+for IT Application Management and User Support illustration.
+Built 2026-08-21. Every system carries an evidence tier: tier C is an industry pattern and tier U is an open
+question, and neither should be asserted as fact about Alpha Air without confirmation in discovery.
+Not affiliated with or endorsed by any company. Alpha is a placeholder name.
+</div>
+</main>
+<div id="lightbox" role="dialog" aria-label="Diagram viewer">
+  <div class="lb-bar">
+    <button id="lb-out" title="Zoom out  -">&minus;</button>
+    <span id="lb-zoom-pct">100%</span>
+    <button id="lb-in" title="Zoom in  +">+</button>
+    <button id="lb-reset" title="Reset  0">&#8634;</button>
+    <button id="lb-open" title="Open full size">&#8599;</button>
+    <button id="lb-close" title="Close  Esc">&times;</button>
+  </div>
+  <div class="lb-stage"><img id="lb-img" alt="Diagram"></div>
+  <div class="lb-title" id="lb-title"></div>
+</div>
+<div id="kbd-help"><div class="kh-box">
+  <h3>Keyboard shortcuts</h3>
+  <dl>
+    <dt>/</dt><dd>Focus search</dd>
+    <dt>J</dt><dd>Next process</dd>
+    <dt>K</dt><dd>Previous process</dd>
+    <dt>D</dt><dd>Toggle dark mode</dd>
+    <dt>[</dt><dd>Collapse or expand sidebar</dd>
+    <dt>P</dt><dd>Print this page</dd>
+    <dt>+ &minus; 0</dt><dd>Zoom in the diagram viewer</dd>
+    <dt>Esc</dt><dd>Close overlays</dd>
+    <dt>?</dt><dd>This help</dd>
+  </dl>
+</div></div>
+<button id="back-to-top" title="Back to top" aria-label="Back to top">&uarr;</button>
+<script src="../../../assets/js/wiki.js"></script>
+</body>
+</html>

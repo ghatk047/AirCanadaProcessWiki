@@ -43,13 +43,13 @@ P("AC-FN-RA-01",
          "A reconciliation variance carried forward unresolved rather than investigated before period close"])
 
 P("AC-FN-RA-02",
-  desc="Interline billing is calculated and settled between Air Canada and its Star Alliance and A++ "
+  desc="Interline billing is calculated and settled between Alpha Air and its Star Alliance and A++ "
        "partners, reconciling carriage performed on behalf of one carrier and sold by another.",
   trig="The recurring interline settlement cycle runs, following completed carriage across partner "
       "airlines.",
   out="Correctly calculated and settled interline balances, reconciling revenue and cost across partner "
       "carriers.",
-  note="Interline settlement operates on industry clearing timetables that Air Canada does not control, "
+  note="Interline settlement operates on industry clearing timetables that Alpha Air does not control, "
       "which means the settlement discipline here has to accommodate a cycle set externally rather than "
       "one the finance function can adjust to fit its own close calendar.",
   phases=["Interline data compilation", "Billing calculation", "Settlement"],
@@ -69,25 +69,25 @@ P("AC-FN-RA-02",
     S("3.1","Settle interline balances","Revenue Accounting Analyst","SAP S/4HANA",
       "Reconciled position","Settled balances",
       "Settled within the industry clearing timetable at 100 percent","N","N",
-      "Settlement operates on a timetable Air Canada does not control, set by the industry clearing house"),
+      "Settlement operates on a timetable Alpha Air does not control, set by the industry clearing house"),
   ],
   kpis=["Compiled within the industry clearing timetable at 100 percent",
         "Calculated within the industry clearing timetable at 100 percent",
         "Reconciled within the industry clearing timetable at 100 percent",
         "Settled within the industry clearing timetable at 100 percent"],
-  risks=["Settlement operating on an industry clearing timetable Air Canada does not itself control",
+  risks=["Settlement operating on an industry clearing timetable Alpha Air does not itself control",
          "A variance against a partner's own statement requiring bilateral investigation, not unilateral correction",
          "Prorate agreements differing by partner and requiring correct application to each partner's specific terms",
          "Interline data spanning several partner carriers each with their own reporting timeline"])
 
 P("AC-FN-RA-03",
   desc="Sales reported through the IATA Billing and Settlement Plan and the US Airlines Reporting "
-       "Corporation are reconciled against Air Canada's own booking and ticketing records.",
+       "Corporation are reconciled against Alpha Air's own booking and ticketing records.",
   trig="The recurring BSP and ARC settlement cycle runs, following agency ticket sales.",
-  out="Reconciled agency sales settlement, with any variance between reported sales and Air Canada's own "
+  out="Reconciled agency sales settlement, with any variance between reported sales and Alpha Air's own "
       "records investigated and resolved.",
   note="BSP and ARC are the settlement mechanisms for agency-sold tickets, distinct from direct sales, and "
-      "a reconciliation gap here can mean Air Canada is owed money by an agency channel that has already "
+      "a reconciliation gap here can mean Alpha Air is owed money by an agency channel that has already "
       "reported the sale as settled.",
   phases=["Settlement data receipt", "Reconciliation", "Variance resolution"],
   steps=[
@@ -95,14 +95,14 @@ P("AC-FN-RA-03",
       "Agency-reported ticket sales","Received settlement data",
       "Received on the industry settlement schedule at 100 percent","N","N",
       "BSP and ARC operate on separate schedules and data formats despite serving a similar function"),
-    S("2.1","Reconcile against Air Canada's own sales records","Revenue Accounting Analyst","Amadeus Altea Reservations",
+    S("2.1","Reconcile against Alpha Air's own sales records","Revenue Accounting Analyst","Amadeus Altea Reservations",
       "Settlement data and internal ticketing records","Reconciled position with variance list",
       "Reconciled within the settlement cycle at 100 percent","N","N",
       "A ticket voided or exchanged after issuance can create a timing mismatch between the two records"),
     S("2.2","Investigate and resolve variances","Revenue Accounting Analyst","Revenue Accounting System",
       "Variance list","Resolved variance",
       "Resolved within the settlement cycle for 95 percent of variances","N","Y",
-      "An unresolved variance can mean Air Canada is owed money by an agency channel that has already reported settlement"),
+      "An unresolved variance can mean Alpha Air is owed money by an agency channel that has already reported settlement"),
     S("3.1","Post reconciled settlement to the ledger","Revenue Accounting Analyst","SAP S/4HANA",
       "Resolved reconciliation","Posted settlement",
       "Posted within the financial close timetable at 100 percent","N","N",
@@ -112,7 +112,7 @@ P("AC-FN-RA-03",
         "Reconciled within the settlement cycle at 100 percent",
         "Resolved within the settlement cycle for 95 percent of variances",
         "Posted within the financial close timetable at 100 percent"],
-  risks=["An unresolved variance meaning Air Canada is owed money by an agency channel already reporting settlement",
+  risks=["An unresolved variance meaning Alpha Air is owed money by an agency channel already reporting settlement",
          "A ticket voided or exchanged after issuance creating a timing mismatch between the two settlement records",
          "BSP and ARC operating on separate schedules and formats despite serving a similar settlement function",
          "A posting delay compounding into the broader finance close this settlement feeds"])
@@ -164,7 +164,7 @@ P("AC-FN-RA-05",
       "recommended to prevent recurrence.",
   note="Revenue audit differs from the revenue integrity function in AC-RM-YM-04 in its direction: revenue "
       "integrity looks for customer-side fare abuse, while this process looks for internal collection gaps, "
-      "money Air Canada was owed but did not actually collect.",
+      "money Alpha Air was owed but did not actually collect.",
   phases=["Leakage pattern screening", "Recovery investigation", "Systemic remediation"],
   steps=[
     S("1.1","Screen for revenue leakage patterns","Revenue Accounting Analyst","Revenue Accounting System",
@@ -269,7 +269,7 @@ P("AC-FN-AP-02",
 
 P("AC-FN-AP-03",
   desc="A supplier invoice is processed and matched three ways against the purchase order and goods "
-       "receipt before payment, confirming Air Canada only pays for what was actually ordered and "
+       "receipt before payment, confirming Alpha Air only pays for what was actually ordered and "
        "received.",
   trig="A supplier submits an invoice against a purchase order.",
   out="A three-way matched invoice approved for payment, or a documented discrepancy routed for "

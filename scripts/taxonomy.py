@@ -1,6 +1,6 @@
 # -*- coding: utf-8 -*-
 """
-Air Canada process taxonomy.
+Alpha Air process taxonomy.
 
 12 L1 domains -> 48 L2 groups -> 284 L3 processes.
 PID format: AC-{L1}-{L2}-{NN}
@@ -12,7 +12,7 @@ commercial taxonomy misses, and points every group at evidenced systems.
 
 DOMAINS = [
  {"code":"NP","name":"Network Planning & Scheduling","icon":"\U0001F5FA",
-  "blurb":"Schedule design, fleet assignment and slot strategy across mainline, Rouge and the Express operators. Built in Lufthansa Systems NetLine and published to the industry through SSIM.",
+  "blurb":"Schedule design, fleet assignment and slot strategy across mainline, Alpha Leisure and the Express operators. Built in Lufthansa Systems NetLine and published to the industry through SSIM.",
   "systems":["Lufthansa Systems NetLine","NetLine/Plan","Star Alliance Interline","A++ Atlantic Joint Venture"],
   "l2":[
    {"code":"SP","name":"Schedule Planning & Design","blurb":"Route case through published schedule.","p":[
@@ -22,7 +22,7 @@ DOMAINS = [
      "Hub Bank Structure Design for YUL and YVR",
      "Schedule Publication and SSIM Distribution",
      "Codeshare and Interline Schedule Alignment",
-     "Rouge Leisure Schedule Integration",
+     "Alpha Leisure Schedule Integration",
      "Schedule Change Management and Passenger Re-protection"]},
    {"code":"FA","name":"Fleet Assignment & Rotation","blurb":"Matching gauge and tail to demand while protecting maintenance opportunity.","p":[
      "Fleet Assignment Optimisation by Demand",
@@ -61,7 +61,7 @@ DOMAINS = [
      "Group Booking Evaluation and Quote",
      "Inventory Feed Reconciliation to Altea",
      "Class Availability Override and Manual Intervention",
-     "Award Seat Inventory Allocation for Aeroplan",
+     "Award Seat Inventory Allocation for Alpha Rewards",
      "Interline and Codeshare Inventory Control"]},
    {"code":"PF","name":"Pricing & Fare Filing","blurb":"Fare construction, ATPCO filing and competitive response.","p":[
      "Fare Construction and Filing to ATPCO",
@@ -89,9 +89,9 @@ DOMAINS = [
      "Pricing and RM Data Feed to the Lakehouse",
      "Revenue Uplift Attribution and Benefit Tracking"]}]},
 
- {"code":"AP","name":"Aeroplan Loyalty","icon":"\U0001F341",
-  "blurb":"The in-house loyalty engine reacquired from Aimia and relaunched in November 2020, with customer identity consolidated onto SAP Customer Data Cloud and accrual flowing from TD, CIBC and Amex.",
-  "systems":["Aeroplan Platform","SAP Customer Data Cloud","Aeroplan Partner Interfaces"],
+ {"code":"AP","name":"Alpha Rewards Loyalty","icon":"\U0001F341",
+  "blurb":"The in-house loyalty engine reacquired from Aimia and relaunched in November 2020, with customer identity consolidated onto SAP Customer Data Cloud and accrual flowing from TD, CIBC and Alpha Card.",
+  "systems":["Alpha Rewards Platform","SAP Customer Data Cloud","Alpha Rewards Partner Interfaces"],
   "l2":[
    {"code":"EN","name":"Enrolment & Member Identity","blurb":"Identity, consent and profile integrity on SAP CDC.","p":[
      "Member Enrolment and Identity Creation",
@@ -100,7 +100,7 @@ DOMAINS = [
      "Duplicate Account Detection and Merge",
      "Member Authentication and Account Recovery",
      "Member Data Privacy Request Handling"]},
-   {"code":"RE","name":"Redemption","blurb":"Burning points across Air Canada and Star Alliance.","p":[
+   {"code":"RE","name":"Redemption","blurb":"Burning points across Alpha Air and Star Alliance.","p":[
      "Flight Award Redemption Booking",
      "Dynamic Award Pricing and Availability",
      "Star Alliance Partner Award Redemption",
@@ -114,8 +114,8 @@ DOMAINS = [
      "Partner Settlement and Points Liability Reconciliation",
      "Partner Onboarding and Interface Certification",
      "Accrual Dispute Investigation"]},
-   {"code":"TM","name":"Altitude Tier Management","blurb":"Status qualification, benefits and liability valuation.","p":[
-     "Altitude Status Qualification Tracking",
+   {"code":"TM","name":"Alpha Tier Management","blurb":"Status qualification, benefits and liability valuation.","p":[
+     "Alpha Status Qualification Tracking",
      "Status Tier Award and Downgrade Cycle",
      "Elite Benefit Entitlement Provisioning",
      "Status Match and Challenge Administration",
@@ -124,9 +124,9 @@ DOMAINS = [
 
  {"code":"CX","name":"Customer Experience & Channels","icon":"\U0001F4AC",
   "blurb":"Digital channels on AWS, a contact centre on Amazon Connect with Salesforce Service Cloud Voice, and the APPR complaint machine that the Canadian Transportation Agency backlog runs through.",
-  "systems":["aircanada.com","Air Canada Mobile App","Amazon Connect","Salesforce Service Cloud","CTA Complaint Interface"],
+  "systems":["alpha.example","Alpha Air Mobile App","Amazon Connect","Salesforce Service Cloud","CTA Complaint Interface"],
   "l2":[
-   {"code":"DC","name":"Digital Channels","blurb":"aircanada.com and the mobile app, bilingual by regulation.","p":[
+   {"code":"DC","name":"Digital Channels","blurb":"alpha.example and the mobile app, bilingual by regulation.","p":[
      "Online Booking Flow and Shopping Session",
      "Mobile App Check In and Boarding Pass Issue",
      "In App Baggage Tracking Experience",
@@ -255,7 +255,7 @@ DOMAINS = [
      "Ground Product Service Recovery"]}]},
 
  {"code":"MR","name":"Maintenance & Engineering","icon":"\U0001F527",
-  "blurb":"Air Canada Technical Services running line and base maintenance on TRAX, against Transport Canada continuing-airworthiness obligations under the Canadian Aviation Regulations.",
+  "blurb":"Alpha Air Technical Services running line and base maintenance on TRAX, against Transport Canada continuing-airworthiness obligations under the Canadian Aviation Regulations.",
   "systems":["TRAX","TRAX eMobility","Transport Canada CAWIS","Aeroxchange"],
   "l2":[
    {"code":"LM","name":"Line Maintenance","blurb":"Turnaround defects, MEL deferrals and AOG recovery.","p":[
@@ -287,7 +287,7 @@ DOMAINS = [
      "Maintenance Audit and Finding Closure",
      "Certification and Approval Maintenance with Transport Canada"]}]},
 
- {"code":"CG","name":"Air Canada Cargo","icon":"\U0001F4E6",
+ {"code":"CG","name":"Alpha Air Cargo","icon":"\U0001F4E6",
   "blurb":"Freighter and belly cargo, mid-implementation on CHAMP Cargospot neo, with mandatory CBSA pre-load air cargo targeting filing in force since April 2025.",
   "systems":["CHAMP Cargospot neo","Cargospot neo Handling","Canada PACT","Cargospot neo Revenue Accounting"],
   "l2":[

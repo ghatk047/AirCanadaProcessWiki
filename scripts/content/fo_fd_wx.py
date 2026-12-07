@@ -128,7 +128,7 @@ P("AC-FO-FD-04",
   trig="The operational flight plan is finalised and ready for dispatch release ahead of departure.",
   out="A signed dispatch release with joint dispatcher and captain sign-off, authorising the flight to "
       "proceed.",
-  note="Dispatch release under joint operational control is a defining feature of how Air Canada, like most "
+  note="Dispatch release under joint operational control is a defining feature of how Alpha Air, like most "
        "major carriers, splits authority: the dispatcher and captain are both accountable, and either can "
        "decline to release the flight.",
   phases=["Release preparation", "Captain briefing and review", "Joint sign-off"],
@@ -346,7 +346,7 @@ P("AC-FO-WX-03",
 P("AC-FO-WX-04",
   desc="A volcanic ash advisory or space weather event affecting the network is assessed and an operational "
        "response, including route avoidance or altitude restriction, is coordinated across affected flights.",
-  trig="A volcanic ash advisory or significant space weather event is issued affecting Air Canada's network.",
+  trig="A volcanic ash advisory or significant space weather event is issued affecting Alpha Air's network.",
   out="An operational response protecting affected flights, with route or altitude adjustments coordinated "
       "across every affected flight in the network.",
   note="These events are rare but high-consequence, and the response has to move faster than the standard "

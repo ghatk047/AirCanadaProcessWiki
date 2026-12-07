@@ -1,6 +1,6 @@
 # -*- coding: utf-8 -*-
 """
-Build data/AirCanada_Process_Catalog.xlsx
+Build data/AlphaAir_Process_Catalog.xlsx
 
 Tabs:
   Index          cover sheet with counts and how to read the evidence tiers
@@ -94,7 +94,7 @@ def main():
 
     # ---------- Index ----------
     ws = wb.create_sheet("Index")
-    ws["A1"] = "Air Canada Process Catalog"; ws["A1"].font = TITLE_FONT
+    ws["A1"] = "Alpha Air Process Catalog"; ws["A1"].font = TITLE_FONT
     ws["A2"] = f"Generated {datetime.date.today().isoformat()}"
     ws["A2"].font = Font(size=9, color="6B6B6B")
     ws["A4"] = "Contents"; ws["A4"].font = Font(bold=True, size=12, color=AC_RED)
@@ -143,7 +143,7 @@ def main():
     warn = base2 + 6
     ws.cell(row=warn, column=1,
             value="Tier C is an industry pattern and tier U is an open question. Neither is a claim of "
-                  "fact about Air Canada and neither should be asserted in a bid without confirmation.")
+                  "fact about Alpha Air and neither should be asserted in a bid without confirmation.")
     ws.cell(row=warn, column=1).font = Font(size=9, italic=True, color=AC_RED)
     for c, w in zip("ABC", (34, 62, 12)):
         ws.column_dimensions[c].width = w
@@ -165,7 +165,7 @@ def main():
         ])
     sheet(wb, "Master",
           ["PID", "L1", "L1 Domain", "L2", "L2 Group", "L3 Process", "Status", "Description",
-           "Trigger", "Outcome", "Air Canada notes", "Steps", "Systems", "KPIs", "Risks", "URL path"],
+           "Trigger", "Outcome", "Alpha Air notes", "Steps", "Systems", "KPIs", "Risks", "URL path"],
           master,
           [15, 6, 26, 6, 26, 42, 12, 60, 42, 42, 62, 7, 44, 52, 58, 46],
           table_name="MasterTbl")
@@ -231,7 +231,7 @@ def main():
               rows_d, [15, 6, 28, 44, 12, 7, 62, 44, 52],
               table_name=f'Tbl{d["code"]}')
 
-    out = os.path.join(ROOT, "data", "AirCanada_Process_Catalog.xlsx")
+    out = os.path.join(ROOT, "data", "AlphaAir_Process_Catalog.xlsx")
     wb.save(out)
     print(f"Wrote {out} ({os.path.getsize(out)/1024:.0f} KB)")
     print(f"  {len(wb.sheetnames)} tabs: {', '.join(wb.sheetnames[:6])} ...")

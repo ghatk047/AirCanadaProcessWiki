@@ -1,0 +1,275 @@
+<!DOCTYPE html>
+<html lang="en" data-theme="light">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>AC-CG-GH-03 Cold Chain and Pharma Handling &middot; Alpha Air Process Wiki</title>
+<meta name="description" content="Alpha Air business process and systems reference. AC-CG-GH-03 Cold Chain and Pharma Handling.">
+<link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'><text y='.9em' font-size='90'>&#127809;</text></svg>">
+<link rel="stylesheet" href="../../../assets/css/wiki.css">
+<script>window.AC_ROOT="../../../";window.AC_NAV={prev:"../../../alpha-air-cargo/ground-handling-uld/ac-cg-gh-02/",next:"../../../alpha-air-cargo/ground-handling-uld/ac-cg-gh-04/"};
+(function(){try{var t=localStorage.getItem('ac-theme');
+if(!t)t=matchMedia('(prefers-color-scheme: dark)').matches?'dark':'light';
+document.documentElement.setAttribute('data-theme',t);}catch(e){}})();</script>
+</head>
+<body>
+<div id="progress-bar"></div>
+<header class="topbar">
+  <button class="tb-btn" id="mob-menu" style="display:none" aria-label="Menu">&#9776;</button>
+  <a class="brand" href="../../../index.html"><span class="leaf">&#127809;</span>
+    <span><span class="ac">Alpha Air</span> Process Wiki</span></a>
+  <span class="badge-alpha-rewards">Alpha Rewards</span>
+  <div class="spacer"></div>
+  <div class="tb-search">
+    <input id="search-input" type="search" placeholder="Search processes, steps, systems&hellip;"
+           autocomplete="off" spellcheck="false" aria-label="Search">
+    <span class="kbd">/</span>
+  </div>
+  <button class="tb-btn" id="theme-btn" aria-label="Toggle theme">&#127769; <span class="lbl">Dark</span></button>
+  <a class="tb-btn" href="../../../ea-diagrams/">&#128506; <span class="lbl">EA</span></a>
+</header>
+<div id="search-results"></div>
+<aside class="sidebar" id="sidebar">
+<div class="sb-head">
+<button class="sb-toggle" id="sb-toggle" title="Toggle sidebar  [" aria-label="Toggle sidebar">&#9776;</button>
+<span class="sb-title">Process Domains</span>
+</div>
+<nav>
+<div class="l1-block"><a class="l1-link" href="../../../network-planning-scheduling/"><span class="ic">🗺</span><span class="sb-label">Network Planning &amp; Scheduling</span><span class="cnt">30</span></a>
+<div class="l2-block">
+<a class="l2-link" href="../../../network-planning-scheduling/schedule-planning-design/">Schedule Planning &amp; Design</a>
+<a class="l2-link" href="../../../network-planning-scheduling/fleet-assignment-rotation/">Fleet Assignment &amp; Rotation</a>
+<a class="l2-link" href="../../../network-planning-scheduling/slots-alliance-codeshare/">Slots, Alliance &amp; Codeshare</a>
+<a class="l2-link" href="../../../network-planning-scheduling/network-performance-monitoring/">Network Performance &amp; Monitoring</a>
+</div></div>
+<div class="l1-block"><a class="l1-link" href="../../../revenue-management-pricing/"><span class="ic">📈</span><span class="sb-label">Revenue Management &amp; Pricing</span><span class="cnt">30</span></a>
+<div class="l2-block">
+<a class="l2-link" href="../../../revenue-management-pricing/inventory-yield-control/">Inventory &amp; Yield Control</a>
+<a class="l2-link" href="../../../revenue-management-pricing/pricing-fare-filing/">Pricing &amp; Fare Filing</a>
+<a class="l2-link" href="../../../revenue-management-pricing/ancillary-merchandising/">Ancillary &amp; Merchandising</a>
+<a class="l2-link" href="../../../revenue-management-pricing/rm-analytics-performance/">RM Analytics &amp; Performance</a>
+</div></div>
+<div class="l1-block"><a class="l1-link" href="../../../alpha-rewards-loyalty/"><span class="ic">🍁</span><span class="sb-label">Alpha Rewards Loyalty</span><span class="cnt">24</span></a>
+<div class="l2-block">
+<a class="l2-link" href="../../../alpha-rewards-loyalty/enrolment-member-identity/">Enrolment &amp; Member Identity</a>
+<a class="l2-link" href="../../../alpha-rewards-loyalty/redemption/">Redemption</a>
+<a class="l2-link" href="../../../alpha-rewards-loyalty/partner-co-brand-accrual/">Partner &amp; Co-Brand Accrual</a>
+<a class="l2-link" href="../../../alpha-rewards-loyalty/alpha-tier-management/">Alpha Tier Management</a>
+</div></div>
+<div class="l1-block"><a class="l1-link" href="../../../customer-experience-channels/"><span class="ic">💬</span><span class="sb-label">Customer Experience &amp; Channels</span><span class="cnt">24</span></a>
+<div class="l2-block">
+<a class="l2-link" href="../../../customer-experience-channels/digital-channels/">Digital Channels</a>
+<a class="l2-link" href="../../../customer-experience-channels/contact-centre/">Contact Centre</a>
+<a class="l2-link" href="../../../customer-experience-channels/special-services-accessibility/">Special Services &amp; Accessibility</a>
+<a class="l2-link" href="../../../customer-experience-channels/complaints-appr-claims/">Complaints, APPR &amp; Claims</a>
+</div></div>
+<div class="l1-block"><a class="l1-link" href="../../../flight-operations-dispatch/"><span class="ic">✈</span><span class="sb-label">Flight Operations &amp; Dispatch</span><span class="cnt">24</span></a>
+<div class="l2-block">
+<a class="l2-link" href="../../../flight-operations-dispatch/flight-planning-dispatch/">Flight Planning &amp; Dispatch</a>
+<a class="l2-link" href="../../../flight-operations-dispatch/weather-notam-nav-data/">Weather, NOTAM &amp; Nav Data</a>
+<a class="l2-link" href="../../../flight-operations-dispatch/ops-control-irrop-recovery/">Ops Control &amp; IRROP Recovery</a>
+<a class="l2-link" href="../../../flight-operations-dispatch/safety-occurrence-reporting/">Safety &amp; Occurrence Reporting</a>
+</div></div>
+<div class="l1-block"><a class="l1-link" href="../../../crew-management/"><span class="ic">👨‍✈</span><span class="sb-label">Crew Management</span><span class="cnt">24</span></a>
+<div class="l2-block">
+<a class="l2-link" href="../../../crew-management/crew-planning-pairing/">Crew Planning &amp; Pairing</a>
+<a class="l2-link" href="../../../crew-management/rostering-bidding/">Rostering &amp; Bidding</a>
+<a class="l2-link" href="../../../crew-management/day-of-operations-crew-tracking/">Day-of-Operations Crew Tracking</a>
+<a class="l2-link" href="../../../crew-management/crew-compliance-training-pay/">Crew Compliance, Training &amp; Pay</a>
+</div></div>
+<div class="l1-block"><a class="l1-link" href="../../../ground-operations-airports/"><span class="ic">🛫</span><span class="sb-label">Ground Operations &amp; Airports</span><span class="cnt">24</span></a>
+<div class="l2-block">
+<a class="l2-link" href="../../../ground-operations-airports/check-in-dcs-boarding/">Check-In, DCS &amp; Boarding</a>
+<a class="l2-link" href="../../../ground-operations-airports/baggage/">Baggage</a>
+<a class="l2-link" href="../../../ground-operations-airports/gate-turnaround-resource/">Gate, Turnaround &amp; Resource</a>
+<a class="l2-link" href="../../../ground-operations-airports/premium-lounge-vip-handling/">Premium, Lounge &amp; VIP Handling</a>
+</div></div>
+<div class="l1-block"><a class="l1-link" href="../../../maintenance-engineering/"><span class="ic">🔧</span><span class="sb-label">Maintenance &amp; Engineering</span><span class="cnt">24</span></a>
+<div class="l2-block">
+<a class="l2-link" href="../../../maintenance-engineering/line-maintenance/">Line Maintenance</a>
+<a class="l2-link" href="../../../maintenance-engineering/heavy-base-maintenance/">Heavy &amp; Base Maintenance</a>
+<a class="l2-link" href="../../../maintenance-engineering/engineering-reliability/">Engineering &amp; Reliability</a>
+<a class="l2-link" href="../../../maintenance-engineering/airworthiness-records-quality/">Airworthiness, Records &amp; Quality</a>
+</div></div>
+<div class="l1-block"><a class="l1-link active" href="../../../alpha-air-cargo/"><span class="ic">📦</span><span class="sb-label">Alpha Air Cargo</span><span class="cnt">20</span></a>
+<div class="l2-block">
+<a class="l2-link" href="../../../alpha-air-cargo/capacity-booking/">Capacity &amp; Booking</a>
+<a class="l2-link active" href="../../../alpha-air-cargo/ground-handling-uld/">Ground Handling &amp; ULD</a>
+<a class="l3-link" href="../../../alpha-air-cargo/ground-handling-uld/ac-cg-gh-01/">Cargo Acceptance and Warehouse Receipt</a>
+<a class="l3-link" href="../../../alpha-air-cargo/ground-handling-uld/ac-cg-gh-02/">ULD Build Up and Load Planning</a>
+<a class="l3-link active" href="../../../alpha-air-cargo/ground-handling-uld/ac-cg-gh-03/">Cold Chain and Pharma Handling</a>
+<a class="l3-link" href="../../../alpha-air-cargo/ground-handling-uld/ac-cg-gh-04/">Cargo Transfer and Interline Handover</a>
+<a class="l3-link" href="../../../alpha-air-cargo/ground-handling-uld/ac-cg-gh-05/">Cargo Delivery and Proof of Delivery</a>
+<a class="l2-link" href="../../../alpha-air-cargo/customs-pact-dangerous-goods/">Customs, PACT &amp; Dangerous Goods</a>
+<a class="l2-link" href="../../../alpha-air-cargo/cargo-revenue-performance/">Cargo Revenue &amp; Performance</a>
+</div></div>
+<div class="l1-block"><a class="l1-link" href="../../../information-technology-security/"><span class="ic">🖥</span><span class="sb-label">Information Technology &amp; Security</span><span class="cnt">20</span></a>
+<div class="l2-block">
+<a class="l2-link" href="../../../information-technology-security/service-management-user-support/">Service Management &amp; User Support</a>
+<a class="l2-link" href="../../../information-technology-security/cybersecurity-identity/">Cybersecurity &amp; Identity</a>
+<a class="l2-link" href="../../../information-technology-security/data-engineering-integration/">Data Engineering &amp; Integration</a>
+<a class="l2-link" href="../../../information-technology-security/ai-ml-platform/">AI &amp; ML Platform</a>
+</div></div>
+<div class="l1-block"><a class="l1-link" href="../../../finance-procurement-treasury/"><span class="ic">💰</span><span class="sb-label">Finance, Procurement &amp; Treasury</span><span class="cnt">20</span></a>
+<div class="l2-block">
+<a class="l2-link" href="../../../finance-procurement-treasury/revenue-accounting/">Revenue Accounting</a>
+<a class="l2-link" href="../../../finance-procurement-treasury/procure-to-pay/">Procure-to-Pay</a>
+<a class="l2-link" href="../../../finance-procurement-treasury/treasury-risk/">Treasury &amp; Risk</a>
+<a class="l2-link" href="../../../finance-procurement-treasury/planning-analysis/">Planning &amp; Analysis</a>
+</div></div>
+<div class="l1-block"><a class="l1-link" href="../../../human-resources-labour/"><span class="ic">👥</span><span class="sb-label">Human Resources &amp; Labour</span><span class="cnt">20</span></a>
+<div class="l2-block">
+<a class="l2-link" href="../../../human-resources-labour/talent-acquisition/">Talent Acquisition</a>
+<a class="l2-link" href="../../../human-resources-labour/workforce-management-payroll/">Workforce Management &amp; Payroll</a>
+<a class="l2-link" href="../../../human-resources-labour/labour-relations/">Labour Relations</a>
+<a class="l2-link" href="../../../human-resources-labour/engagement-learning-inclusion/">Engagement, Learning &amp; Inclusion</a>
+</div></div>
+<div class="sb-section-title">Enterprise Architecture</div>
+<div class="l1-block"><a class="l1-link" href="../../../ea-diagrams/"><span class="ic">&#128506;</span><span class="sb-label">EA Diagrams</span><span class="cnt">28</span></a></div>
+</nav></aside>
+<div class="breadcrumb"><a href="../../../index.html">Home</a><span class="sep">&rsaquo;</span><a href="../../">Alpha Air Cargo</a><span class="sep">&rsaquo;</span><a href="../">Ground Handling &amp; ULD</a><span class="sep">&rsaquo;</span><span class="cur">AC-CG-GH-03</span></div>
+<main class="content">
+<div class="page has-toc">
+<div class="page-main"><div class="page-head">
+  <button class="pid-badge" data-pid="AC-CG-GH-03" title="Click to copy the process ID">
+    AC-CG-GH-03<span class="copy-ic">&#128203;</span></button>
+  <span class="updated">Updated 2026-08-18</span>
+</div>
+<h1>Cold Chain and Pharma Handling</h1>
+<h2 id="bpmn">Process flow</h2>
+<div class="diagram-wrap"><span class="dg-hint">Click to zoom</span><img src="../../../assets/img/ac-cg-gh-03.png" alt="Cold Chain and Pharma Handling process flow" loading="lazy"></div>
+
+<h2 id="steps">Process steps</h2>
+<div class="phase-group" data-phase-id="AC-CG-GH-03-1">
+  <div class="phase-head"><span class="ph-chev">&#9660;</span>
+    <span class="ph-name">Phase 1 &mdash; Temperature-controlled acceptance</span>
+    <span class="ph-n">1 steps</span></div>
+  <div class="phase-body"><div class="tbl-wrap"><table>
+  <thead><tr><th>Step</th><th>Activity</th><th>Role</th><th>System</th><th>Input</th>
+  <th>Output</th><th>KPI</th><th>Dec</th><th>Exc</th><th>Pain point</th></tr></thead>
+  <tbody><tr>
+<td class="c-step">1.1</td>
+<td><b>Accept shipment into temperature-controlled storage</b></td>
+<td>Cargo Warehouse Agent</td>
+<td><span class="tag champ" data-tooltip="IoT sensor tracking for cargo condition, location and cold-chain compliance. [OnAsset - evidence B]">OnAsset Vision<span class="tier tier-B" title="Indicated - job postings, technographics or trade press">B</span></span></td>
+<td>Cold chain or pharma shipment</td>
+<td>Accepted shipment in controlled storage</td>
+<td>Accepted within the required temperature window at 100 percent</td>
+<td class="c-flag"><span class="no">N</span></td>
+<td class="c-flag"><span class="no">N</span></td>
+<td>A shipment arriving already outside its temperature range at acceptance needs immediate escalation, not silent storage</td>
+</tr></tbody></table></div></div>
+</div><div class="phase-group" data-phase-id="AC-CG-GH-03-2">
+  <div class="phase-head"><span class="ph-chev">&#9660;</span>
+    <span class="ph-name">Phase 2 &mdash; Storage and transport monitoring</span>
+    <span class="ph-n">2 steps</span></div>
+  <div class="phase-body"><div class="tbl-wrap"><table>
+  <thead><tr><th>Step</th><th>Activity</th><th>Role</th><th>System</th><th>Input</th>
+  <th>Output</th><th>KPI</th><th>Dec</th><th>Exc</th><th>Pain point</th></tr></thead>
+  <tbody><tr>
+<td class="c-step">2.1</td>
+<td><b>Monitor temperature continuously through storage</b></td>
+<td>Cargo Warehouse Agent</td>
+<td><span class="tag champ" data-tooltip="IoT sensor tracking for cargo condition, location and cold-chain compliance. [OnAsset - evidence B]">OnAsset Vision<span class="tier tier-B" title="Indicated - job postings, technographics or trade press">B</span></span></td>
+<td>Stored shipment</td>
+<td>Continuous temperature monitoring</td>
+<td>Monitored continuously with zero gaps for 100 percent of cold chain shipments</td>
+<td class="c-flag"><span class="no">N</span></td>
+<td class="c-flag"><span class="no">N</span></td>
+<td>A monitoring gap during storage, even briefly, undermines the ability to demonstrate continuous compliance</td>
+</tr><tr>
+<td class="c-step">2.2</td>
+<td><b>Detect and escalate temperature excursion</b></td>
+<td>Cargo Warehouse Agent</td>
+<td><span class="tag champ" data-tooltip="IoT sensor tracking for cargo condition, location and cold-chain compliance. [OnAsset - evidence B]">OnAsset Vision<span class="tier tier-B" title="Indicated - job postings, technographics or trade press">B</span></span></td>
+<td>Monitoring data outside range</td>
+<td>Escalated excursion alert</td>
+<td>Escalated within 5 minutes of a detected excursion at 100 percent</td>
+<td class="c-flag"><span class="yes">Y</span></td>
+<td class="c-flag"><span class="no">N</span></td>
+<td>An excursion not immediately escalated risks the shipment being loaded despite a compromised cold chain</td>
+</tr></tbody></table></div></div>
+</div><div class="phase-group" data-phase-id="AC-CG-GH-03-3">
+  <div class="phase-head"><span class="ph-chev">&#9660;</span>
+    <span class="ph-name">Phase 3 &mdash; Loading confirmation</span>
+    <span class="ph-n">1 steps</span></div>
+  <div class="phase-body"><div class="tbl-wrap"><table>
+  <thead><tr><th>Step</th><th>Activity</th><th>Role</th><th>System</th><th>Input</th>
+  <th>Output</th><th>KPI</th><th>Dec</th><th>Exc</th><th>Pain point</th></tr></thead>
+  <tbody><tr>
+<td class="c-step">3.1</td>
+<td><b>Confirm temperature-controlled loading</b></td>
+<td>Cargo Warehouse Agent</td>
+<td><span class="tag champ" data-tooltip="Cargo warehouse and ground handling execution, ULD build-up and breakdown. [CHAMP - evidence A]">Cargospot neo Handling<span class="tier tier-A" title="Confirmed - vendor or Alpha Air public source">A</span></span></td>
+<td>Compliant shipment</td>
+<td>Confirmed loading with maintained temperature</td>
+<td>Confirmed for 100 percent of cold chain shipments before departure at 100 percent</td>
+<td class="c-flag"><span class="no">N</span></td>
+<td class="c-flag"><span class="no">N</span></td>
+<td>The temperature control obligation continues through loading and does not end at warehouse storage</td>
+</tr></tbody></table></div></div>
+</div>
+
+<h2 id="lanes">Swim lanes</h2>
+<div class="lanes"><div class="lane"><span class="swatch" style="background:#D2001F"></span><span>Cargo Warehouse Agent</span><span class="lane-steps">1.1 2.1 2.2 3.1</span></div></div>
+
+<h2 id="systems">Systems touched</h2>
+<div class="card"><span class="tag champ" data-tooltip="IoT sensor tracking for cargo condition, location and cold-chain compliance. [OnAsset - evidence B]">OnAsset Vision<span class="tier tier-B" title="Indicated - job postings, technographics or trade press">B</span></span><span class="tag champ" data-tooltip="Cargo warehouse and ground handling execution, ULD build-up and breakdown. [CHAMP - evidence A]">Cargospot neo Handling<span class="tier tier-A" title="Confirmed - vendor or Alpha Air public source">A</span></span></div>
+
+<h2 id="kpis">Key performance indicators</h2>
+<ul class="bullets"><li>Monitored continuously with zero gaps for 100 percent of cold chain shipments</li><li>Escalated within 5 minutes of a detected excursion at 100 percent</li><li>Confirmed for 100 percent of cold chain shipments before departure at 100 percent</li><li>Temperature excursion incidents resulting in shipment loss below target</li></ul>
+
+<h2 id="risks">Risks and control points</h2>
+<ul class="bullets risk"><li>A temperature excursion in cold chain cargo rendering a pharmaceutical shipment unusable</li><li>A monitoring gap during storage undermining the ability to demonstrate continuous compliance</li><li>An excursion not immediately escalated risking loading despite a compromised cold chain</li><li>The temperature control obligation continuing through loading, not ending at warehouse storage</li></ul>
+
+<div class="pager">
+  <a class="prev" href="../../../alpha-air-cargo/ground-handling-uld/ac-cg-gh-02/"><span class="pg-l">&larr; Previous  K</span><span class="pg-n">ULD Build Up and Load Planning</span></a>
+  <a class="next" href="../../../alpha-air-cargo/ground-handling-uld/ac-cg-gh-04/"><span class="pg-l">Next  J &rarr;</span><span class="pg-n">Cargo Transfer and Interline Handover</span></a>
+</div></div><aside class="toc">
+  <div class="toc-t">On this page</div>
+  <a href="#bpmn">Process flow</a>
+  <a href="#steps">Process steps</a>
+  <a href="#lanes">Swim lanes</a>
+  <a href="#systems">Systems</a>
+  <a href="#kpis">KPIs</a>
+  <a href="#risks">Risks</a>
+</aside>
+</div>
+<div class="foot">
+<b>Alpha Air Process Wiki</b> &mdash; process and systems reference compiled from public sources
+for IT Application Management and User Support illustration.
+Built 2026-08-21. Every system carries an evidence tier: tier C is an industry pattern and tier U is an open
+question, and neither should be asserted as fact about Alpha Air without confirmation in discovery.
+Not affiliated with or endorsed by any company. Alpha is a placeholder name.
+</div>
+</main>
+<div id="lightbox" role="dialog" aria-label="Diagram viewer">
+  <div class="lb-bar">
+    <button id="lb-out" title="Zoom out  -">&minus;</button>
+    <span id="lb-zoom-pct">100%</span>
+    <button id="lb-in" title="Zoom in  +">+</button>
+    <button id="lb-reset" title="Reset  0">&#8634;</button>
+    <button id="lb-open" title="Open full size">&#8599;</button>
+    <button id="lb-close" title="Close  Esc">&times;</button>
+  </div>
+  <div class="lb-stage"><img id="lb-img" alt="Diagram"></div>
+  <div class="lb-title" id="lb-title"></div>
+</div>
+<div id="kbd-help"><div class="kh-box">
+  <h3>Keyboard shortcuts</h3>
+  <dl>
+    <dt>/</dt><dd>Focus search</dd>
+    <dt>J</dt><dd>Next process</dd>
+    <dt>K</dt><dd>Previous process</dd>
+    <dt>D</dt><dd>Toggle dark mode</dd>
+    <dt>[</dt><dd>Collapse or expand sidebar</dd>
+    <dt>P</dt><dd>Print this page</dd>
+    <dt>+ &minus; 0</dt><dd>Zoom in the diagram viewer</dd>
+    <dt>Esc</dt><dd>Close overlays</dd>
+    <dt>?</dt><dd>This help</dd>
+  </dl>
+</div></div>
+<button id="back-to-top" title="Back to top" aria-label="Back to top">&uarr;</button>
+<script src="../../../assets/js/wiki.js"></script>
+</body>
+</html>

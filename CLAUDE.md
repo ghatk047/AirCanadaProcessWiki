@@ -1,23 +1,23 @@
-# Air Canada Process Wiki — agent instructions
+# Alpha Air Process Wiki — agent instructions
 
 ## What this is
 
-A GitHub Pages wiki documenting Air Canada's business processes and the systems that
-carry them. It is a **pre-sales artifact** for IT Application Management and User
-Support work, written to be read by an Air Canada CIO. Everything in it must survive
+A GitHub Pages wiki documenting Alpha Air's business processes and the systems that
+carry them. It is a **reference artifact** for IT Application Management and User
+Support work, written to be read by an Alpha Air CIO. Everything in it must survive
 that reader.
 
 ## The single hard rule
 
-**Never assert a system Air Canada does not run.** Naming a competitor's install as
+**Never assert a system Alpha Air does not run.** Naming a competitor's install as
 theirs is disqualifying. `scripts/ac_systems.py` is the only source of truth for
 system names, and every system carries an evidence tier:
 
 | Tier | Meaning | Use in a bid |
 |---|---|---|
-| A | Confirmed — Air Canada or vendor public source | Assert freely |
+| A | Confirmed — Alpha Air or vendor public source | Assert freely |
 | B | Indicated — job postings, technographics, trade press | Assert with attribution |
-| C | Industry pattern — **not** evidenced for Air Canada | Never assert; frame as a question |
+| C | Industry pattern — **not** evidenced for Alpha Air | Never assert; frame as a question |
 | U | Unknown — open discovery question | Surface as a discovery item |
 
 The four U-tier entries (integration middleware, SIEM and SOC, workforce identity,
@@ -56,12 +56,12 @@ phases and steps, which is what keeps every diagram valid.
 
 Each process needs: 3 phases, 8–14 steps, 5 KPIs, 5 risks. Steps carry role, system,
 input, output, KPI, decision/exception flags and a **real** pain point. Roles must be
-Air Canada–specific ("YYZ Operations Control Duty Manager", "APPR Adjudicator",
-"Aeroplan Member Services Agent"), never generic.
+Alpha Air–specific ("YYZ Operations Control Duty Manager", "APPR Adjudicator",
+"Alpha Rewards Member Services Agent"), never generic.
 
 Anchor content on real, evidenced pain: the CTA/APPR complaint backlog and the 2026
-arbitration pilot, the June 2023 ops-control outage, the Jazz and PAL Express operator
-seam, the Cargospot cutover double-entry window, and the Moffatt v. Air Canada
+arbitration pilot, the June 2023 ops-control outage, the Alpha Regional and PAL Express operator
+seam, the Cargospot cutover double-entry window, and the Moffatt v. Alpha Air
 chatbot ruling that makes human-in-loop governance mandatory rather than optional.
 
 ## Mermaid rules (violations break mmdc)
@@ -91,7 +91,7 @@ collapses distinct groups that share a code (CX-CC and CM-CC both slug to "cc").
 
 ## Conventions
 
-- Air Canada red `#D2001F`, black `#1A1A1A`. Never navy or orange.
+- Alpha Air red `#D2001F`, black `#1A1A1A`. Never navy or orange.
 - Canadian and British spelling in prose ("optimisation", "programme", "labour")
 - PID format `AC-{L1}-{L2}-{NN}`
 - Prose: plain declarative sentences. No marketing register, no em dashes in

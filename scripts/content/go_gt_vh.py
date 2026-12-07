@@ -225,13 +225,13 @@ P("AC-GO-GT-06",
 
 # ── VH: Premium, Lounge and VIP Handling ────────────────────────────────────
 P("AC-GO-VH-01",
-  desc="Maple Leaf Lounge access is controlled at the entrance, verifying eligibility by Altitude tier, "
+  desc="Maple Leaf Lounge access is controlled at the entrance, verifying eligibility by Alpha Tier, "
        "Star Alliance Gold status, day pass purchase or premium cabin ticket.",
   trig="A customer presents at a Maple Leaf Lounge entrance requesting access.",
   out="Correctly verified lounge access, admitting eligible customers and consistently declining "
       "ineligible ones.",
   note="Lounge access eligibility draws on several independent entitlement sources simultaneously, "
-      "Altitude tier, alliance status, cabin of travel and day pass purchase, which means the verification "
+      "Alpha Tier, alliance status, cabin of travel and day pass purchase, which means the verification "
       "check has to correctly evaluate all of them rather than any single one.",
   phases=["Eligibility verification", "Access decision", "Capacity management"],
   steps=[
@@ -239,14 +239,14 @@ P("AC-GO-VH-01",
       "Presented boarding pass or membership card","Verified identity against booking or membership",
       "Verified for 100 percent of lounge access attempts at 100 percent","N","N",
       "Same-day standby or gate changes can mean the boarding pass presented does not immediately match the system record"),
-    S("2.1","Determine eligibility source","Lounge Agent","Aeroplan Platform",
+    S("2.1","Determine eligibility source","Lounge Agent","Alpha Rewards Platform",
       "Verified identity","Determined eligibility basis",
       "Determined correctly at 98 percent of access attempts","Y","N",
-      "Star Alliance Gold recognition and Altitude tier are evaluated through separate systems that both need to be checked"),
-    S("2.2","Process day pass or guest purchase where applicable","Lounge Agent","aircanada.com",
+      "Star Alliance Gold recognition and Alpha Tier are evaluated through separate systems that both need to be checked"),
+    S("2.2","Process day pass or guest purchase where applicable","Lounge Agent","alpha.example",
       "Non-eligible customer requesting paid access","Processed purchase",
       "Processed within 2 minutes at 90 percent","N","N",
-      "Guest pass entitlement rules differ by Altitude tier and are easy to apply inconsistently"),
+      "Guest pass entitlement rules differ by Alpha Tier and are easy to apply inconsistently"),
     S("3.1","Manage lounge capacity at peak periods","Lounge Agent","Amadeus Altea Customer Management",
       "Current lounge occupancy","Managed capacity against comfortable occupancy target",
       "Occupancy managed within comfortable capacity for 90 percent of operating hours","N","N",
@@ -256,7 +256,7 @@ P("AC-GO-VH-01",
         "Determined correctly at 98 percent of access attempts",
         "Processed within 2 minutes at 90 percent",
         "Occupancy managed within comfortable capacity for 90 percent of operating hours"],
-  risks=["Star Alliance Gold recognition and Altitude tier being evaluated through separate systems both needing verification",
+  risks=["Star Alliance Gold recognition and Alpha Tier being evaluated through separate systems both needing verification",
          "Guest pass entitlement rules differing by tier and being easy to apply inconsistently",
          "A lounge at capacity having no clean mechanism to manage further eligible arrivals gracefully",
          "A same-day standby or gate change meaning the presented boarding pass does not immediately match the system"])
@@ -310,7 +310,7 @@ P("AC-GO-VH-03",
       "other tier below it.",
   phases=["VIP identification and briefing", "Personalised handling", "Disruption priority"],
   steps=[
-    S("1.1","Identify and brief stations on VIP travel","VIP Services Coordinator","Aeroplan Platform",
+    S("1.1","Identify and brief stations on VIP travel","VIP Services Coordinator","Alpha Rewards Platform",
       "Booked Super Elite or VIP itinerary","Station briefing on upcoming VIP travel",
       "Briefed at least 24 hours ahead for 95 percent of VIP travel","N","N",
       "Last-minute bookings compress or eliminate the advance briefing window"),
@@ -339,19 +339,19 @@ P("AC-GO-VH-03",
 P("AC-GO-VH-04",
   desc="Star Alliance Gold members are recognised at the airport with priority services equivalent to Air "
        "Canada's own Altitude entitlement, regardless of which alliance carrier they are flying.",
-  trig="A Star Alliance Gold member presents at an Air Canada touchpoint, whether flying Air Canada or a "
-       "partner carrier through an Air Canada station.",
+  trig="A Star Alliance Gold member presents at an Alpha Air touchpoint, whether flying Alpha Air or a "
+       "partner carrier through an Alpha Air station.",
   out="Consistent priority recognition delivered to Star Alliance Gold members matching the alliance-wide "
       "reciprocal standard.",
   note="Reciprocal recognition is a genuine alliance-wide commitment, not a courtesy, so a station "
-      "under-delivering on it affects Air Canada's standing within Star Alliance, not just the individual "
+      "under-delivering on it affects Alpha Air's standing within Star Alliance, not just the individual "
       "member's experience.",
   phases=["Gold status verification", "Reciprocal service delivery", "Alliance standard compliance"],
   steps=[
     S("1.1","Verify Star Alliance Gold status","Ground Services Agent","Star Alliance Interline",
       "Presented alliance membership","Verified Gold status",
       "Verified for 100 percent of presented alliance memberships at 100 percent","N","N",
-      "Partner carrier status verification depends on a system link Air Canada does not fully control"),
+      "Partner carrier status verification depends on a system link Alpha Air does not fully control"),
     S("2.1","Deliver reciprocal priority services","Ground Services Agent","Amadeus Altea DCS",
       "Verified Gold status","Delivered priority services",
       "Delivered matching the Altitude-equivalent standard at 95 percent","N","N",
@@ -359,20 +359,20 @@ P("AC-GO-VH-04",
     S("2.2","Provide lounge access per alliance agreement","Lounge Agent","Star Alliance Interline",
       "Verified Gold status","Lounge access granted",
       "Access granted correctly for 100 percent of eligible Gold members","Y","N",
-      "Lounge eligibility by cabin and status combination has specific alliance rules that differ from Air Canada's own tier rules"),
+      "Lounge eligibility by cabin and status combination has specific alliance rules that differ from Alpha Air's own tier rules"),
     S("3.1","Monitor reciprocal service compliance","Ground Services Agent","Salesforce Service Cloud",
       "Delivered service","Compliance assessment against alliance standard",
       "Assessed each reporting cycle for 100 percent of stations","N","N",
-      "Under-delivery on reciprocal recognition reflects on Air Canada's standing within Star Alliance, not just the member's experience"),
+      "Under-delivery on reciprocal recognition reflects on Alpha Air's standing within Star Alliance, not just the member's experience"),
   ],
   kpis=["Verified for 100 percent of presented alliance memberships at 100 percent",
         "Delivered matching the Altitude-equivalent standard at 95 percent",
         "Access granted correctly for 100 percent of eligible Gold members",
         "Reciprocal service compliance assessed each cycle for 100 percent of stations"],
-  risks=["Partner carrier status verification depending on a system link Air Canada does not fully control",
+  risks=["Partner carrier status verification depending on a system link Alpha Air does not fully control",
          "Front-line staff not correctly knowing what the reciprocal standard actually entitles a Gold member to",
-         "Under-delivery on reciprocal recognition affecting Air Canada's standing within Star Alliance",
-         "Lounge eligibility rules by cabin and status combination differing from Air Canada's own tier rules"])
+         "Under-delivery on reciprocal recognition affecting Alpha Air's standing within Star Alliance",
+         "Lounge eligibility rules by cabin and status combination differing from Alpha Air's own tier rules"])
 
 P("AC-GO-VH-05",
   desc="Priority baggage is delivered first at the arrival carousel for premium and top-tier passengers, "
@@ -429,7 +429,7 @@ P("AC-GO-VH-06",
       "Identified failure","Coordinated recovery plan across ground, lounge and customer relations",
       "Coordinated within 30 minutes of identification at 90 percent","N","N",
       "Coordination across three separate functions under time pressure is harder than a single-function response"),
-    S("2.2","Determine proportionate recovery gesture","VIP Services Coordinator","Aeroplan Platform",
+    S("2.2","Determine proportionate recovery gesture","VIP Services Coordinator","Alpha Rewards Platform",
       "Coordinated plan","Determined recovery gesture",
       "Determined within delegated authority at 95 percent","Y","N",
       "Recovery for this segment has to be proportionate to both the failure and the relationship value at stake"),

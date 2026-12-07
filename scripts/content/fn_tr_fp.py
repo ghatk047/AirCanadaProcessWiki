@@ -4,7 +4,7 @@ from content_lib import P, S
 
 # ── TR: Treasury and Risk ───────────────────────────────────────────────────
 P("AC-FN-TR-01",
-  desc="Air Canada's daily cash position is monitored and managed across accounts and currencies, ensuring "
+  desc="Alpha Air's daily cash position is monitored and managed across accounts and currencies, ensuring "
        "sufficient liquidity is available for operational needs, including the payment runs covered in "
        "AC-FN-AP-04.",
   trig="The daily cash position monitoring cycle runs.",
@@ -42,12 +42,12 @@ P("AC-FN-TR-01",
 
 P("AC-FN-TR-02",
   desc="Foreign exchange exposure from CAD and USD revenue and cost flows is measured and hedged, "
-       "protecting Air Canada's financial results against adverse currency movement.",
+       "protecting Alpha Air's financial results against adverse currency movement.",
   trig="The recurring FX exposure review cycle runs, or a material currency movement requires an "
        "off-cycle assessment.",
-  out="Measured FX exposure with an appropriate hedging position established within Air Canada's risk "
+  out="Measured FX exposure with an appropriate hedging position established within Alpha Air's risk "
       "tolerance.",
-  note="Air Canada's revenue and cost bases sit in different currency mixes, CAD primary with material USD "
+  note="Alpha Air's revenue and cost bases sit in different currency mixes, CAD primary with material USD "
       "exposure from international operations and aircraft-related costs, which creates a structural "
       "exposure that has to be actively managed rather than something that nets out naturally.",
   phases=["Exposure measurement", "Hedge strategy determination", "Position execution"],
@@ -79,7 +79,7 @@ P("AC-FN-TR-02",
          "Hedge execution timing itself carrying market risk if delayed relative to the exposure measurement"])
 
 P("AC-FN-TR-03",
-  desc="The fuel hedging programme is administered, protecting Air Canada's operating cost base against jet "
+  desc="The fuel hedging programme is administered, protecting Alpha Air's operating cost base against jet "
        "fuel price volatility within a defined risk management framework.",
   trig="The recurring fuel hedging programme review cycle runs, or a material fuel price movement requires "
        "an off-cycle assessment.",
@@ -157,7 +157,7 @@ P("AC-FN-TR-04",
 P("AC-FN-TR-05",
   desc="Card payment acceptance and settlement are managed across customer channels, coordinating with "
        "acquiring banks and card schemes for the full range of ticket and ancillary purchase transactions.",
-  trig="A card payment transaction is processed through any Air Canada customer channel.",
+  trig="A card payment transaction is processed through any Alpha Air customer channel.",
   out="Card payments correctly authorised, settled and reconciled against the acquiring bank's settlement "
       "position.",
   note="Card acceptance sits underneath every digital, contact centre and airport channel that takes "

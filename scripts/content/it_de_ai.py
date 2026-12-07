@@ -43,7 +43,7 @@ P("AC-IT-DE-01",
 
 P("AC-IT-DE-02",
   desc="An interface or API is designed, built and versioned across its lifecycle, governing how internal "
-       "systems and external partners exchange data with Air Canada's platforms.",
+       "systems and external partners exchange data with Alpha Air's platforms.",
   trig="A new interface requirement is identified, or an existing interface requires a version change.",
   out="A documented, versioned interface meeting the consuming system's requirements, deployed with "
       "appropriate backward compatibility.",
@@ -102,7 +102,7 @@ P("AC-IT-DE-03",
     S("2.2","Resolve the delivery issue","Integration Analyst","ITSM Platform",
       "Detected issue","Resolved delivery",
       "Resolved within the defined service level at 90 percent","N","Y",
-      "Resolution can depend on a third-party message routing provider outside Air Canada's direct control"),
+      "Resolution can depend on a third-party message routing provider outside Alpha Air's direct control"),
     S("3.1","Report gateway reliability performance","Integration Analyst","ITSM Platform",
       "Resolved and ongoing issues","Reliability performance report",
       "Reported each reporting cycle at 100 percent","N","N",
@@ -113,7 +113,7 @@ P("AC-IT-DE-03",
         "Resolved within the defined service level at 90 percent",
         "Gateway uptime meeting target each reporting cycle"],
   risks=["A delayed schedule or PNL message having downstream consequences reaching back into network planning",
-         "Resolution depending on a third-party message routing provider outside Air Canada's direct control",
+         "Resolution depending on a third-party message routing provider outside Alpha Air's direct control",
          "This legacy messaging layer's reliability being assumed rather than actively measured given its age",
          "Message volume and format variety across the whole industry making comprehensive monitoring genuinely complex"])
 
@@ -236,7 +236,7 @@ P("AC-IT-AI-02",
   trig="A use case is approved for development following the assessment in AC-IT-AI-01.",
   out="A trained model meeting its defined performance target, ready for the governance and control design "
       "process before production deployment.",
-  note="Model development on Air Canada's data is only as good as the lakehouse feeding it, which makes "
+  note="Model development on Alpha Air's data is only as good as the lakehouse feeding it, which makes "
       "development quality directly dependent on the data engineering discipline in AC-IT-DE-01 rather than "
       "a self-contained activity.",
   phases=["Feature engineering", "Model training", "Performance validation"],
@@ -307,7 +307,7 @@ P("AC-IT-AI-04",
 P("AC-IT-AI-05",
   desc="A customer-facing AI assistant's grounding content is maintained current against the source policy "
        "it references, keeping the assistant's allow-listed knowledge base synchronised with actual, "
-       "current Air Canada policy.",
+       "current Alpha Air policy.",
   trig="A source policy referenced by the virtual assistant's grounding content changes.",
   out="The assistant's grounding content updated to reflect current policy, with the change validated "
       "before it affects live customer-facing responses.",
@@ -316,19 +316,19 @@ P("AC-IT-AI-05",
       "revisits their currency is not really governing anything in an ongoing sense.",
   phases=["Policy change detection", "Grounding content update", "Validation before live effect"],
   steps=[
-    S("1.1","Detect a source policy change","AI Governance Lead","Air Canada Virtual Assistant",
+    S("1.1","Detect a source policy change","AI Governance Lead","Alpha Air Virtual Assistant",
       "Updated policy content in an allow-listed source","Detected policy change",
       "Detected within 24 hours of the policy update at 90 percent","N","N",
       "Detection depends on the policy owner correctly notifying the AI governance function of a change"),
-    S("2.1","Update the assistant's grounding content","AI Governance Lead","Air Canada Virtual Assistant",
+    S("2.1","Update the assistant's grounding content","AI Governance Lead","Alpha Air Virtual Assistant",
       "Detected change","Updated grounding content",
       "Updated within 2 business days of detection at 95 percent","N","N",
       "An update applied incorrectly can introduce a new inconsistency rather than resolving the original one"),
-    S("2.2","Validate updated content against current policy","AI Governance Lead","Air Canada Virtual Assistant",
+    S("2.2","Validate updated content against current policy","AI Governance Lead","Alpha Air Virtual Assistant",
       "Updated grounding content","Validated content",
       "Validated before it affects live responses for 100 percent of updates at 100 percent","Y","N",
       "A grounding update not validated before going live risks stating an incorrect version of the new policy"),
-    S("3.1","Confirm live effect and monitor for residual inconsistency","AI Governance Lead","Air Canada Virtual Assistant",
+    S("3.1","Confirm live effect and monitor for residual inconsistency","AI Governance Lead","Alpha Air Virtual Assistant",
       "Validated update","Confirmed live effect",
       "Confirmed within 24 hours of validation at 100 percent","N","N",
       "A governance framework that approves grounding sources once and never revisits currency is not really governing"),

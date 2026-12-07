@@ -6,10 +6,10 @@ from content_lib import P, S
 P("AC-CX-CC-01",
   desc="An inbound customer service call is handled from IVR routing through resolution, on Amazon Connect "
        "with Salesforce Service Cloud Voice carrying the case record.",
-  trig="A customer calls the Air Canada contact centre for booking, servicing or general enquiry support.",
+  trig="A customer calls the Alpha Air contact centre for booking, servicing or general enquiry support.",
   out="A resolved or appropriately escalated customer interaction, logged as a case with full context "
       "available for any follow-up.",
-  note="Air Canada's contact centre handles a very high monthly IVR call volume, and the interaction record "
+  note="Alpha Air's contact centre handles a very high monthly IVR call volume, and the interaction record "
       "created here is what a later APPR determination or complaint investigation depends on being complete.",
   phases=["Call routing", "Servicing", "Case documentation"],
   steps=[
@@ -81,7 +81,7 @@ P("AC-CX-CC-02",
          "A transaction that completes silently, leaving the customer uncertain whether it worked"])
 
 P("AC-CX-CC-03",
-  desc="Conversations with the Air Canada virtual assistant are handled and escalated to a human agent when "
+  desc="Conversations with the Alpha Air virtual assistant are handled and escalated to a human agent when "
        "the assistant's confidence or authority is insufficient to resolve the request safely.",
   trig="A customer initiates a chat conversation with the virtual assistant through the website or app.",
   out="A resolved conversation within the assistant's governed scope, or a clean escalation to a human agent "
@@ -91,15 +91,15 @@ P("AC-CX-CC-03",
       "just a service design choice.",
   phases=["Conversation handling", "Confidence and scope assessment", "Escalation or resolution"],
   steps=[
-    S("1.1","Process customer message","Contact Centre Agent","Air Canada Virtual Assistant",
+    S("1.1","Process customer message","Contact Centre Agent","Alpha Air Virtual Assistant",
       "Customer message","Interpreted intent and context",
       "Intent interpreted within 2 seconds at 90 percent","N","N",
       "Ambiguous customer phrasing produces a lower-confidence interpretation more often than clear requests"),
-    S("1.2","Ground response against approved policy sources","Contact Centre Agent","Air Canada Virtual Assistant",
+    S("1.2","Ground response against approved policy sources","Contact Centre Agent","Alpha Air Virtual Assistant",
       "Interpreted intent","Response grounded in allow-listed sources",
       "100 percent of responses grounded within the approved source set","Y","N",
       "A response drawing on unapproved or outdated content risks repeating the Moffatt failure mode"),
-    S("2.1","Assess response confidence against escalation threshold","Contact Centre Agent","Air Canada Virtual Assistant",
+    S("2.1","Assess response confidence against escalation threshold","Contact Centre Agent","Alpha Air Virtual Assistant",
       "Grounded response","Confidence score against threshold",
       "Below-threshold responses escalated at 100 percent","Y","N",
       "A threshold set too low still lets an uncertain answer reach the customer"),
@@ -132,7 +132,7 @@ P("AC-CX-CC-04",
       "Live customer interaction","Detected policy question requiring grounded support",
       "Detected within the live interaction for 85 percent of eligible questions","N","N",
       "Detection accuracy depends on interaction content that is not always structured or explicit"),
-    S("2.1","Generate grounded response suggestion","Contact Centre Agent","Air Canada Virtual Assistant",
+    S("2.1","Generate grounded response suggestion","Contact Centre Agent","Alpha Air Virtual Assistant",
       "Detected question","Draft suggested response with source citation",
       "Suggestion generated within 3 seconds at 90 percent","N","N",
       "A suggestion without a visible source citation is harder for the agent to trust and verify quickly"),
@@ -161,7 +161,7 @@ P("AC-CX-CC-05",
        "revision.",
   out="A staffing schedule that meets target service levels at forecast volume, validated through "
       "simulation before commitment.",
-  note="A digital twin lets Air Canada test a staffing scenario against simulated volume before committing "
+  note="A digital twin lets Alpha Air test a staffing scenario against simulated volume before committing "
       "real labour cost to it, which is a materially different discipline from scheduling against a simple "
       "average.",
   phases=["Volume forecasting", "Simulation and scenario testing", "Schedule commitment"],
@@ -248,7 +248,7 @@ P("AC-CX-SS-01",
       "Physical device at check-in","Tagged and accepted device",
       "Accepted and tagged within the standard check-in window at 100 percent","N","N",
       "Battery-powered devices require specific handling documentation under dangerous goods rules"),
-    S("2.2","Track device through handling milestones","Special Services Agent","Air Canada Mobile App",
+    S("2.2","Track device through handling milestones","Special Services Agent","Alpha Air Mobile App",
       "Handling scan events","Real-time device status visible to the customer",
       "Status updated within 10 minutes of each handling milestone at 90 percent","N","N",
       "Device handling scan discipline needs to match the same rigour as checked baggage"),
@@ -326,7 +326,7 @@ P("AC-CX-SS-03",
       "Guardian-provided consent and identification","Verified documentation",
       "Verified before acceptance for 100 percent of unaccompanied minor bookings","N","N",
       "Documentation requirements differ by destination, particularly for international travel"),
-    S("1.2","Accept the minor into Air Canada's care","Special Services Agent","Amadeus Altea DCS",
+    S("1.2","Accept the minor into Alpha Air's care","Special Services Agent","Amadeus Altea DCS",
       "Verified documentation","Formal acceptance with chain of custody record",
       "Chain of custody record initiated at 100 percent of acceptances","Y","N",
       "The acceptance record has to be unambiguous about the exact moment custody transfers from guardian to airline"),

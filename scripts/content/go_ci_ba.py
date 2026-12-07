@@ -24,7 +24,7 @@ P("AC-GO-CI-01",
     S("2.2","Apply excess or special baggage fees","Airport Check-In Agent","Amadeus Anytime Merchandising",
       "Baggage exceeding standard allowance","Applied correct fee",
       "Fee applied correctly against fare family entitlement at 100 percent","N","N",
-      "Fee calculation has to correctly reflect Altitude tier and fare family inclusions"),
+      "Fee calculation has to correctly reflect Alpha Tier and fare family inclusions"),
     S("3.1","Issue boarding pass","Airport Check-In Agent","Amadeus Altea DCS",
       "Verified check-in and accepted baggage","Issued boarding pass",
       "Issued within 3 minutes of transaction start at 90 percent","N","N",
@@ -36,7 +36,7 @@ P("AC-GO-CI-01",
         "Issued within 3 minutes of transaction start at 90 percent"],
   risks=["A slow counter transaction compounding queue length during a peak departure bank",
          "Document requirements varying by destination without the passenger being aware in advance",
-         "Fee calculation not correctly reflecting Altitude tier and fare family baggage entitlements",
+         "Fee calculation not correctly reflecting Alpha Tier and fare family baggage entitlements",
          "The counter absorbing every self-service edge case, straining capacity beyond routine volume"])
 
 P("AC-GO-CI-02",
@@ -45,7 +45,7 @@ P("AC-GO-CI-02",
   trig="A passenger approaches a self-service kiosk to check in.",
   out="A checked-in passenger with an issued boarding pass, or a clean handoff to a staffed counter where "
       "self-service cannot complete the transaction.",
-  note="Kiosk check-in runs on shared common-use infrastructure that Air Canada does not fully control, "
+  note="Kiosk check-in runs on shared common-use infrastructure that Alpha Air does not fully control, "
       "which means kiosk availability and performance depend partly on the airport authority's own "
       "infrastructure management.",
   phases=["Kiosk session initiation", "Self-service check-in", "Completion or handoff"],
@@ -53,7 +53,7 @@ P("AC-GO-CI-02",
     S("1.1","Initiate kiosk session","Airport Check-In Agent","CUPPS",
       "Passenger booking reference or document scan","Initiated kiosk session",
       "Session initiated within 10 seconds at 95 percent","N","N",
-      "Common-use kiosk performance depends partly on infrastructure Air Canada does not directly control"),
+      "Common-use kiosk performance depends partly on infrastructure Alpha Air does not directly control"),
     S("2.1","Process self-service check-in","Airport Check-In Agent","Amadeus Altea DCS",
       "Initiated session","Completed check-in or identified exception",
       "Completed without agent assistance for 80 percent of eligible passengers","N","N",
@@ -71,7 +71,7 @@ P("AC-GO-CI-02",
         "Completed without agent assistance for 80 percent of eligible passengers",
         "Exceptions routed with context preserved for 100 percent of handoffs",
         "Kiosk availability across the network meeting target uptime"],
-  risks=["Kiosk availability and performance depending partly on shared common-use infrastructure Air Canada does not control",
+  risks=["Kiosk availability and performance depending partly on shared common-use infrastructure Alpha Air does not control",
          "International document verification at a kiosk being inherently less thorough than an agent review",
          "A handoff to the counter losing check-in progress and forcing the passenger to restart",
          "Self-service baggage tagging accuracy depending on the passenger applying the tag correctly"])
@@ -115,12 +115,12 @@ P("AC-GO-CI-03",
 
 P("AC-GO-CI-04",
   desc="Boarding is controlled and sequenced at the gate, verifying boarding passes and managing priority "
-       "boarding groups against Altitude tier and fare class entitlements.",
+       "boarding groups against Alpha Tier and fare class entitlements.",
   trig="The boarding process opens for a departing flight.",
   out="All passengers boarded in the correct sequence, verified against their boarding pass, with the "
       "flight ready for door closure on schedule.",
   note="Boarding sequence has direct commercial and status-recognition consequences, since priority boarding "
-      "is one of the most visible Altitude tier and Star Alliance Gold benefits a member actually experiences "
+      "is one of the most visible Alpha Tier and Star Alliance Gold benefits a member actually experiences "
       "on every single flight.",
   phases=["Boarding preparation", "Sequenced boarding", "Door closure readiness"],
   steps=[
@@ -131,7 +131,7 @@ P("AC-GO-CI-04",
     S("2.1","Board priority groups by tier and fare class","Gate Agent","Amadeus Altea DCS",
       "Loaded boarding sequence","Boarded priority groups",
       "Priority sequence correctly applied at 100 percent","Y","N",
-      "Priority boarding recognition has to correctly reflect both Altitude tier and Star Alliance Gold status simultaneously"),
+      "Priority boarding recognition has to correctly reflect both Alpha Tier and Star Alliance Gold status simultaneously"),
     S("2.2","Board general boarding groups","Gate Agent","Amadeus Altea DCS",
       "Completed priority boarding","Boarded general groups",
       "General boarding completed within the target window at 90 percent","N","N",
@@ -145,7 +145,7 @@ P("AC-GO-CI-04",
         "General boarding completed within the target window at 90 percent",
         "Confirmed boarding count matches the manifest at 100 percent",
         "On-time door closure rate meeting target"],
-  risks=["Priority boarding recognition failing to correctly reflect both Altitude tier and Star Alliance Gold status",
+  risks=["Priority boarding recognition failing to correctly reflect both Alpha Tier and Star Alliance Gold status",
          "A gate change close to boarding time compressing preparation time and risking a late departure",
          "A boarding count discrepancy at door closure requiring resolution before the flight can depart",
          "General boarding pace being the direct determinant of whether the flight achieves on-time departure"])
@@ -247,7 +247,7 @@ P("AC-GO-BA-01",
     S("2.1","Weigh baggage against allowance","Airport Check-In Agent","Amadeus Anytime Merchandising",
       "Presented bag","Weighed bag against fare and tier allowance",
       "Weighed for 100 percent of checked bags at 100 percent","N","N",
-      "Allowance calculation has to correctly reference the specific fare family and Altitude tier"),
+      "Allowance calculation has to correctly reference the specific fare family and Alpha Tier"),
     S("2.2","Apply physical bag tag","Airport Check-In Agent","Baggage Reconciliation System",
       "Weighed bag","Tagged bag with unique tag number",
       "Tagged correctly for 100 percent of accepted bags at 100 percent","Y","N",
@@ -264,7 +264,7 @@ P("AC-GO-BA-01",
   risks=["A duplicate or misread tag number breaking the tracking link for the entire remaining journey",
          "A linkage failure leaving a physically tagged bag invisible to the tracking system",
          "Bag condition at acceptance not being noted, complicating a later damage dispute",
-         "Allowance calculation not correctly referencing the specific fare family and Altitude tier"])
+         "Allowance calculation not correctly referencing the specific fare family and Alpha Tier"])
 
 P("AC-GO-BA-02",
   desc="Checked baggage is sorted and its handling reconciled against the flight manifest, confirming every "

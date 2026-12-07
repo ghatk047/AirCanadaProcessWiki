@@ -164,7 +164,7 @@ P("AC-IT-SM-05",
       "through the contract's defined governance mechanism.",
   note="This is the exact process an application management and user support engagement would be measured "
       "against, which makes it the most self-referential process in the wiki: the discipline described here "
-      "is the discipline this sales artifact is arguing Air Canada should trust a new vendor to deliver.",
+      "is the discipline this sales artifact is arguing Alpha Air should trust a new vendor to deliver.",
   phases=["Performance data compilation", "Service level assessment", "Governance action"],
   steps=[
     S("1.1","Compile vendor performance data","Vendor Governance Manager","ITSM Platform",
@@ -197,7 +197,7 @@ P("AC-IT-SM-05",
 P("AC-IT-CS-01",
   desc="An employee's access is provisioned, modified and deprovisioned through the identity and access "
        "lifecycle, matching system access to the employee's current role and employment status.",
-  trig="An employee joins, changes role, or leaves Air Canada, triggering an access lifecycle event.",
+  trig="An employee joins, changes role, or leaves Alpha Air, triggering an access lifecycle event.",
   out="Access correctly provisioned for a new or changed role, and promptly revoked on departure, with no "
       "orphaned access remaining.",
   note="Deprovisioning speed at departure is the highest-consequence part of this process: access that "
@@ -309,7 +309,7 @@ P("AC-IT-CS-04",
   desc="Known vulnerabilities across the IT estate are identified, prioritised and remediated through "
        "patch management, closing the window between a vulnerability's disclosure and its exploitation "
        "risk.",
-  trig="A vulnerability is disclosed affecting a system in Air Canada's IT estate.",
+  trig="A vulnerability is disclosed affecting a system in Alpha Air's IT estate.",
   out="The vulnerability assessed for applicability and risk, and patched within a timeframe proportionate "
       "to its severity.",
   note="The gap between vulnerability disclosure and patch deployment is a known, actively exploited window "
@@ -324,7 +324,7 @@ P("AC-IT-CS-04",
     S("2.1","Score vulnerability severity and exploitability","Security Operations Analyst","Crowdstrike Falcon",
       "Applicable vulnerability","Scored severity",
       "Scored using a documented methodology for 100 percent of applicable vulnerabilities","Y","N",
-      "A published severity score does not always reflect the actual exploitability risk to Air Canada's specific environment"),
+      "A published severity score does not always reflect the actual exploitability risk to Alpha Air's specific environment"),
     S("2.2","Prioritise remediation against risk","Security Operations Analyst","ITSM Platform",
       "Scored vulnerability","Prioritised remediation queue",
       "Prioritised for 100 percent of vulnerabilities each cycle at 100 percent","N","N",
@@ -339,7 +339,7 @@ P("AC-IT-CS-04",
         "Deployed within the target timeframe for the severity at 90 percent",
         "Critical vulnerability mean time to remediate meeting industry benchmark"],
   risks=["The gap between vulnerability disclosure and patch deployment being an actively exploited window",
-         "A published severity score not always reflecting actual exploitability risk to Air Canada's specific environment",
+         "A published severity score not always reflecting actual exploitability risk to Alpha Air's specific environment",
          "Applicability assessment depending on an accurate asset inventory tied to CMDB currency",
          "Patch urgency having to be balanced against the operational risk of an untested production change"])
 

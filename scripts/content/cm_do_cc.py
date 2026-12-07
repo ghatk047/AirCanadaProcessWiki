@@ -359,10 +359,10 @@ P("AC-CM-CC-04",
       "Logged grievance","Investigated facts and applicable agreement provisions",
       "Investigated within the procedural deadline at 100 percent","N","N",
       "Investigation depends on records, such as roster and pay history, that span several systems"),
-    S("2.2","Prepare Air Canada's position","Labour Relations Coordinator","Jeppesen Crew",
+    S("2.2","Prepare Alpha Air's position","Labour Relations Coordinator","Jeppesen Crew",
       "Investigated facts","Prepared response position",
       "Prepared before the procedural response deadline at 100 percent","Y","N",
-      "A position that does not correctly apply the agreement provision weakens Air Canada's standing at the next stage"),
+      "A position that does not correctly apply the agreement provision weakens Alpha Air's standing at the next stage"),
     S("3.1","Respond within the procedural timeline","Labour Relations Coordinator","Jeppesen Crew",
       "Prepared position","Filed response or resolution",
       "Filed within the agreement's procedural deadline at 100 percent","N","N",
@@ -375,7 +375,7 @@ P("AC-CM-CC-04",
   risks=["A missed procedural deadline constituting a compliance failure independent of the grievance's actual merits",
          "Grievance filing requirements and formats differing across four collective agreements",
          "Investigation depending on records spanning several systems not originally designed to be pulled together",
-         "A prepared position that does not correctly apply the agreement provision weakening Air Canada's standing"])
+         "A prepared position that does not correctly apply the agreement provision weakening Alpha Air's standing"])
 
 P("AC-CM-CC-05",
   desc="A crew member's discipline or performance issue is addressed through the defined performance "

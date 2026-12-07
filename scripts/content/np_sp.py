@@ -3,17 +3,17 @@
 from content_lib import P, S
 
 P("AC-NP-SP-01",
-  desc="Air Canada develops the long-range case for entering, exiting or materially re-sizing a route, "
+  desc="Alpha Air develops the long-range case for entering, exiting or materially re-sizing a route, "
        "covering demand, competitive position, fleet fit, and the alliance and joint venture implications. "
        "The output is a decision paper that commits capacity two to three seasons ahead of flying.",
   trig="A network strategy cycle opens, a competitor announces a material capacity change, or a bilateral "
        "or slot opportunity creates a window that has to be taken or lost.",
   out="An approved or rejected route case with a committed fleet type, frequency and season, entered into "
       "the long-range plan and handed to seasonal schedule build.",
-  note="Air Canada's network economics rest heavily on Sixth Freedom connecting traffic through Toronto, "
+  note="Alpha Air's network economics rest heavily on Sixth Freedom connecting traffic through Toronto, "
        "carrying passengers between the United States and Europe or Asia over a Canadian hub. A route case "
        "is therefore rarely judged on its own local demand: it is judged on what it contributes to the "
-       "connecting bank. The A++ transatlantic joint venture with United and Lufthansa Group constrains "
+       "connecting bank. The A++ transatlantic joint venture with United and Alpha Airline Group constrains "
        "transatlantic route cases before commercial optimisation begins, because capacity there is a joint "
        "decision rather than a unilateral one.",
   phases=["Opportunity framing", "Commercial and operational validation", "Decision and commitment"],
@@ -25,7 +25,7 @@ P("AC-NP-SP-01",
     S("1.2","Build origin and destination demand estimate","Network Planning Analyst","Databricks Lakehouse",
       "Historic traffic, booking curves and market size data","O and D demand estimate by cabin",
       "Demand estimate within 10 percent of first-season actual","N","N",
-      "Thin and unserved markets have no Air Canada booking history to anchor the estimate"),
+      "Thin and unserved markets have no Alpha Air booking history to anchor the estimate"),
     S("1.3","Assess competitive position and response","Network Planning Analyst","Databricks Lakehouse",
       "Competitor schedules and published capacity","Competitive assessment with expected response",
       "Competitive response correctly anticipated in 70 percent of cases","N","N",
@@ -73,7 +73,7 @@ P("AC-NP-SP-01",
         "Alliance and joint venture position obtained before commitment at 100 percent",
         "New routes reaching contribution target by end of second season above 70 percent"],
   risks=["Committing fleet and capacity two to three seasons ahead on a demand estimate that has no "
-         "Air Canada booking history behind it",
+         "Alpha Air booking history behind it",
          "Joint venture partners blocking or diluting a transatlantic case after commercial work is complete",
          "Slot unavailability at the required timing turning a viable route into an unviable one",
          "Connecting contribution assumptions failing because the bank structure changes before launch",
@@ -91,8 +91,8 @@ P("AC-NP-SP-02",
   note="Seasonal build is where the plan meets physical reality. NetLine Plan has to reconcile four "
        "constraints that pull in different directions: revenue wants peak-time departures, the connecting "
        "bank wants coordinated arrival and departure waves, maintenance wants overnight ground time at a "
-       "base, and crew wants pairings that close legally at a crew base. Air Canada runs this across "
-       "mainline, Rouge and the Express operators, which means three operating models on one schedule.",
+       "base, and crew wants pairings that close legally at a crew base. Alpha Air runs this across "
+       "mainline, Alpha Leisure and the Express operators, which means three operating models on one schedule.",
   phases=["Baseline and demand shaping", "Constraint resolution", "Schedule freeze and handover"],
   steps=[
     S("1.1","Roll forward the prior season baseline","Schedule Planner","NetLine/Plan",
@@ -127,8 +127,8 @@ P("AC-NP-SP-02",
       "Draft schedule","Pairing feasibility assessment with cost estimate",
       "Schedule pairs within crew cost budget above 90 percent","Y","N",
       "Crew cost consequences of a timing decision are not visible inside the scheduling tool"),
-    S("2.5","Allocate Rouge and Express operating capacity","Schedule Planner","Lufthansa Systems NetLine",
-      "Committed schedule and operator agreements","Legs assigned to mainline, Rouge or Express",
+    S("2.5","Allocate Alpha Leisure and Express operating capacity","Schedule Planner","Lufthansa Systems NetLine",
+      "Committed schedule and operator agreements","Legs assigned to mainline, Alpha Leisure or Express",
       "Operator allocation complete before freeze at 100 percent","N","N",
       "Express operator capacity is contractually bounded and cannot flex late in the cycle"),
     S("3.1","Resolve residual infeasibility","Schedule Planner","NetLine/Plan",
@@ -165,7 +165,7 @@ P("AC-NP-SP-03",
        "to trigger a structural review.",
   out="A defined bank structure at Toronto with arrival and departure waves, minimum connect times by "
       "itinerary type, and a validated set of sellable connecting itineraries.",
-  note="This process is where Air Canada's network strategy is actually implemented. Sixth Freedom "
+  note="This process is where Alpha Air's network strategy is actually implemented. Sixth Freedom "
        "connecting traffic over Toronto is a core part of the airline's economics, and it only exists if "
        "the bank works: a transborder arrival wave has to land far enough ahead of the transatlantic "
        "departure wave to clear connections including customs and security, but not so far ahead that the "
@@ -281,8 +281,8 @@ P("AC-NP-SP-04",
     S("2.4","Generate and test connecting itineraries","Network Planning Analyst","NetLine/Plan",
       "Wave structure and connect time matrix","Validated connecting itinerary set per hub",
       "Connecting itineraries validated for 100 percent of target markets","N","N",
-      "Cross-hub itineraries via two Air Canada hubs are generated but rarely tested for reliability"),
-    S("2.5","Assess Rouge and Express feed into the banks","Schedule Planner","Lufthansa Systems NetLine",
+      "Cross-hub itineraries via two Alpha Air hubs are generated but rarely tested for reliability"),
+    S("2.5","Assess Alpha Leisure and Express feed into the banks","Schedule Planner","Lufthansa Systems NetLine",
       "Regional feed schedule","Feed assessment against wave windows",
       "Regional feed aligned to wave windows on 85 percent of connections","N","N",
       "Express operator feed reliability is materially different from mainline and is not modelled separately"),
@@ -317,11 +317,11 @@ P("AC-NP-SP-05",
        "and the direct channels.",
   trig="A schedule freeze completes, or a post-freeze schedule change requires republication to the market.",
   out="A schedule visible and sellable in every distribution channel, consistent across inventory, the GDS "
-      "estate, alliance partners and aircanada.com.",
+      "estate, alliance partners and alpha.example.",
   note="Publication is the point at which a planning decision becomes a public commitment. The mechanics "
        "are unglamorous and load-bearing: SSIM files and IATA Type-B messaging still carry schedule change "
        "across the industry, and a schedule that is inconsistent between inventory and the GDS estate "
-       "produces bookings Air Canada cannot honour. Post-freeze changes are the main source of that "
+       "produces bookings Alpha Air cannot honour. Post-freeze changes are the main source of that "
        "inconsistency, because each one has to propagate through every channel in the same cycle.",
   phases=["Publication preparation", "Distribution", "Consistency assurance"],
   steps=[
@@ -353,7 +353,7 @@ P("AC-NP-SP-05",
       "Published schedule","Partner schedule notification",
       "Partners notified within 2 business days of publication","N","N",
       "Partner notification is a separate manual step from industry distribution"),
-    S("2.4","Publish to direct channels","Schedule Publication Analyst","aircanada.com",
+    S("2.4","Publish to direct channels","Schedule Publication Analyst","alpha.example",
       "Loaded inventory","Schedule visible on web and mobile",
       "Direct channels reflect published schedule within 4 hours","N","N",
       "Direct channels can show a schedule the GDS estate has not yet processed"),
@@ -395,15 +395,15 @@ P("AC-NP-SP-06",
        "is agreed and needs to be established.",
   out="Aligned schedules with agreed codeshare designations, constructible interline connections and "
       "correctly filed marketing and operating carrier data across both carriers.",
-  note="Air Canada sits inside two overlapping partnership structures with different mechanics. Star "
+  note="Alpha Air sits inside two overlapping partnership structures with different mechanics. Star "
        "Alliance provides broad interline, through-check and status recognition across 26 members. The A++ "
-       "transatlantic joint venture with United, Lufthansa Group, Austrian, SWISS and Brussels goes further: "
+       "transatlantic joint venture with United, Alpha Airline Group, Austrian, SWISS and Brussels goes further: "
        "it involves coordinated schedules and revenue sharing, which means transatlantic timing decisions "
        "are made jointly. A schedule change that is unilaterally optimal can be jointly unacceptable.",
   phases=["Schedule exchange and analysis", "Alignment negotiation", "Filing and validation"],
   steps=[
     S("1.1","Exchange schedules with partner carriers","Alliance Manager","Star Alliance Interline",
-      "Published Air Canada schedule","Partner schedules received and loaded",
+      "Published Alpha Air schedule","Partner schedules received and loaded",
       "Partner schedules exchanged within 5 business days of publication","N","N",
       "Partners publish on different cycles, so a complete picture is rarely available at one time"),
     S("1.2","Identify connection opportunities and losses","Network Planning Analyst","NetLine/Plan",
@@ -413,7 +413,7 @@ P("AC-NP-SP-06",
     S("1.3","Assess joint venture capacity position","Alliance Manager","A++ Atlantic Joint Venture",
       "Combined transatlantic schedules","Joint venture capacity assessment",
       "JV capacity position assessed each season at 100 percent","Y","N",
-      "Joint venture coordination operates on its own governance cycle, not Air Canada's planning cycle"),
+      "Joint venture coordination operates on its own governance cycle, not Alpha Air's planning cycle"),
     S("1.4","Quantify revenue impact of misalignment","Revenue Management Analyst","PROS Revenue Management",
       "Lost and gained connections","Revenue impact assessment by market",
       "Revenue impact quantified for all priority connection changes","N","N",
@@ -421,7 +421,7 @@ P("AC-NP-SP-06",
     S("2.1","Propose alignment changes to partners","Alliance Manager","Star Alliance Interline",
       "Impact assessment","Alignment proposal issued to partners",
       "Proposals issued within 10 business days of analysis","N","N",
-      "Air Canada is not always the party with leverage to move a timing"),
+      "Alpha Air is not always the party with leverage to move a timing"),
     S("2.2","Negotiate joint venture timing decisions","Alliance Manager","A++ Atlantic Joint Venture",
       "Alignment proposal and JV governance position","Agreed transatlantic timings",
       "JV timing agreement reached before the filing deadline at 100 percent","Y","N",
@@ -431,7 +431,7 @@ P("AC-NP-SP-06",
       "Escalations resolved before schedule filing at 80 percent","N","Y",
       "Accepting a connection loss removes revenue that the seasonal plan already counted"),
     S("2.4","Update own schedule where agreed","Schedule Planner","NetLine/Plan",
-      "Agreed alignment changes","Updated Air Canada schedule",
+      "Agreed alignment changes","Updated Alpha Air schedule",
       "Agreed changes applied within 5 business days","N","N",
       "Late alignment changes re-open rotation and crew feasibility already signed off"),
     S("3.1","File codeshare designations","Alliance Manager","Star Alliance Interline",
@@ -464,18 +464,18 @@ P("AC-NP-SP-06",
   extra_systems=["Amadeus Altea Reservations", "Lufthansa Systems NetLine"])
 
 P("AC-NP-SP-07",
-  desc="Air Canada Rouge operates leisure routes under a separate air operator certificate with a different "
+  desc="Alpha Air Alpha Leisure operates leisure routes under a separate air operator certificate with a different "
        "cabin configuration and cost structure. Its schedule is integrated with the mainline plan so that "
        "capacity is placed on the right operating platform without breaking connectivity.",
   trig="Seasonal schedule build reaches operator allocation, or a route's seasonal demand profile shifts "
-       "enough to justify moving it between mainline and Rouge.",
+       "enough to justify moving it between mainline and Alpha Leisure.",
   out="An integrated schedule with each leg allocated to the appropriate operating platform, with cabin "
       "configuration, connectivity and crew implications resolved.",
-  note="Rouge shares the mainline IT backbone but runs a distinct operational configuration: separate air "
+  note="Alpha Leisure shares the mainline IT backbone but runs a distinct operational configuration: separate air "
        "operator certificate, different cabin product and a different crew cost base. That creates a real "
        "process seam. Product and fare configuration diverge on a shared passenger service system, so a "
-       "passenger connecting from a mainline flight onto a Rouge flight experiences two products under one "
-       "brand. Rouge was also swept up in the June 2023 mainline outage, which is a reminder that "
+       "passenger connecting from a mainline flight onto an Alpha Leisure flight experiences two products under one "
+       "brand. Alpha Leisure was also swept up in the June 2023 mainline outage, which is a reminder that "
        "operational separation does not imply IT independence.",
   phases=["Allocation assessment", "Configuration and connectivity", "Integration and commitment"],
   steps=[
@@ -487,10 +487,10 @@ P("AC-NP-SP-07",
       "Cost base and revenue projection by platform","Comparative economics by operating platform",
       "Platform allocation supported by economics on 100 percent of decisions","Y","N",
       "Comparative economics ignore the connectivity value that a mainline product carries"),
-    S("1.3","Confirm Rouge fleet and certificate coverage","Fleet Planner","NetLine/Plan",
-      "Rouge fleet availability and route requirements","Feasible Rouge allocation",
-      "Rouge allocation feasible within available fleet at 100 percent","Y","N",
-      "Rouge fleet is finite, so allocation is a zero-sum choice between leisure routes"),
+    S("1.3","Confirm Alpha Leisure fleet and certificate coverage","Fleet Planner","NetLine/Plan",
+      "Alpha Leisure fleet availability and route requirements","Feasible Alpha Leisure allocation",
+      "Alpha Leisure allocation feasible within available fleet at 100 percent","Y","N",
+      "Alpha Leisure fleet is finite, so allocation is a zero-sum choice between leisure routes"),
     S("1.4","Assess seasonal switching requirement","Schedule Planner","NetLine/Plan",
       "Seasonal demand variation","Seasonal platform switching plan",
       "Seasonal switches identified before schedule freeze at 100 percent","N","N",
@@ -500,21 +500,21 @@ P("AC-NP-SP-07",
       "Configuration correct at first publication above 95 percent","Y","N",
       "Product divergence on a shared PSS is a recurring source of misconfigured legs"),
     S("2.2","Validate connectivity onto mainline banks","Network Planning Analyst","NetLine/Plan",
-      "Rouge schedule and mainline bank structure","Validated Rouge to mainline connections",
-      "Rouge feed aligned to mainline waves on 85 percent of connections","N","N",
-      "Rouge timings optimised for leisure demand can miss the mainline connecting wave"),
+      "Alpha Leisure schedule and mainline bank structure","Validated Alpha Leisure to mainline connections",
+      "Alpha Leisure feed aligned to mainline waves on 85 percent of connections","N","N",
+      "Alpha Leisure timings optimised for leisure demand can miss the mainline connecting wave"),
     S("2.3","Confirm crew basing and certificate compliance","Crew Planning Liaison","Jeppesen Crew",
-      "Rouge schedule","Crew basing plan and certificate compliance confirmation",
-      "Crew basing feasible for 100 percent of allocated Rouge flying","Y","N",
+      "Alpha Leisure schedule","Crew basing plan and certificate compliance confirmation",
+      "Crew basing feasible for 100 percent of allocated Alpha Leisure flying","Y","N",
       "Separate certificate means crew cannot be interchanged with mainline to cover shortfalls"),
-    S("2.4","Align maintenance support to the Rouge pattern","Technical Services Planner","TRAX",
-      "Rouge rotations","Maintenance support plan",
-      "Maintenance opportunity protected on Rouge rotations at 100 percent","N","N",
+    S("2.4","Align maintenance support to the Alpha Leisure pattern","Technical Services Planner","TRAX",
+      "Alpha Leisure rotations","Maintenance support plan",
+      "Maintenance opportunity protected on Alpha Leisure rotations at 100 percent","N","N",
       "Leisure patterns concentrate flying at times that leave little overnight base ground time"),
     S("3.1","Integrate into the combined seasonal schedule","Schedule Planner","Lufthansa Systems NetLine",
-      "Rouge and mainline schedules","Integrated seasonal schedule",
+      "Alpha Leisure and mainline schedules","Integrated seasonal schedule",
       "Integration complete before schedule freeze at 100 percent","N","N",
-      "Rouge is integrated late in the cycle, so its constraints arrive after mainline is settled"),
+      "Alpha Leisure is integrated late in the cycle, so its constraints arrive after mainline is settled"),
     S("3.2","Resolve product and connectivity exceptions","Schedule Planner","Amadeus Altea Inventory",
       "Exception list","Resolved configuration or accepted exception",
       "Unresolved product exceptions at freeze below 1 percent","N","Y",
@@ -529,16 +529,16 @@ P("AC-NP-SP-07",
       "Review compares revenue by platform without isolating the connectivity effect"),
   ],
   kpis=["Platform allocation supported by comparative economics on 100 percent of decisions",
-        "Rouge feed aligned to mainline waves on 85 percent of connections",
+        "Alpha Leisure feed aligned to mainline waves on 85 percent of connections",
         "Cabin and fare configuration correct at first publication above 95 percent",
         "Operating carrier correct at publication at 100 percent",
-        "Maintenance opportunity protected on Rouge rotations at 100 percent"],
+        "Maintenance opportunity protected on Alpha Leisure rotations at 100 percent"],
   risks=["Product and fare configuration diverging on a shared passenger service system and reaching the "
          "customer as an inconsistent experience under one brand",
          "Separate air operator certificate preventing crew interchange when either platform is short",
-         "Rouge timings optimised for leisure demand missing the mainline connecting wave",
+         "Alpha Leisure timings optimised for leisure demand missing the mainline connecting wave",
          "Operating carrier misdesignation misdirecting regulatory responsibility for the flight",
-         "Rouge integrated late in the planning cycle, so its constraints surface after mainline is settled"],
+         "Alpha Leisure integrated late in the planning cycle, so its constraints surface after mainline is settled"],
   extra_systems=["Amadeus Altea Reservations", "Amadeus Altea DCS"])
 
 P("AC-NP-SP-08",
@@ -572,7 +572,7 @@ P("AC-NP-SP-08",
     S("1.4","Assess connecting and interline impact","Network Planning Analyst","Star Alliance Interline",
       "Affected booking list","Broken connection assessment",
       "Broken connections identified for 100 percent of affected itineraries","Y","N",
-      "Partner-operated onward legs are not visible in the same view as Air Canada legs"),
+      "Partner-operated onward legs are not visible in the same view as Alpha Air legs"),
     S("2.1","Determine re-protection options","Customer Re-protection Analyst","Amadeus Passenger Recovery",
       "Affected bookings and available capacity","Re-protection option set by passenger",
       "Acceptable option available for 95 percent of affected passengers","Y","N",
@@ -585,7 +585,7 @@ P("AC-NP-SP-08",
       "Unresolved passenger list","Refund, partner rebooking or negotiated alternative",
       "Unresolved passengers below 1 percent of those affected","N","Y",
       "These cases go to the contact centre and become the seed of later complaints"),
-    S("2.4","Notify affected passengers","Customer Re-protection Analyst","Air Canada Mobile App",
+    S("2.4","Notify affected passengers","Customer Re-protection Analyst","Alpha Air Mobile App",
       "Re-protection assignment","Bilingual notification of the change and new itinerary",
       "Passengers notified within 24 hours of re-protection","N","N",
       "Notification must be produced in English and French and is assembled per change type"),
@@ -617,4 +617,4 @@ P("AC-NP-SP-08",
          "Connecting and interline passengers missed because partner-operated legs are not visible in one view",
          "Channels updating unevenly and leaving a withdrawn or retimed flight sellable",
          "Cumulative in-season change volume going unreported, so a systemic planning problem stays invisible"],
-  extra_systems=["Amadeus Altea DCS", "aircanada.com"])
+  extra_systems=["Amadeus Altea DCS", "alpha.example"])

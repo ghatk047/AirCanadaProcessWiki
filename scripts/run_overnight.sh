@@ -19,7 +19,7 @@ cd "$(dirname "$0")/.."
 LOG="logs/run-$(date +%Y%m%d-%H%M%S).log"
 mkdir -p logs
 
-echo "=== Air Canada wiki -- Ollama generation run ==="
+echo "=== Alpha Air wiki -- Ollama generation run ==="
 echo "Log file: $LOG"
 
 # --- Ollama safety: one model, no concurrent requests, on this 16GB machine ---

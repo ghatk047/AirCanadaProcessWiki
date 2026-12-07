@@ -4,7 +4,7 @@ from content_lib import P, S
 
 # ── SL ─────────────────────────────────────────────────────────────────────
 P("AC-NP-SL-01",
-  desc="Air Canada participates in the twice-yearly IATA Worldwide Slot Conference to secure and defend "
+  desc="Alpha Air participates in the twice-yearly IATA Worldwide Slot Conference to secure and defend "
        "arrival and departure slots at Level 3 coordinated airports across its network.",
   trig="The IATA slot conference cycle opens for the upcoming Northern Summer or Northern Winter season.",
   out="A confirmed slot portfolio at every Level 3 airport the network requires, aligned to the committed "
@@ -188,14 +188,14 @@ P("AC-NP-SL-04",
 
 P("AC-NP-SL-05",
   desc="Bilateral air service agreements and route authorities are tracked and filed with the relevant "
-       "regulators to support route cases that require rights Air Canada does not already hold.",
+       "regulators to support route cases that require rights Alpha Air does not already hold.",
   trig="A route case requires traffic rights not currently held, or a bilateral agreement changes in a way "
        "that affects an existing or planned route.",
   out="Confirmed route authority and traffic rights sufficient to operate the planned schedule, filed with "
       "the relevant regulators.",
   note="Route authority is a precondition, not a formality: a commercially validated route case is worthless "
        "without the underlying bilateral rights, and bilateral negotiation operates on a government timeline "
-       "that Air Canada does not control.",
+       "that Alpha Air does not control.",
   phases=["Rights assessment", "Application and negotiation support", "Confirmation"],
   steps=[
     S("1.1","Assess required traffic rights against holdings","Regulatory Affairs Analyst","NetLine/Plan",
@@ -209,7 +209,7 @@ P("AC-NP-SL-05",
     S("2.2","Support bilateral negotiation where required","Regulatory Affairs Analyst","NetLine/Plan",
       "Rights gap requiring bilateral renegotiation","Negotiation support position",
       "Support provided for 100 percent of bilateral-dependent route cases","N","Y",
-      "Bilateral negotiation runs on a government timeline outside Air Canada's control"),
+      "Bilateral negotiation runs on a government timeline outside Alpha Air's control"),
     S("3.1","Confirm granted rights","Regulatory Affairs Analyst","NetLine/Plan",
       "Regulatory decision","Confirmed traffic rights",
       "Confirmation received before the committed launch date at 100 percent","N","N",
@@ -228,24 +228,24 @@ P("AC-NP-SL-05",
         "Confirmation received before the committed launch date at 100 percent",
         "Rights register updated within 5 business days of confirmation"],
   risks=["A commercially committed route case launching before traffic rights are actually confirmed",
-         "Bilateral negotiation timelines outside Air Canada's control delaying a committed launch",
+         "Bilateral negotiation timelines outside Alpha Air's control delaying a committed launch",
          "An outdated rights register allowing a future route case to assume rights never granted",
          "Application requirements varying by destination country with no standardised process"])
 
 P("AC-NP-SL-06",
-  desc="Star Alliance-wide schedule coordination aligns Air Canada's published schedule with the broader "
+  desc="Star Alliance-wide schedule coordination aligns Alpha Air's published schedule with the broader "
        "alliance network to protect connection quality and status recognition across all 26 members.",
   trig="A Star Alliance coordination cycle runs ahead of each season, or a major member's schedule change "
-       "materially affects Air Canada connections.",
-  out="An Air Canada schedule coordinated with the alliance network for the season, with priority "
+       "materially affects Alpha Air connections.",
+  out="An Alpha Air schedule coordinated with the alliance network for the season, with priority "
       "connections protected.",
   note="Star Alliance coordination is broader but shallower than the A++ joint venture: it covers 26 members "
-      "rather than five, so in practice Air Canada actively coordinates only with the highest-connecting-"
+      "rather than five, so in practice Alpha Air actively coordinates only with the highest-connecting-"
       "value partners and accepts the schedule as given for the rest.",
   phases=["Alliance schedule exchange", "Priority connection protection", "Season alignment"],
   steps=[
     S("1.1","Exchange schedules across the alliance","Alliance Manager","Star Alliance Interline",
-      "Air Canada published schedule","Alliance-wide schedule exchange",
+      "Alpha Air published schedule","Alliance-wide schedule exchange",
       "Exchange completed ahead of each season at 100 percent","N","N",
       "26 members exchange on different cycles, so a complete picture is rarely available at once"),
     S("1.2","Identify priority connecting partners","Alliance Manager","Databricks Lakehouse",
@@ -263,7 +263,7 @@ P("AC-NP-SL-06",
     S("3.1","Align final schedule to alliance commitments","Schedule Planner","NetLine/Plan",
       "Protected connections and alliance terms","Alliance-aligned committed schedule",
       "Alignment complete before schedule freeze at 100 percent","N","N",
-      "Late alliance schedule changes arrive after Air Canada's own schedule is already committed"),
+      "Late alliance schedule changes arrive after Alpha Air's own schedule is already committed"),
     S("3.2","Report alliance coordination outcomes","Alliance Manager","Star Alliance Interline",
       "Aligned schedule","Coordination outcome report",
       "Report issued within 10 business days of schedule freeze","N","N",
@@ -275,7 +275,7 @@ P("AC-NP-SL-06",
         "Alignment complete before schedule freeze at 100 percent"],
   risks=["Protecting one partner's connections compromising another's in the same connecting bank",
          "26 members exchanging schedules on different cycles, leaving no single complete picture",
-         "Late alliance schedule changes arriving after Air Canada's own schedule is already committed",
+         "Late alliance schedule changes arriving after Alpha Air's own schedule is already committed",
          "Station-level recognition implementation varying despite broad alliance-level terms"])
 
 P("AC-NP-SL-07",
@@ -376,7 +376,7 @@ P("AC-NP-NM-02",
   trig="A competitor announces or files a capacity or schedule change, or the recurring benchmarking cycle "
        "runs.",
   out="A current competitive capacity picture with flagged material changes and their likely commercial "
-      "impact on Air Canada's network.",
+      "impact on Alpha Air's network.",
   note="Competitive intelligence here is mostly public schedule filings rather than anything proprietary, "
        "which means the discipline is in consistent tracking and fast interpretation, not data access.",
   phases=["Capacity tracking", "Impact assessment", "Response recommendation"],
@@ -519,7 +519,7 @@ P("AC-NP-NM-05",
     S("1.1","Compile misconnect data by connecting market","Network Planning Analyst","Amadeus Altea DCS",
       "Actual connection outcomes","Misconnect data by market",
       "Compiled within 5 business days of period close at 100 percent","N","N",
-      "Misconnect data spans mainline, Rouge and partner-operated legs inconsistently"),
+      "Misconnect data spans mainline, Alpha Leisure and partner-operated legs inconsistently"),
     S("2.1","Classify misconnects as structural or incidental","Network Planning Analyst","NetLine/Ops",
       "Misconnect data and disruption records","Classified misconnect data",
       "Classification completed for 100 percent of material misconnect markets","Y","N",
@@ -545,7 +545,7 @@ P("AC-NP-NM-05",
         "Classification completed for 100 percent of material misconnect markets",
         "Findings fed into the next seasonal build at 100 percent",
         "Structural misconnect rate reduced season over season on flagged markets"],
-  risks=["Misconnect data spanning mainline, Rouge and partner-operated legs inconsistently",
+  risks=["Misconnect data spanning mainline, Alpha Leisure and partner-operated legs inconsistently",
          "A connection sold as reliable that is actually structurally too tight to work",
          "The feedback loop from in-service finding to bank redesign taking a full season",
          "One-off disruption misclassified as a structural finding, triggering an unnecessary redesign"])

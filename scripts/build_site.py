@@ -1,6 +1,6 @@
 # -*- coding: utf-8 -*-
 """
-Static site generator for the Air Canada Process Wiki.
+Static site generator for the Alpha Air Process Wiki.
 
 Renders:
   index.html                              depth 0
@@ -59,9 +59,9 @@ def sys_tags(names):
 TIER_LEGEND = (
     '<div class="tier-legend">'
     '<span><b>Evidence tier</b></span>'
-    '<span><span class="tier tier-A">A</span> Confirmed - public AC or vendor source</span>'
+    '<span><span class="tier tier-A">A</span> Confirmed - public Alpha Air or vendor source</span>'
     '<span><span class="tier tier-B">B</span> Indicated - postings, technographics, trade press</span>'
-    '<span><span class="tier tier-C">C</span> Industry pattern - not evidenced for AC</span>'
+    '<span><span class="tier tier-C">C</span> Industry pattern - not evidenced for Alpha Air</span>'
     '<span><span class="tier tier-U">U</span> Unknown - open discovery question</span>'
     "</div>"
 )
@@ -127,8 +127,8 @@ def topbar(depth):
 <header class="topbar">
   <button class="tb-btn" id="mob-menu" style="display:none" aria-label="Menu">&#9776;</button>
   <a class="brand" href="{p}index.html"><span class="leaf">&#127809;</span>
-    <span><span class="ac">Air Canada</span> Process Wiki</span></a>
-  <span class="badge-aeroplan">Aeroplan</span>
+    <span><span class="ac">Alpha Air</span> Process Wiki</span></a>
+  <span class="badge-alpha-rewards">Alpha Rewards</span>
   <div class="spacer"></div>
   <div class="tb-search">
     <input id="search-input" type="search" placeholder="Search processes, steps, systems&hellip;"
@@ -183,11 +183,11 @@ LIGHTBOX = """<div id="lightbox" role="dialog" aria-label="Diagram viewer">
 
 
 FOOT = """<div class="foot">
-<b>Air Canada Process Wiki</b> &mdash; process and systems reference compiled from public sources
-for IT Application Management and User Support pre-sales discovery.
+<b>Alpha Air Process Wiki</b> &mdash; process and systems reference compiled from public sources
+for IT Application Management and User Support illustration.
 Built {date}. Every system carries an evidence tier: tier C is an industry pattern and tier U is an open
-question, and neither should be asserted as fact about Air Canada without confirmation in discovery.
-Not affiliated with or endorsed by Air Canada. Air Canada, Aeroplan and Altitude are trademarks of Air Canada.
+question, and neither should be asserted as fact about Alpha Air without confirmation in discovery.
+Not affiliated with or endorsed by any company. Alpha is a placeholder name.
 </div>"""
 
 
@@ -203,8 +203,8 @@ def page(depth, title, body, trail, active_l1=None, active_l2=None,
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width,initial-scale=1">
-<title>{E(title)} &middot; Air Canada Process Wiki</title>
-<meta name="description" content="Air Canada business process and systems reference. {E(title)}.">
+<title>{E(title)} &middot; Alpha Air Process Wiki</title>
+<meta name="description" content="Alpha Air business process and systems reference. {E(title)}.">
 <link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'><text y='.9em' font-size='90'>&#127809;</text></svg>">
 <link rel="stylesheet" href="{p}assets/css/wiki.css">
 <script>window.AC_ROOT={json.dumps(p)};{navjs}
@@ -255,8 +255,8 @@ def render_home(procs, content):
     <span>&middot;</span> {d_done} documented</div>
 </a>""")
 
-    body = f"""<h1>Air Canada Process Wiki</h1>
-<p class="lede">A working reference for Air Canada's business processes and the systems that carry them &mdash;
+    body = f"""<h1>Alpha Air Process Wiki</h1>
+<p class="lede">A working reference for Alpha Air's business processes and the systems that carry them &mdash;
 {len(procs)} processes across {len(DOMAINS)} domains, mapped to {n_sys} named systems, with every
 system claim carrying an evidence tier. Built for IT Application Management and User Support discovery.</p>
 
@@ -272,9 +272,9 @@ system claim carrying an evidence tier. Built for IT Application Management and 
 {TIER_LEGEND}
 
 <div class="callout"><span class="ct">How to read this wiki</span>
-Every system tag carries a letter badge. <b>A</b> means Air Canada or the vendor has said it publicly.
+Every system tag carries a letter badge. <b>A</b> means Alpha Air or the vendor has said it publicly.
 <b>B</b> means job postings, technographic data or trade press point to it. <b>C</b> is an industry pattern
-that is <i>not</i> evidenced for Air Canada. <b>U</b> is a named gap we would resolve in discovery rather than
+that is <i>not</i> evidenced for Alpha Air. <b>U</b> is a named gap we would resolve in discovery rather than
 paper over. The four U-tier entries &mdash; integration middleware, SIEM and SOC, workforce identity, and the
 ITSM product &mdash; are deliberately visible: they are the questions to ask, not omissions.</div>
 
@@ -300,13 +300,13 @@ ITSM product &mdash; are deliberately visible: they are the questions to ask, no
   </div>
   <div class="dcard" style="cursor:default">
     <div class="dc-top"><span class="dc-ic">&#128279;</span><h3>The Express operator seam</h3></div>
-    <p>Jazz and PAL fly Air Canada Express under capacity purchase agreements on their own crew, ops and
+    <p>Alpha Regional and PAL fly Alpha Air Express under capacity purchase agreements on their own crew, ops and
     maintenance systems. Disruption data crosses that seam by spreadsheet and phone.</p>
     <div class="dc-foot">See <b>FO &rsaquo; Express Operator Disruption Reconciliation</b></div>
   </div>
   <div class="dcard" style="cursor:default">
     <div class="dc-top"><span class="dc-ic">&#129302;</span><h3>AI governance after Moffatt</h3></div>
-    <p>A civil resolution tribunal held Air Canada liable for its website assistant's wrong advice and
+    <p>A civil resolution tribunal held Alpha Air liable for its website assistant's wrong advice and
     rejected the argument that the bot was a separate legal entity. Human-in-loop control is now a hard
     requirement on any customer-facing automation, not a design option.</p>
     <div class="dc-foot">See <b>IT &rsaquo; AI &amp; ML Platform</b></div>
@@ -512,7 +512,7 @@ def render_ea(ea):
   <div class="dc-foot">{E(dg.get('kind','Cross-domain flow'))}</div>
 </a>""")
     body = f"""<h1>Enterprise Architecture Diagrams</h1>
-<p class="lede">{n_land} domain landscapes and {n_flow} cross-domain integration flows showing how Air Canada's
+<p class="lede">{n_land} domain landscapes and {n_flow} cross-domain integration flows showing how Alpha Air's
 systems actually connect, including the seams where data is re-keyed by hand.</p>
 {TIER_LEGEND}
 <div class="grid">{"".join(cards) or '<p>No diagrams generated yet.</p>'}</div>"""

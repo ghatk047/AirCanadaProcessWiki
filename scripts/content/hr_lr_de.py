@@ -57,10 +57,10 @@ P("AC-HR-LR-02",
       "Logged grievance","Investigated facts and applicable provisions",
       "Investigated within the procedural deadline at 100 percent","N","N",
       "Investigation depends on roster, pay and disciplinary records that span several systems"),
-    S("2.2","Prepare Air Canada's response position","Labour Relations Coordinator","Dayforce",
+    S("2.2","Prepare Alpha Air's response position","Labour Relations Coordinator","Dayforce",
       "Investigated facts","Prepared response position",
       "Prepared before the procedural deadline at 100 percent","Y","N",
-      "A position not correctly applying the agreement provision weakens Air Canada's standing at the next stage"),
+      "A position not correctly applying the agreement provision weakens Alpha Air's standing at the next stage"),
     S("3.1","Respond within the procedural timeline","Labour Relations Coordinator","Dayforce",
       "Prepared position","Filed response or resolution",
       "Filed within the agreement's procedural deadline at 100 percent","N","N",
@@ -73,7 +73,7 @@ P("AC-HR-LR-02",
   risks=["A missed procedural deadline constituting a compliance failure independent of the grievance's actual merits",
          "Grievance filing requirements differing across CUPE, Teamsters and UNIFOR agreements",
          "Investigation depending on records spanning several systems not originally designed to be pulled together",
-         "A response not correctly applying the agreement provision weakening Air Canada's standing"])
+         "A response not correctly applying the agreement provision weakening Alpha Air's standing"])
 
 P("AC-HR-LR-03",
   desc="Union consultation is conducted and change notification issued when a workplace change affects "

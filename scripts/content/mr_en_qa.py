@@ -26,7 +26,7 @@ P("AC-MR-EN-01",
     S("2.2","Obtain regulatory design approval where required","Engineering Planner","Transport Canada CAWIS",
       "Designed solution","Approved design",
       "Approved before embodiment planning begins for 100 percent of major modifications","Y","N",
-      "Regulatory approval timelines are outside Air Canada's own control and can extend the project"),
+      "Regulatory approval timelines are outside Alpha Air's own control and can extend the project"),
     S("3.1","Finalise embodiment documentation","Engineering Planner","TRAX",
       "Approved design","Finalised embodiment instructions",
       "Finalised before handoff to maintenance planning at 100 percent","N","N",
@@ -37,7 +37,7 @@ P("AC-MR-EN-01",
         "Finalised before handoff to maintenance planning at 100 percent",
         "Embodiment issues attributable to documentation quality below target"],
   risks=["A requirement defined without a clear technical basis producing a hard-to-design order",
-         "Regulatory approval timelines outside Air Canada's control extending the project",
+         "Regulatory approval timelines outside Alpha Air's control extending the project",
          "Design not accounting for fleet configuration variation that is not always uniform",
          "Documentation quality at finalisation directly determining embodiment difficulty on the hangar floor"])
 
@@ -80,8 +80,8 @@ P("AC-MR-EN-02",
 
 P("AC-MR-EN-03",
   desc="A manufacturer service bulletin is evaluated for adoption, distinct from a mandatory airworthiness "
-       "directive, weighing technical merit and cost against Air Canada's own fleet experience.",
-  trig="A manufacturer issues a service bulletin applicable to Air Canada's fleet.",
+       "directive, weighing technical merit and cost against Alpha Air's own fleet experience.",
+  trig="A manufacturer issues a service bulletin applicable to Alpha Air's fleet.",
   out="A documented adoption decision, embodying the bulletin where justified or declining with a "
       "documented rationale.",
   note="Unlike a mandatory directive, service bulletin adoption is a genuine engineering judgement call, "
@@ -92,7 +92,7 @@ P("AC-MR-EN-03",
     S("1.1","Evaluate technical merit against fleet experience","Engineering Planner","TRAX",
       "Issued service bulletin and fleet reliability history","Technical evaluation",
       "Evaluated within the manufacturer's recommended review period at 90 percent","N","N",
-      "Air Canada's own fleet experience can differ materially from the manufacturer's basis for issuing the bulletin"),
+      "Alpha Air's own fleet experience can differ materially from the manufacturer's basis for issuing the bulletin"),
     S("2.1","Assess cost against expected benefit","Engineering Planner","TRAX",
       "Technical evaluation","Cost-benefit assessment",
       "Assessed for 100 percent of material bulletins before decision at 100 percent","N","N",
@@ -110,7 +110,7 @@ P("AC-MR-EN-03",
         "Assessed for 100 percent of material bulletins before decision at 100 percent",
         "Decision documented with rationale for 100 percent of evaluated bulletins",
         "Closed within the planning cycle at 100 percent"],
-  risks=["Air Canada's own fleet experience differing materially from the manufacturer's basis for the bulletin",
+  risks=["Alpha Air's own fleet experience differing materially from the manufacturer's basis for the bulletin",
          "Benefit quantification for a reliability improvement being inherently an estimate rather than a certainty",
          "A decline decision not being documented well enough to defend the reasoning if later questioned",
          "An open evaluation left unresolved indefinitely representing an unmanaged engineering decision"])
@@ -418,9 +418,9 @@ P("AC-MR-QA-05",
 
 P("AC-MR-QA-06",
   desc="Certification and approval status with Transport Canada is maintained current, covering the air "
-       "operator certificate and maintenance organisation approval that underpin Air Canada's authority to "
+       "operator certificate and maintenance organisation approval that underpin Alpha Air's authority to "
        "operate and maintain its fleet.",
-  trig="A certification renewal comes due, or a change to Air Canada's operation requires an amended "
+  trig="A certification renewal comes due, or a change to Alpha Air's operation requires an amended "
       "approval.",
   out="Current, valid certification and approval status maintained with Transport Canada, with any renewal "
       "or amendment completed before expiry.",
@@ -440,7 +440,7 @@ P("AC-MR-QA-06",
     S("2.2","Submit application to Transport Canada","Regulatory Affairs Analyst","Transport Canada CAWIS",
       "Prepared application","Submitted application",
       "Submitted within the required lead time before expiry at 100 percent","N","N",
-      "Regulatory processing time is outside Air Canada's own control and has to be planned for"),
+      "Regulatory processing time is outside Alpha Air's own control and has to be planned for"),
     S("3.1","Confirm renewed or amended approval","Regulatory Affairs Analyst","Transport Canada CAWIS",
       "Regulatory decision","Confirmed current approval",
       "Confirmed before the prior approval's expiry at 100 percent","N","N",
@@ -451,6 +451,6 @@ P("AC-MR-QA-06",
         "Submitted within the required lead time before expiry at 100 percent",
         "Confirmed before the prior approval's expiry at 100 percent"],
   risks=["A lapsed certification or approval halting the affected operation entirely",
-         "Regulatory processing time being outside Air Canada's own control and needing to be planned for",
+         "Regulatory processing time being outside Alpha Air's own control and needing to be planned for",
          "An operational change requiring an amendment not being proactively identified outside routine renewal",
          "Multiple distinct certifications carrying different renewal cycles that need independent tracking"])

@@ -153,25 +153,25 @@ P("AC-MR-LM-05",
          "Routine check reliability depending on consistency across a very high volume of daily occurrences"])
 
 P("AC-MR-LM-06",
-  desc="A third-party contract maintenance provider performs line maintenance on Air Canada's behalf at a "
+  desc="A third-party contract maintenance provider performs line maintenance on Alpha Air's behalf at a "
        "station without in-house technician coverage, governed by a service agreement.",
-  trig="An aircraft requires line maintenance at a station where Air Canada relies on contract maintenance "
+  trig="An aircraft requires line maintenance at a station where Alpha Air relies on contract maintenance "
        "coverage.",
-  out="Contract maintenance performed to Air Canada's standard and certified, with the work correctly "
+  out="Contract maintenance performed to Alpha Air's standard and certified, with the work correctly "
       "recorded in TRAX despite being performed by a third party.",
   note="Contract line maintenance stations are a genuine oversight gap risk, since the work itself happens "
-      "outside Air Canada's direct supervision, which makes correct recording and periodic audit the actual "
+      "outside Alpha Air's direct supervision, which makes correct recording and periodic audit the actual "
       "controls rather than direct oversight.",
   phases=["Contract station engagement", "Contract maintenance execution", "Record integration and audit"],
   steps=[
     S("1.1","Engage the contract maintenance provider","Maintenance Controller","Aeroxchange",
       "Aircraft requiring service at the contract station","Engaged contract provider",
       "Engaged within the required lead time at 95 percent","N","N",
-      "Contract station engagement is coordinated remotely without direct Air Canada supervision at the point of work"),
+      "Contract station engagement is coordinated remotely without direct Alpha Air supervision at the point of work"),
     S("2.1","Contract technician performs and certifies work","Contract Technician","TRAX",
-      "Task requirement per Air Canada standard","Completed and certified work",
-      "Completed to Air Canada's specified standard at 100 percent","N","N",
-      "Verifying work quality against Air Canada's standard is harder without direct on-site supervision"),
+      "Task requirement per Alpha Air standard","Completed and certified work",
+      "Completed to Alpha Air's specified standard at 100 percent","N","N",
+      "Verifying work quality against Alpha Air's standard is harder without direct on-site supervision"),
     S("2.2","Transmit work record for TRAX entry","Maintenance Controller","TRAX",
       "Completed contract work","Work record transmitted for entry",
       "Transmitted within 24 hours of completion at 95 percent","N","N",
@@ -182,11 +182,11 @@ P("AC-MR-LM-06",
       "Periodic audit is the actual oversight mechanism given the absence of direct supervision at the point of work"),
   ],
   kpis=["Engaged within the required lead time at 95 percent",
-        "Completed to Air Canada's specified standard at 100 percent",
+        "Completed to Alpha Air's specified standard at 100 percent",
         "Transmitted within 24 hours of completion at 95 percent",
         "Audited on a recurring cycle for 100 percent of contract stations"],
-  risks=["Contract work happening outside Air Canada's direct supervision at the actual point of work",
-         "Verifying work quality against Air Canada's standard being harder without on-site supervision",
+  risks=["Contract work happening outside Alpha Air's direct supervision at the actual point of work",
+         "Verifying work quality against Alpha Air's standard being harder without on-site supervision",
          "A work record not promptly transmitted delaying the aircraft's technical record currency",
          "Periodic audit being the actual oversight control given the absence of direct supervision"])
 
@@ -265,12 +265,12 @@ P("AC-MR-HM-02",
          "A package finalised without adequate findings allowance setting an unrealistic duration expectation"])
 
 P("AC-MR-HM-03",
-  desc="Third-party MRO vendors performing heavy maintenance work on Air Canada's behalf are managed and "
+  desc="Third-party MRO vendors performing heavy maintenance work on Alpha Air's behalf are managed and "
        "governed against contracted service levels and quality standards.",
   trig="A heavy check or specific maintenance scope is contracted to a third-party MRO vendor.",
-  out="Vendor-performed work meeting Air Canada's quality and airworthiness standards, delivered within "
+  out="Vendor-performed work meeting Alpha Air's quality and airworthiness standards, delivered within "
       "contracted timelines.",
-  note="Air Canada remains ultimately accountable to Transport Canada for airworthiness regardless of who "
+  note="Alpha Air remains ultimately accountable to Transport Canada for airworthiness regardless of who "
       "physically performs the work, which means vendor governance is a compliance control, not just a "
       "commercial contract management exercise.",
   phases=["Vendor scope agreement", "Work oversight", "Delivery and quality confirmation"],
@@ -278,11 +278,11 @@ P("AC-MR-HM-03",
     S("1.1","Agree work scope and standard with the vendor","MRO Vendor Manager","SAP Ariba",
       "Committed check and vendor contract","Agreed scope and standard",
       "Agreed before work begins for 100 percent of contracted checks","N","N",
-      "Scope ambiguity between Air Canada's expectation and the vendor's contract terms surfaces mid-check"),
+      "Scope ambiguity between Alpha Air's expectation and the vendor's contract terms surfaces mid-check"),
     S("2.1","Provide oversight during vendor execution","MRO Vendor Manager","TRAX",
       "Agreed scope and in-progress work","Oversight findings",
       "On-site or remote oversight maintained for 100 percent of the check duration","N","N",
-      "The depth of practical oversight Air Canada can maintain at a vendor's own facility is inherently limited"),
+      "The depth of practical oversight Alpha Air can maintain at a vendor's own facility is inherently limited"),
     S("2.2","Review and approve findings work","MRO Vendor Manager","TRAX",
       "Vendor-identified findings","Approved or queried findings disposition",
       "Reviewed within the vendor's required response window at 95 percent","Y","N",
@@ -290,16 +290,16 @@ P("AC-MR-HM-03",
     S("3.1","Confirm delivery meets quality standard","MRO Vendor Manager","TRAX",
       "Completed vendor work","Confirmed quality acceptance",
       "Confirmed before aircraft release for 100 percent of vendor checks","N","N",
-      "Air Canada remains accountable to Transport Canada regardless of which organisation physically performed the work"),
+      "Alpha Air remains accountable to Transport Canada regardless of which organisation physically performed the work"),
   ],
   kpis=["Agreed before work begins for 100 percent of contracted checks",
         "On-site or remote oversight maintained for 100 percent of the check duration",
         "Reviewed within the vendor's required response window at 95 percent",
         "Confirmed before aircraft release for 100 percent of vendor checks"],
-  risks=["Air Canada remaining accountable to Transport Canada regardless of which organisation performed the work",
+  risks=["Alpha Air remaining accountable to Transport Canada regardless of which organisation performed the work",
          "The depth of practical oversight at a vendor's own facility being inherently limited",
          "A findings disposition approved too quickly under schedule pressure risking inadequate technical review",
-         "Scope ambiguity between Air Canada's expectation and the vendor's contract terms surfacing mid-check"])
+         "Scope ambiguity between Alpha Air's expectation and the vendor's contract terms surfacing mid-check"])
 
 P("AC-MR-HM-04",
   desc="A component is removed for shop visit, routed to the appropriate repair facility, and tracked "

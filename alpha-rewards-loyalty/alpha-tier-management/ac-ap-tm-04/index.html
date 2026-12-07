@@ -1,0 +1,432 @@
+<!DOCTYPE html>
+<html lang="en" data-theme="light">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>AC-AP-TM-04 Status Match and Challenge Administration &middot; Alpha Air Process Wiki</title>
+<meta name="description" content="Alpha Air business process and systems reference. AC-AP-TM-04 Status Match and Challenge Administration.">
+<link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'><text y='.9em' font-size='90'>&#127809;</text></svg>">
+<link rel="stylesheet" href="../../../assets/css/wiki.css">
+<script>window.AC_ROOT="../../../";window.AC_NAV={prev:"../../../alpha-rewards-loyalty/alpha-tier-management/ac-ap-tm-03/",next:"../../../alpha-rewards-loyalty/alpha-tier-management/ac-ap-tm-05/"};
+(function(){try{var t=localStorage.getItem('ac-theme');
+if(!t)t=matchMedia('(prefers-color-scheme: dark)').matches?'dark':'light';
+document.documentElement.setAttribute('data-theme',t);}catch(e){}})();</script>
+</head>
+<body>
+<div id="progress-bar"></div>
+<header class="topbar">
+  <button class="tb-btn" id="mob-menu" style="display:none" aria-label="Menu">&#9776;</button>
+  <a class="brand" href="../../../index.html"><span class="leaf">&#127809;</span>
+    <span><span class="ac">Alpha Air</span> Process Wiki</span></a>
+  <span class="badge-alpha-rewards">Alpha Rewards</span>
+  <div class="spacer"></div>
+  <div class="tb-search">
+    <input id="search-input" type="search" placeholder="Search processes, steps, systems&hellip;"
+           autocomplete="off" spellcheck="false" aria-label="Search">
+    <span class="kbd">/</span>
+  </div>
+  <button class="tb-btn" id="theme-btn" aria-label="Toggle theme">&#127769; <span class="lbl">Dark</span></button>
+  <a class="tb-btn" href="../../../ea-diagrams/">&#128506; <span class="lbl">EA</span></a>
+</header>
+<div id="search-results"></div>
+<aside class="sidebar" id="sidebar">
+<div class="sb-head">
+<button class="sb-toggle" id="sb-toggle" title="Toggle sidebar  [" aria-label="Toggle sidebar">&#9776;</button>
+<span class="sb-title">Process Domains</span>
+</div>
+<nav>
+<div class="l1-block"><a class="l1-link" href="../../../network-planning-scheduling/"><span class="ic">🗺</span><span class="sb-label">Network Planning &amp; Scheduling</span><span class="cnt">30</span></a>
+<div class="l2-block">
+<a class="l2-link" href="../../../network-planning-scheduling/schedule-planning-design/">Schedule Planning &amp; Design</a>
+<a class="l2-link" href="../../../network-planning-scheduling/fleet-assignment-rotation/">Fleet Assignment &amp; Rotation</a>
+<a class="l2-link" href="../../../network-planning-scheduling/slots-alliance-codeshare/">Slots, Alliance &amp; Codeshare</a>
+<a class="l2-link" href="../../../network-planning-scheduling/network-performance-monitoring/">Network Performance &amp; Monitoring</a>
+</div></div>
+<div class="l1-block"><a class="l1-link" href="../../../revenue-management-pricing/"><span class="ic">📈</span><span class="sb-label">Revenue Management &amp; Pricing</span><span class="cnt">30</span></a>
+<div class="l2-block">
+<a class="l2-link" href="../../../revenue-management-pricing/inventory-yield-control/">Inventory &amp; Yield Control</a>
+<a class="l2-link" href="../../../revenue-management-pricing/pricing-fare-filing/">Pricing &amp; Fare Filing</a>
+<a class="l2-link" href="../../../revenue-management-pricing/ancillary-merchandising/">Ancillary &amp; Merchandising</a>
+<a class="l2-link" href="../../../revenue-management-pricing/rm-analytics-performance/">RM Analytics &amp; Performance</a>
+</div></div>
+<div class="l1-block"><a class="l1-link active" href="../../../alpha-rewards-loyalty/"><span class="ic">🍁</span><span class="sb-label">Alpha Rewards Loyalty</span><span class="cnt">24</span></a>
+<div class="l2-block">
+<a class="l2-link" href="../../../alpha-rewards-loyalty/enrolment-member-identity/">Enrolment &amp; Member Identity</a>
+<a class="l2-link" href="../../../alpha-rewards-loyalty/redemption/">Redemption</a>
+<a class="l2-link" href="../../../alpha-rewards-loyalty/partner-co-brand-accrual/">Partner &amp; Co-Brand Accrual</a>
+<a class="l2-link active" href="../../../alpha-rewards-loyalty/alpha-tier-management/">Alpha Tier Management</a>
+<a class="l3-link" href="../../../alpha-rewards-loyalty/alpha-tier-management/ac-ap-tm-01/">Alpha Status Qualification Tracking</a>
+<a class="l3-link" href="../../../alpha-rewards-loyalty/alpha-tier-management/ac-ap-tm-02/">Status Tier Award and Downgrade Cycle</a>
+<a class="l3-link" href="../../../alpha-rewards-loyalty/alpha-tier-management/ac-ap-tm-03/">Elite Benefit Entitlement Provisioning</a>
+<a class="l3-link active" href="../../../alpha-rewards-loyalty/alpha-tier-management/ac-ap-tm-04/">Status Match and Challenge Administration</a>
+<a class="l3-link" href="../../../alpha-rewards-loyalty/alpha-tier-management/ac-ap-tm-05/">Member Segmentation and Campaign Targeting</a>
+<a class="l3-link" href="../../../alpha-rewards-loyalty/alpha-tier-management/ac-ap-tm-06/">Points Liability Actuarial Valuation</a>
+</div></div>
+<div class="l1-block"><a class="l1-link" href="../../../customer-experience-channels/"><span class="ic">💬</span><span class="sb-label">Customer Experience &amp; Channels</span><span class="cnt">24</span></a>
+<div class="l2-block">
+<a class="l2-link" href="../../../customer-experience-channels/digital-channels/">Digital Channels</a>
+<a class="l2-link" href="../../../customer-experience-channels/contact-centre/">Contact Centre</a>
+<a class="l2-link" href="../../../customer-experience-channels/special-services-accessibility/">Special Services &amp; Accessibility</a>
+<a class="l2-link" href="../../../customer-experience-channels/complaints-appr-claims/">Complaints, APPR &amp; Claims</a>
+</div></div>
+<div class="l1-block"><a class="l1-link" href="../../../flight-operations-dispatch/"><span class="ic">✈</span><span class="sb-label">Flight Operations &amp; Dispatch</span><span class="cnt">24</span></a>
+<div class="l2-block">
+<a class="l2-link" href="../../../flight-operations-dispatch/flight-planning-dispatch/">Flight Planning &amp; Dispatch</a>
+<a class="l2-link" href="../../../flight-operations-dispatch/weather-notam-nav-data/">Weather, NOTAM &amp; Nav Data</a>
+<a class="l2-link" href="../../../flight-operations-dispatch/ops-control-irrop-recovery/">Ops Control &amp; IRROP Recovery</a>
+<a class="l2-link" href="../../../flight-operations-dispatch/safety-occurrence-reporting/">Safety &amp; Occurrence Reporting</a>
+</div></div>
+<div class="l1-block"><a class="l1-link" href="../../../crew-management/"><span class="ic">👨‍✈</span><span class="sb-label">Crew Management</span><span class="cnt">24</span></a>
+<div class="l2-block">
+<a class="l2-link" href="../../../crew-management/crew-planning-pairing/">Crew Planning &amp; Pairing</a>
+<a class="l2-link" href="../../../crew-management/rostering-bidding/">Rostering &amp; Bidding</a>
+<a class="l2-link" href="../../../crew-management/day-of-operations-crew-tracking/">Day-of-Operations Crew Tracking</a>
+<a class="l2-link" href="../../../crew-management/crew-compliance-training-pay/">Crew Compliance, Training &amp; Pay</a>
+</div></div>
+<div class="l1-block"><a class="l1-link" href="../../../ground-operations-airports/"><span class="ic">🛫</span><span class="sb-label">Ground Operations &amp; Airports</span><span class="cnt">24</span></a>
+<div class="l2-block">
+<a class="l2-link" href="../../../ground-operations-airports/check-in-dcs-boarding/">Check-In, DCS &amp; Boarding</a>
+<a class="l2-link" href="../../../ground-operations-airports/baggage/">Baggage</a>
+<a class="l2-link" href="../../../ground-operations-airports/gate-turnaround-resource/">Gate, Turnaround &amp; Resource</a>
+<a class="l2-link" href="../../../ground-operations-airports/premium-lounge-vip-handling/">Premium, Lounge &amp; VIP Handling</a>
+</div></div>
+<div class="l1-block"><a class="l1-link" href="../../../maintenance-engineering/"><span class="ic">🔧</span><span class="sb-label">Maintenance &amp; Engineering</span><span class="cnt">24</span></a>
+<div class="l2-block">
+<a class="l2-link" href="../../../maintenance-engineering/line-maintenance/">Line Maintenance</a>
+<a class="l2-link" href="../../../maintenance-engineering/heavy-base-maintenance/">Heavy &amp; Base Maintenance</a>
+<a class="l2-link" href="../../../maintenance-engineering/engineering-reliability/">Engineering &amp; Reliability</a>
+<a class="l2-link" href="../../../maintenance-engineering/airworthiness-records-quality/">Airworthiness, Records &amp; Quality</a>
+</div></div>
+<div class="l1-block"><a class="l1-link" href="../../../alpha-air-cargo/"><span class="ic">📦</span><span class="sb-label">Alpha Air Cargo</span><span class="cnt">20</span></a>
+<div class="l2-block">
+<a class="l2-link" href="../../../alpha-air-cargo/capacity-booking/">Capacity &amp; Booking</a>
+<a class="l2-link" href="../../../alpha-air-cargo/ground-handling-uld/">Ground Handling &amp; ULD</a>
+<a class="l2-link" href="../../../alpha-air-cargo/customs-pact-dangerous-goods/">Customs, PACT &amp; Dangerous Goods</a>
+<a class="l2-link" href="../../../alpha-air-cargo/cargo-revenue-performance/">Cargo Revenue &amp; Performance</a>
+</div></div>
+<div class="l1-block"><a class="l1-link" href="../../../information-technology-security/"><span class="ic">🖥</span><span class="sb-label">Information Technology &amp; Security</span><span class="cnt">20</span></a>
+<div class="l2-block">
+<a class="l2-link" href="../../../information-technology-security/service-management-user-support/">Service Management &amp; User Support</a>
+<a class="l2-link" href="../../../information-technology-security/cybersecurity-identity/">Cybersecurity &amp; Identity</a>
+<a class="l2-link" href="../../../information-technology-security/data-engineering-integration/">Data Engineering &amp; Integration</a>
+<a class="l2-link" href="../../../information-technology-security/ai-ml-platform/">AI &amp; ML Platform</a>
+</div></div>
+<div class="l1-block"><a class="l1-link" href="../../../finance-procurement-treasury/"><span class="ic">💰</span><span class="sb-label">Finance, Procurement &amp; Treasury</span><span class="cnt">20</span></a>
+<div class="l2-block">
+<a class="l2-link" href="../../../finance-procurement-treasury/revenue-accounting/">Revenue Accounting</a>
+<a class="l2-link" href="../../../finance-procurement-treasury/procure-to-pay/">Procure-to-Pay</a>
+<a class="l2-link" href="../../../finance-procurement-treasury/treasury-risk/">Treasury &amp; Risk</a>
+<a class="l2-link" href="../../../finance-procurement-treasury/planning-analysis/">Planning &amp; Analysis</a>
+</div></div>
+<div class="l1-block"><a class="l1-link" href="../../../human-resources-labour/"><span class="ic">👥</span><span class="sb-label">Human Resources &amp; Labour</span><span class="cnt">20</span></a>
+<div class="l2-block">
+<a class="l2-link" href="../../../human-resources-labour/talent-acquisition/">Talent Acquisition</a>
+<a class="l2-link" href="../../../human-resources-labour/workforce-management-payroll/">Workforce Management &amp; Payroll</a>
+<a class="l2-link" href="../../../human-resources-labour/labour-relations/">Labour Relations</a>
+<a class="l2-link" href="../../../human-resources-labour/engagement-learning-inclusion/">Engagement, Learning &amp; Inclusion</a>
+</div></div>
+<div class="sb-section-title">Enterprise Architecture</div>
+<div class="l1-block"><a class="l1-link" href="../../../ea-diagrams/"><span class="ic">&#128506;</span><span class="sb-label">EA Diagrams</span><span class="cnt">28</span></a></div>
+</nav></aside>
+<div class="breadcrumb"><a href="../../../index.html">Home</a><span class="sep">&rsaquo;</span><a href="../../">Alpha Rewards Loyalty</a><span class="sep">&rsaquo;</span><a href="../">Alpha Tier Management</a><span class="sep">&rsaquo;</span><span class="cur">AC-AP-TM-04</span></div>
+<main class="content">
+<div class="page has-toc">
+<div class="page-main"><div class="page-head">
+  <button class="pid-badge" data-pid="AC-AP-TM-04" title="Click to copy the process ID">
+    AC-AP-TM-04<span class="copy-ic">&#128203;</span></button>
+  <span class="updated">Updated 2026-08-20</span>
+</div>
+<h1>Status Match and Challenge Administration</h1>
+<h2 id="bpmn">Process flow</h2>
+<div class="diagram-wrap"><span class="dg-hint">Click to zoom</span><img src="../../../assets/img/ac-ap-tm-04.png" alt="Status Match and Challenge Administration process flow" loading="lazy"></div>
+
+<h2 id="steps">Process steps</h2>
+<div class="phase-group" data-phase-id="AC-AP-TM-04-1">
+  <div class="phase-head"><span class="ph-chev">&#9660;</span>
+    <span class="ph-name">Phase 1 &mdash; Initial Request Handling</span>
+    <span class="ph-n">4 steps</span></div>
+  <div class="phase-body"><div class="tbl-wrap"><table>
+  <thead><tr><th>Step</th><th>Activity</th><th>Role</th><th>System</th><th>Input</th>
+  <th>Output</th><th>KPI</th><th>Dec</th><th>Exc</th><th>Pain point</th></tr></thead>
+  <tbody><tr>
+<td class="c-step">1.1</td>
+<td><b>Receive status change request</b></td>
+<td>Alpha Rewards Member Services Agent</td>
+<td><span class="tag alpha-rewards" data-tooltip="In-house loyalty engine. Reacquired from Aimia for CA$450M and relaunched 8 Nov 2020. [Alpha Air - evidence A]">Alpha Rewards Platform<span class="tier tier-A" title="Confirmed - vendor or Alpha Air public source">A</span></span></td>
+<td>Member request or automated alert</td>
+<td>Status change ticket in Alpha Rewards Platform</td>
+<td>Response time within 2 hours</td>
+<td class="c-flag"><span class="no">N</span></td>
+<td class="c-flag"><span class="no">N</span></td>
+<td>Delays in response can lead to member dissatisfaction.</td>
+</tr><tr>
+<td class="c-step">1.2</td>
+<td><b>Validate member identity</b></td>
+<td>Alpha Rewards Member Services Agent</td>
+<td><span class="tag sap" data-tooltip="Customer identity, consent and profile (ex-Gigya). Migration delivered with Trew Knowledge. Carries Law 25 consent. [SAP - evidence A]">SAP Customer Data Cloud<span class="tier tier-A" title="Confirmed - vendor or Alpha Air public source">A</span></span></td>
+<td>Member ID and validation criteria</td>
+<td>Validation result</td>
+<td>Validation accuracy rate &gt; 98%</td>
+<td class="c-flag"><span class="yes">Y</span></td>
+<td class="c-flag"><span class="no">N</span></td>
+<td>Incorrect identity validation can lead to false status changes.</td>
+</tr><tr>
+<td class="c-step">1.3</td>
+<td><b>Check tier eligibility</b></td>
+<td>Alpha Rewards Member Services Agent</td>
+<td><span class="tag alpha-rewards" data-tooltip="In-house loyalty engine. Reacquired from Aimia for CA$450M and relaunched 8 Nov 2020. [Alpha Air - evidence A]">Alpha Rewards Platform<span class="tier tier-A" title="Confirmed - vendor or Alpha Air public source">A</span></span></td>
+<td>Member details and tier rules</td>
+<td>Eligibility status</td>
+<td>Eligibility check accuracy rate &gt; 95%</td>
+<td class="c-flag"><span class="yes">Y</span></td>
+<td class="c-flag"><span class="no">N</span></td>
+<td>Inaccurate eligibility checks can result in incorrect tier assignments.</td>
+</tr><tr>
+<td class="c-step">1.4</td>
+<td><b>Notify member of invalid request</b></td>
+<td>Alpha Rewards Member Services Agent</td>
+<td><span class="tag alpha-rewards" data-tooltip="In-house loyalty engine. Reacquired from Aimia for CA$450M and relaunched 8 Nov 2020. [Alpha Air - evidence A]">Alpha Rewards Platform<span class="tier tier-A" title="Confirmed - vendor or Alpha Air public source">A</span></span></td>
+<td>Validation or eligibility result</td>
+<td>Notification sent to member</td>
+<td>Notification accuracy rate &gt; 99%</td>
+<td class="c-flag"><span class="no">N</span></td>
+<td class="c-flag"><span class="yes">Y</span></td>
+<td>Failed notifications can lead to unresolved queries and dissatisfaction.</td>
+</tr></tbody></table></div></div>
+</div><div class="phase-group" data-phase-id="AC-AP-TM-04-2">
+  <div class="phase-head"><span class="ph-chev">&#9660;</span>
+    <span class="ph-name">Phase 2 &mdash; Data Validation</span>
+    <span class="ph-n">3 steps</span></div>
+  <div class="phase-body"><div class="tbl-wrap"><table>
+  <thead><tr><th>Step</th><th>Activity</th><th>Role</th><th>System</th><th>Input</th>
+  <th>Output</th><th>KPI</th><th>Dec</th><th>Exc</th><th>Pain point</th></tr></thead>
+  <tbody><tr>
+<td class="c-step">2.1</td>
+<td><b>Gather supporting documents</b></td>
+<td>Alpha Rewards Adjudicator</td>
+<td><span class="tag alpha-rewards" data-tooltip="In-house loyalty engine. Reacquired from Aimia for CA$450M and relaunched 8 Nov 2020. [Alpha Air - evidence A]">Alpha Rewards Platform<span class="tier tier-A" title="Confirmed - vendor or Alpha Air public source">A</span></span></td>
+<td>Member request and system data</td>
+<td>Supporting document list</td>
+<td>Document gathering time &lt; 4 hours</td>
+<td class="c-flag"><span class="no">N</span></td>
+<td class="c-flag"><span class="yes">Y</span></td>
+<td>Missing documents can delay the challenge review process.</td>
+</tr><tr>
+<td class="c-step">2.2</td>
+<td><b>Review supporting documents</b></td>
+<td>Alpha Rewards Adjudicator</td>
+<td><span class="tag alpha-rewards" data-tooltip="In-house loyalty engine. Reacquired from Aimia for CA$450M and relaunched 8 Nov 2020. [Alpha Air - evidence A]">Alpha Rewards Platform<span class="tier tier-A" title="Confirmed - vendor or Alpha Air public source">A</span></span></td>
+<td>Supporting documents</td>
+<td>Review outcome</td>
+<td>Document review accuracy rate &gt; 90%</td>
+<td class="c-flag"><span class="yes">Y</span></td>
+<td class="c-flag"><span class="no">N</span></td>
+<td>Inconsistent document reviews can lead to incorrect decisions.</td>
+</tr><tr>
+<td class="c-step">2.3</td>
+<td><b>Request additional information</b></td>
+<td>Alpha Rewards Adjudicator</td>
+<td><span class="tag alpha-rewards" data-tooltip="In-house loyalty engine. Reacquired from Aimia for CA$450M and relaunched 8 Nov 2020. [Alpha Air - evidence A]">Alpha Rewards Platform<span class="tier tier-A" title="Confirmed - vendor or Alpha Air public source">A</span></span></td>
+<td>Review outcome</td>
+<td>Additional request sent to member</td>
+<td>Response time within 1 business day</td>
+<td class="c-flag"><span class="no">N</span></td>
+<td class="c-flag"><span class="yes">Y</span></td>
+<td>Long delays in additional information requests can escalate issues.</td>
+</tr></tbody></table></div></div>
+</div><div class="phase-group" data-phase-id="AC-AP-TM-04-3">
+  <div class="phase-head"><span class="ph-chev">&#9660;</span>
+    <span class="ph-name">Phase 3 &mdash; Challenge Review</span>
+    <span class="ph-n">2 steps</span></div>
+  <div class="phase-body"><div class="tbl-wrap"><table>
+  <thead><tr><th>Step</th><th>Activity</th><th>Role</th><th>System</th><th>Input</th>
+  <th>Output</th><th>KPI</th><th>Dec</th><th>Exc</th><th>Pain point</th></tr></thead>
+  <tbody><tr>
+<td class="c-step">3.1</td>
+<td><b>Update tier status based on review</b></td>
+<td>Alpha Rewards Adjudicator</td>
+<td><span class="tag alpha-rewards" data-tooltip="In-house loyalty engine. Reacquired from Aimia for CA$450M and relaunched 8 Nov 2020. [Alpha Air - evidence A]">Alpha Rewards Platform<span class="tier tier-A" title="Confirmed - vendor or Alpha Air public source">A</span></span></td>
+<td>Review outcome and member details</td>
+<td>Updated tier status in Alpha Rewards Platform</td>
+<td>Tier update accuracy rate &gt; 98%</td>
+<td class="c-flag"><span class="yes">Y</span></td>
+<td class="c-flag"><span class="no">N</span></td>
+<td>Incorrect tier updates can cause financial discrepancies.</td>
+</tr><tr>
+<td class="c-step">3.2</td>
+<td><b>Log update failure</b></td>
+<td>Alpha Rewards Adjudicator</td>
+<td><span class="tag alpha-rewards" data-tooltip="In-house loyalty engine. Reacquired from Aimia for CA$450M and relaunched 8 Nov 2020. [Alpha Air - evidence A]">Alpha Rewards Platform<span class="tier tier-A" title="Confirmed - vendor or Alpha Air public source">A</span></span></td>
+<td>Failure details</td>
+<td>Error log entry</td>
+<td>Error logging accuracy rate &gt; 95%</td>
+<td class="c-flag"><span class="no">N</span></td>
+<td class="c-flag"><span class="yes">Y</span></td>
+<td>Failed updates can lead to prolonged member queries.</td>
+</tr></tbody></table></div></div>
+</div><div class="phase-group" data-phase-id="AC-AP-TM-04-4">
+  <div class="phase-head"><span class="ph-chev">&#9660;</span>
+    <span class="ph-name">Phase 4 &mdash; Status Update</span>
+    <span class="ph-n">4 steps</span></div>
+  <div class="phase-body"><div class="tbl-wrap"><table>
+  <thead><tr><th>Step</th><th>Activity</th><th>Role</th><th>System</th><th>Input</th>
+  <th>Output</th><th>KPI</th><th>Dec</th><th>Exc</th><th>Pain point</th></tr></thead>
+  <tbody><tr>
+<td class="c-step">4.1</td>
+<td><b>Finalize status update</b></td>
+<td>Alpha Rewards Adjudicator</td>
+<td><span class="tag alpha-rewards" data-tooltip="In-house loyalty engine. Reacquired from Aimia for CA$450M and relaunched 8 Nov 2020. [Alpha Air - evidence A]">Alpha Rewards Platform<span class="tier tier-A" title="Confirmed - vendor or Alpha Air public source">A</span></span></td>
+<td>Updated tier status and system checks</td>
+<td>Finalized status update</td>
+<td>Finalization accuracy rate &gt; 99%</td>
+<td class="c-flag"><span class="yes">Y</span></td>
+<td class="c-flag"><span class="no">N</span></td>
+<td>Inaccurate finalizations can cause compliance issues.</td>
+</tr><tr>
+<td class="c-step">4.2</td>
+<td><b>Escalate to supervisor for review</b></td>
+<td>Alpha Rewards Adjudicator</td>
+<td><span class="tag alpha-rewards" data-tooltip="In-house loyalty engine. Reacquired from Aimia for CA$450M and relaunched 8 Nov 2020. [Alpha Air - evidence A]">Alpha Rewards Platform<span class="tier tier-A" title="Confirmed - vendor or Alpha Air public source">A</span></span></td>
+<td>Finalization failure details</td>
+<td>Escalation ticket</td>
+<td>Escalation response time within 1 business day</td>
+<td class="c-flag"><span class="no">N</span></td>
+<td class="c-flag"><span class="yes">Y</span></td>
+<td>Supervisor review delays can lead to unresolved issues.</td>
+</tr><tr>
+<td class="c-step">4.3</td>
+<td><b>Approve final status update</b></td>
+<td>YYZ Operations Control Duty Manager</td>
+<td><span class="tag alpha-rewards" data-tooltip="In-house loyalty engine. Reacquired from Aimia for CA$450M and relaunched 8 Nov 2020. [Alpha Air - evidence A]">Alpha Rewards Platform<span class="tier tier-A" title="Confirmed - vendor or Alpha Air public source">A</span></span></td>
+<td>Escalated ticket and review details</td>
+<td>Approval or rejection</td>
+<td>Approval accuracy rate &gt; 90%</td>
+<td class="c-flag"><span class="yes">Y</span></td>
+<td class="c-flag"><span class="no">N</span></td>
+<td>Incorrect approvals can cause member dissatisfaction.</td>
+</tr><tr>
+<td class="c-step">4.4</td>
+<td><b>Notify member of rejection</b></td>
+<td>Alpha Rewards Member Services Agent</td>
+<td><span class="tag alpha-rewards" data-tooltip="In-house loyalty engine. Reacquired from Aimia for CA$450M and relaunched 8 Nov 2020. [Alpha Air - evidence A]">Alpha Rewards Platform<span class="tier tier-A" title="Confirmed - vendor or Alpha Air public source">A</span></span></td>
+<td>Approval result and rejection details</td>
+<td>Notification sent to member</td>
+<td>Notification accuracy rate &gt; 99%</td>
+<td class="c-flag"><span class="no">N</span></td>
+<td class="c-flag"><span class="yes">Y</span></td>
+<td>Failed notifications can lead to unresolved queries.</td>
+</tr></tbody></table></div></div>
+</div><div class="phase-group" data-phase-id="AC-AP-TM-04-5">
+  <div class="phase-head"><span class="ph-chev">&#9660;</span>
+    <span class="ph-name">Phase 5 &mdash; Final Verification</span>
+    <span class="ph-n">2 steps</span></div>
+  <div class="phase-body"><div class="tbl-wrap"><table>
+  <thead><tr><th>Step</th><th>Activity</th><th>Role</th><th>System</th><th>Input</th>
+  <th>Output</th><th>KPI</th><th>Dec</th><th>Exc</th><th>Pain point</th></tr></thead>
+  <tbody><tr>
+<td class="c-step">5.1</td>
+<td><b>Verify final status update</b></td>
+<td>Alpha Rewards Adjudicator</td>
+<td><span class="tag alpha-rewards" data-tooltip="In-house loyalty engine. Reacquired from Aimia for CA$450M and relaunched 8 Nov 2020. [Alpha Air - evidence A]">Alpha Rewards Platform<span class="tier tier-A" title="Confirmed - vendor or Alpha Air public source">A</span></span></td>
+<td>Finalized status and system checks</td>
+<td>Verification result</td>
+<td>Verification accuracy rate &gt; 98%</td>
+<td class="c-flag"><span class="yes">Y</span></td>
+<td class="c-flag"><span class="no">N</span></td>
+<td>Inaccurate verifications can cause compliance issues.</td>
+</tr><tr>
+<td class="c-step">5.2</td>
+<td><b>Log verification failure</b></td>
+<td>Alpha Rewards Adjudicator</td>
+<td><span class="tag alpha-rewards" data-tooltip="In-house loyalty engine. Reacquired from Aimia for CA$450M and relaunched 8 Nov 2020. [Alpha Air - evidence A]">Alpha Rewards Platform<span class="tier tier-A" title="Confirmed - vendor or Alpha Air public source">A</span></span></td>
+<td>Verification failure details</td>
+<td>Error log entry</td>
+<td>Error logging accuracy rate &gt; 95%</td>
+<td class="c-flag"><span class="no">N</span></td>
+<td class="c-flag"><span class="yes">Y</span></td>
+<td>Failed verifications can lead to prolonged member queries.</td>
+</tr></tbody></table></div></div>
+</div><div class="phase-group" data-phase-id="AC-AP-TM-04-6">
+  <div class="phase-head"><span class="ph-chev">&#9660;</span>
+    <span class="ph-name">Phase 6 &mdash; Communication</span>
+    <span class="ph-n">1 steps</span></div>
+  <div class="phase-body"><div class="tbl-wrap"><table>
+  <thead><tr><th>Step</th><th>Activity</th><th>Role</th><th>System</th><th>Input</th>
+  <th>Output</th><th>KPI</th><th>Dec</th><th>Exc</th><th>Pain point</th></tr></thead>
+  <tbody><tr>
+<td class="c-step">6.1</td>
+<td><b>Notify member of status update</b></td>
+<td>Alpha Rewards Member Services Agent</td>
+<td><span class="tag alpha-rewards" data-tooltip="In-house loyalty engine. Reacquired from Aimia for CA$450M and relaunched 8 Nov 2020. [Alpha Air - evidence A]">Alpha Rewards Platform<span class="tier tier-A" title="Confirmed - vendor or Alpha Air public source">A</span></span></td>
+<td>Finalized status and verification result</td>
+<td>Notification sent to member</td>
+<td>Notification accuracy rate &gt; 99%</td>
+<td class="c-flag"><span class="no">N</span></td>
+<td class="c-flag"><span class="yes">Y</span></td>
+<td>Failed notifications can lead to unresolved queries.</td>
+</tr></tbody></table></div></div>
+</div>
+
+<h2 id="lanes">Swim lanes</h2>
+<div class="lanes"><div class="lane"><span class="swatch" style="background:#D2001F"></span><span>Alpha Rewards Member Services Agent</span><span class="lane-steps">1.1 1.2 1.3 1.4 4.4 6.1</span></div><div class="lane"><span class="swatch" style="background:#1A1A1A"></span><span>Alpha Rewards Adjudicator</span><span class="lane-steps">2.1 2.2 2.3 3.1 3.2 4.1 4.2 5.1 5.2</span></div><div class="lane"><span class="swatch" style="background:#C9963E"></span><span>YYZ Operations Control Duty Manager</span><span class="lane-steps">4.3</span></div></div>
+
+<h2 id="systems">Systems touched</h2>
+<div class="card"><span class="tag alpha-rewards" data-tooltip="In-house loyalty engine. Reacquired from Aimia for CA$450M and relaunched 8 Nov 2020. [Alpha Air - evidence A]">Alpha Rewards Platform<span class="tier tier-A" title="Confirmed - vendor or Alpha Air public source">A</span></span><span class="tag sap" data-tooltip="Customer identity, consent and profile (ex-Gigya). Migration delivered with Trew Knowledge. Carries Law 25 consent. [SAP - evidence A]">SAP Customer Data Cloud<span class="tier tier-A" title="Confirmed - vendor or Alpha Air public source">A</span></span></div>
+
+<h2 id="kpis">Key performance indicators</h2>
+<ul class="bullets"><li>Response time within 2 hours</li><li>Validation accuracy rate &gt; 98%</li><li>Eligibility check accuracy rate &gt; 95%</li><li>Notification accuracy rate &gt; 99%</li><li>Document review accuracy rate &gt; 90%</li></ul>
+
+<h2 id="risks">Risks and control points</h2>
+<ul class="bullets risk"><li>Delays in response can lead to member dissatisfaction.</li><li>Incorrect identity validation can lead to false status changes.</li><li>Inaccurate eligibility checks can result in incorrect tier assignments.</li><li>Failed notifications can lead to unresolved queries and dissatisfaction.</li><li>Missing documents can delay the challenge review process.</li></ul>
+
+<div class="pager">
+  <a class="prev" href="../../../alpha-rewards-loyalty/alpha-tier-management/ac-ap-tm-03/"><span class="pg-l">&larr; Previous  K</span><span class="pg-n">Elite Benefit Entitlement Provisioning</span></a>
+  <a class="next" href="../../../alpha-rewards-loyalty/alpha-tier-management/ac-ap-tm-05/"><span class="pg-l">Next  J &rarr;</span><span class="pg-n">Member Segmentation and Campaign Targeting</span></a>
+</div></div><aside class="toc">
+  <div class="toc-t">On this page</div>
+  <a href="#bpmn">Process flow</a>
+  <a href="#steps">Process steps</a>
+  <a href="#lanes">Swim lanes</a>
+  <a href="#systems">Systems</a>
+  <a href="#kpis">KPIs</a>
+  <a href="#risks">Risks</a>
+</aside>
+</div>
+<div class="foot">
+<b>Alpha Air Process Wiki</b> &mdash; process and systems reference compiled from public sources
+for IT Application Management and User Support illustration.
+Built 2026-08-21. Every system carries an evidence tier: tier C is an industry pattern and tier U is an open
+question, and neither should be asserted as fact about Alpha Air without confirmation in discovery.
+Not affiliated with or endorsed by any company. Alpha is a placeholder name.
+</div>
+</main>
+<div id="lightbox" role="dialog" aria-label="Diagram viewer">
+  <div class="lb-bar">
+    <button id="lb-out" title="Zoom out  -">&minus;</button>
+    <span id="lb-zoom-pct">100%</span>
+    <button id="lb-in" title="Zoom in  +">+</button>
+    <button id="lb-reset" title="Reset  0">&#8634;</button>
+    <button id="lb-open" title="Open full size">&#8599;</button>
+    <button id="lb-close" title="Close  Esc">&times;</button>
+  </div>
+  <div class="lb-stage"><img id="lb-img" alt="Diagram"></div>
+  <div class="lb-title" id="lb-title"></div>
+</div>
+<div id="kbd-help"><div class="kh-box">
+  <h3>Keyboard shortcuts</h3>
+  <dl>
+    <dt>/</dt><dd>Focus search</dd>
+    <dt>J</dt><dd>Next process</dd>
+    <dt>K</dt><dd>Previous process</dd>
+    <dt>D</dt><dd>Toggle dark mode</dd>
+    <dt>[</dt><dd>Collapse or expand sidebar</dd>
+    <dt>P</dt><dd>Print this page</dd>
+    <dt>+ &minus; 0</dt><dd>Zoom in the diagram viewer</dd>
+    <dt>Esc</dt><dd>Close overlays</dd>
+    <dt>?</dt><dd>This help</dd>
+  </dl>
+</div></div>
+<button id="back-to-top" title="Back to top" aria-label="Back to top">&uarr;</button>
+<script src="../../../assets/js/wiki.js"></script>
+</body>
+</html>

@@ -121,7 +121,7 @@ P("AC-FO-OC-04",
   trig="A flight crew declares or operations control identifies the need for a diversion.",
   out="A safely completed diversion with ground handling, passenger care and onward recovery coordinated at "
       "the diversion airport.",
-  note="A diversion airport frequently has none of the standard Air Canada ground infrastructure a normal "
+  note="A diversion airport frequently has none of the standard Alpha Air ground infrastructure a normal "
       "station has, which means almost everything after the safe landing has to be improvised against a "
       "station relationship that did not previously exist for this flight.",
   phases=["Diversion coordination", "Ground handling arrangement", "Onward recovery"],
@@ -133,7 +133,7 @@ P("AC-FO-OC-04",
     S("2.1","Arrange ground handling at the diversion airport","Operations Control Duty Manager","Amadeus Altea DCS",
       "Confirmed diversion airport","Arranged ground handling agreement",
       "Arranged before or immediately upon arrival at 90 percent","N","N",
-      "A station with no existing Air Canada handling relationship requires arrangement from scratch under time pressure"),
+      "A station with no existing Alpha Air handling relationship requires arrangement from scratch under time pressure"),
     S("2.2","Coordinate passenger care at the diversion airport","Operations Control Duty Manager","Amadeus Passenger Recovery",
       "Diverted passenger complement","Arranged passenger care",
       "Care arranged within regulatory timeframes for 100 percent of diversions","Y","N",
@@ -380,7 +380,7 @@ P("AC-FO-SR-05",
          "Fatigue reports arriving without a standardised structure that makes cross-report comparison difficult"])
 
 P("AC-FO-SR-06",
-  desc="Records and evidence are assembled and maintained to support Air Canada's IOSA operational safety "
+  desc="Records and evidence are assembled and maintained to support Alpha Air's IOSA operational safety "
        "audit, demonstrating ongoing compliance with the Star Alliance membership safety standard.",
   trig="The recurring IOSA audit cycle approaches, or a continuous evidence maintenance requirement applies "
        "between audit cycles.",

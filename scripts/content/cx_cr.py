@@ -45,7 +45,7 @@ P("AC-CX-CR-03",
   desc="A CTA-referred complaint is escalated and a formal regulatory response is prepared, distinct from "
        "the standard entitlement determination in AC-CX-CR-02, when the Canadian Transportation Agency "
        "itself becomes involved.",
-  trig="The Canadian Transportation Agency notifies Air Canada of a formal complaint referral or opens a "
+  trig="The Canadian Transportation Agency notifies Alpha Air of a formal complaint referral or opens a "
        "review of a prior determination.",
   out="A complete, defensible regulatory response filed with the CTA within its required deadline.",
   note="A CTA referral is a different order of process from a standard complaint: it carries a hard "
@@ -56,7 +56,7 @@ P("AC-CX-CR-03",
     S("1.1","Receive and register CTA referral","Regulatory Affairs Analyst","CTA Complaint Interface",
       "CTA notification","Registered referral with regulatory deadline",
       "Registered within 1 business day of receipt at 100 percent","N","N",
-      "The CTA's own notification format and channel are separate from Air Canada's standard complaint intake"),
+      "The CTA's own notification format and channel are separate from Alpha Air's standard complaint intake"),
     S("2.1","Assemble the complete case file","Regulatory Affairs Analyst","Salesforce Service Cloud",
       "Referral and original complaint history","Assembled case file with full evidence",
       "Assembled within the first half of the response window at 100 percent","N","N",
@@ -80,10 +80,10 @@ P("AC-CX-CR-03",
          "The CTA's own notification channel being separate from and inconsistent with standard complaint intake"])
 
 P("AC-CX-CR-04",
-  desc="A complaint that Air Canada could not resolve directly with the customer is escalated into the "
+  desc="A complaint that Alpha Air could not resolve directly with the customer is escalated into the "
        "third-party arbitration pilot, tracking the case through the arbitrator's process to a binding "
        "outcome.",
-  trig="A complaint remains unresolved after standard determination and the customer or Air Canada refers "
+  trig="A complaint remains unresolved after standard determination and the customer or Alpha Air refers "
        "it to the arbitration pilot.",
   out="A case tracked through the third-party arbitration process to a binding outcome, with the decision "
       "implemented.",
@@ -97,7 +97,7 @@ P("AC-CX-CR-04",
       "Unresolved complaint","Referred case with arbitration reference",
       "Referred within the pilot's defined intake window at 100 percent","N","N",
       "The pilot's eligibility criteria are new and not always intuitive to apply consistently"),
-    S("2.1","Submit Air Canada's position to the arbitrator","Regulatory Affairs Analyst","Salesforce Service Cloud",
+    S("2.1","Submit Alpha Air's position to the arbitrator","Regulatory Affairs Analyst","Salesforce Service Cloud",
       "Case file and referral","Submitted position with supporting evidence",
       "Submitted within the arbitrator's required timeline at 100 percent","N","N",
       "Evidence standards for an independent arbitrator may exceed what the original case file was built to support"),
@@ -108,13 +108,13 @@ P("AC-CX-CR-04",
     S("3.1","Implement the binding arbitration outcome","Customer Relations Team Lead","SAP S/4HANA",
       "Arbitrator's binding decision","Implemented outcome, including any compensation",
       "Implemented within the arbitrator's required timeframe at 100 percent","N","N",
-      "A binding outcome that contradicts Air Canada's own original determination still has to be honoured in full"),
+      "A binding outcome that contradicts Alpha Air's own original determination still has to be honoured in full"),
   ],
   kpis=["Referred within the pilot's defined intake window at 100 percent",
         "Submitted within the arbitrator's required timeline at 100 percent",
         "Implemented within the arbitrator's required timeframe at 100 percent",
         "Case volume through the pilot tracked against the initial 500-case scope"],
-  risks=["A binding outcome contradicting Air Canada's original determination still requiring full implementation",
+  risks=["A binding outcome contradicting Alpha Air's original determination still requiring full implementation",
          "Pilot eligibility criteria being new enough to apply inconsistently across similar cases",
          "Evidence standards for an independent arbitrator exceeding what the original case file was built to support",
          "Process immaturity in a first-year pilot creating timeline and requirement uncertainty"])
@@ -181,7 +181,7 @@ P("AC-CX-CR-06",
       "Determined gesture and case context","Clearly documented distinction",
       "100 percent of gestures documented as distinct from any entitlement determination","N","N",
       "An undocumented gesture can later be conflated with a regulated entitlement in a subsequent review"),
-    S("3.1","Deliver the gesture to the customer","Customer Relations Agent","Aeroplan Platform",
+    S("3.1","Deliver the gesture to the customer","Customer Relations Agent","Alpha Rewards Platform",
       "Determined gesture","Delivered goodwill gesture",
       "Delivered within 5 business days of determination at 95 percent","N","N",
       "Delivery mechanism, whether points, a voucher or a refund, has to match what was actually communicated to the customer"),

@@ -2,7 +2,7 @@
 """
 Ollama-driven process content generation.
 
-Claude's job here is the brief: real Air Canada systems (with evidence tiers),
+Claude's job here is the brief: real Alpha Air systems (with evidence tiers),
 real regulatory and operational pain points, the correct L1/L2 grounding for
 each process. qwen2.5-coder:14b's job is expanding that brief into full L4
 depth -- 5+ phases, 16+ steps, 6+ decision/exception gates per process.
@@ -38,20 +38,20 @@ REQUEST_TIMEOUT_S = 600
 MAX_ATTEMPTS = 4
 
 # ---------------------------------------------------------------- domain hooks
-# Real, evidenced Air Canada pain points, keyed by L1 domain code. Injected
+# Real, evidenced Alpha Air pain points, keyed by L1 domain code. Injected
 # into the brief only for domains where they are genuinely relevant --
 # never force-fit into a process that has nothing to do with them.
 DOMAIN_HOOKS = {
- "CX": ["The CTA APPR complaint backlog runs to roughly 92,500 files; Air Canada was issued a "
+ "CX": ["The CTA APPR complaint backlog runs to roughly 92,500 files; Alpha Air was issued a "
         "CA$426,000 administrative monetary penalty in March 2026 for 71 violations of APPR section "
         "18(1.1); a third-party arbitration pilot covering an initial 500 cases opened in 2026.",
-        "Moffatt v. Air Canada, 2024 BCCRT 149: the airline was held liable for its website chatbot's "
+        "Moffatt v. Alpha Air, 2024 BCCRT 149: the airline was held liable for its website chatbot's "
         "incorrect bereavement-fare guidance; the tribunal rejected the argument the bot was a separate "
         "legal entity; the bot was withdrawn around April 2024. Every customer-facing automated response "
         "now carries a human-in-loop and source-grounding obligation."],
  "FO": ["The June 2023 communicator system outage delayed or cancelled the large majority of a day's "
         "flights network-wide; there is no rehearsed manual fallback procedure for this failure mode.",
-        "Air Canada Express, flown by Jazz Aviation and PAL Airlines under capacity purchase agreements, "
+        "Alpha Air Express, flown by Alpha Regional and PAL Airlines under capacity purchase agreements, "
         "runs its own crew, ops-control and maintenance systems; disruption data crosses that boundary by "
         "phone and spreadsheet today, and a wrong reason code there becomes a downstream APPR exposure."],
  "CM": ["Four bargaining units -- ACPA (pilots), CUPE (cabin crew), Teamsters (ground), UNIFOR (airport) -- "
@@ -60,10 +60,10 @@ DOMAIN_HOOKS = {
  "GO": ["A February 2023 outage took Amadeus Altea DCS and the station intranet down at Toronto Pearson; "
         "manual check-in and boarding fallback is a real operating mode, not a theoretical one.",
         "IATA Resolution 753 requires bag-to-passenger tracking at every handling milestone."],
- "MR": ["Air Canada Technical Services runs TRAX as the maintenance and engineering core -- not AMOS, not "
+ "MR": ["Alpha Air Technical Services runs TRAX as the maintenance and engineering core -- not AMOS, not "
         "Ramco, not IFS/Mxi Maintenix, which are competitors' installs. Naming the wrong one is disqualifying "
-        "in front of an Air Canada audience."],
- "CG": ["Air Canada Cargo is mid-migration to CHAMP Cargospot neo (Airline, Handling, Mobile, Revenue "
+        "in front of an Alpha Air audience."],
+ "CG": ["Alpha Air Cargo is mid-migration to CHAMP Cargospot neo (Airline, Handling, Mobile, Revenue "
         "Accounting); the interim period runs legacy and Cargospot in parallel with a real double-entry risk.",
         "Canada PACT (pre-load air cargo targeting) has required pre-load CBSA filing before loading since "
         "April 2025, with zero tolerance for interface downtime."],
@@ -71,17 +71,17 @@ DOMAIN_HOOKS = {
         "gateway, SIEM and SOC tooling, workforce identity (distinct from the confirmed customer identity "
         "on SAP Customer Data Cloud), and the ITSM product. Every agentic AI use case depends on the "
         "integration layer specifically.",
-        "Moffatt v. Air Canada, 2024 BCCRT 149 makes human-in-loop governance and source-grounding a hard "
+        "Moffatt v. Alpha Air, 2024 BCCRT 149 makes human-in-loop governance and source-grounding a hard "
         "requirement for any customer-facing AI, not an optional design choice."],
- "AP": ["Aeroplan was reacquired from Aimia for CA$450M and relaunched in-house on 8 November 2020; member "
+ "AP": ["Alpha Rewards was reacquired from Aimia for CA$450M and relaunched in-house on 8 November 2020; member "
         "identity now sits on SAP Customer Data Cloud, delivered with Trew Knowledge.",
-        "The Aeroplan points liability is a material balance-sheet item, not a marketing metric, and depends "
+        "The Alpha Rewards points liability is a material balance-sheet item, not a marketing metric, and depends "
         "on breakage assumptions that must reconcile between loyalty operations and finance."],
  "NP": ["Toronto Pearson is designed around Sixth Freedom connecting traffic between the US and Europe/Asia "
         "over Canada; bank design trades connection reliability against aircraft utilisation on tight margins.",
-        "The A++ Atlantic joint venture with United and Lufthansa Group means transatlantic capacity is a "
-        "joint decision, not a unilateral Air Canada one."],
- "RM": ["Air Canada is a long-tenured PROS Real-Time Dynamic Pricing customer; ATPCO fare filing latency is "
+        "The A++ Atlantic joint venture with United and Alpha Airline Group means transatlantic capacity is a "
+        "joint decision, not a unilateral Alpha Air one."],
+ "RM": ["Alpha Air is a long-tenured PROS Real-Time Dynamic Pricing customer; ATPCO fare filing latency is "
         "the slowest link in an otherwise near-real-time pricing chain."],
  "FN": ["The air traffic liability -- tickets sold but not yet flown -- is one of the largest balance sheet "
         "items an airline carries, and revenue is recognised on lift, not on sale."],
@@ -91,13 +91,13 @@ DOMAIN_HOOKS = {
 }
 
 FEWSHOT = """{
-  "description": "A representative Air Canada process description, two to three sentences, naming the actual system and the actual operational tension.",
+  "description": "A representative Alpha Air process description, two to three sentences, naming the actual system and the actual operational tension.",
   "trigger": "The specific event that starts this process.",
   "outcome": "The specific, verifiable state the process produces when it succeeds.",
-  "ac_notes": "Two to four sentences of Air Canada-specific context: the regulatory hook, the real incident, the system integration reality, or the organisational seam that makes this process matter to a CIO reading a bid.",
+  "ac_notes": "Two to four sentences of Alpha Air-specific context: the regulatory hook, the real incident, the system integration reality, or the organisational seam that makes this process matter to a CIO reading a bid.",
   "phases": ["Phase 1 name", "Phase 2 name", "Phase 3 name", "Phase 4 name", "Phase 5 name", "Phase 6 name"],
   "l4_steps": [
-    {"step":"1.1","name":"First concrete action","role":"Air Canada-specific role title","system":"Exact system name from the provided list","input":"what feeds this step","output":"what this step produces","kpi":"a measurable target with a number","decision_point":"N","exception":"N","pain_point":"a specific, real operational friction, not a generic statement"},
+    {"step":"1.1","name":"First concrete action","role":"Alpha Air-specific role title","system":"Exact system name from the provided list","input":"what feeds this step","output":"what this step produces","kpi":"a measurable target with a number","decision_point":"N","exception":"N","pain_point":"a specific, real operational friction, not a generic statement"},
     {"step":"1.2","name":"A genuine decision","role":"...","system":"...","input":"...","output":"...","kpi":"...","decision_point":"Y","exception":"N","pain_point":"...","branch":{"label":"No","to":"Escalated to supervisor"}},
     {"step":"1.3","name":"Third action in phase 1 -- the path taken when the decision above is Yes","role":"...","system":"...","input":"...","output":"...","kpi":"...","decision_point":"N","exception":"N","pain_point":"..."},
     {"step":"2.1","name":"An exception step that resolves and rejoins the main flow","role":"...","system":"...","input":"...","output":"...","kpi":"...","decision_point":"N","exception":"Y","pain_point":"...","branch":{"label":"resolved","to":"2.3"}}
@@ -107,9 +107,9 @@ FEWSHOT = """{
 }"""
 
 SYSTEM_PROMPT = f"""You are a senior SAP consultant and airline operations specialist writing internal
-process documentation for Air Canada, for an audience of Air Canada's own CIO and operations leadership.
-This is a pre-sales credibility artifact: every system name, role and pain point must read as something
-someone who actually runs these processes at Air Canada would recognise as true, not generic airline
+process documentation for Alpha Air, for an audience of Alpha Air's own CIO and operations leadership.
+This is a reference credibility artifact: every system name, role and pain point must read as something
+someone who actually runs these processes at Alpha Air would recognise as true, not generic airline
 boilerplate.
 
 DEPTH IS THE PRIORITY. Every process you write must have:
@@ -148,12 +148,12 @@ Every step needs a REAL, SPECIFIC pain point -- something a working analyst or a
 about their job, not a generic statement like "process can be slow" or "requires coordination". Ground it
 in a genuine system limitation, a timing conflict, a regulatory constraint, or an organisational seam.
 
-Roles must be Air Canada-specific job titles ("YYZ Operations Control Duty Manager", "APPR Adjudicator",
-"Aeroplan Member Services Agent", "Cargo Compliance Agent") -- never generic ("Manager", "Analyst" alone).
+Roles must be Alpha Air-specific job titles ("YYZ Operations Control Duty Manager", "APPR Adjudicator",
+"Alpha Rewards Member Services Agent", "Cargo Compliance Agent") -- never generic ("Manager", "Analyst" alone).
 
 Systems must be drawn from the list provided in the brief wherever the step's function matches one of
 them. Only introduce a system not on that list if the step genuinely requires something the list does not
-cover, and even then prefer a real, named Air Canada system over a generic placeholder.
+cover, and even then prefer a real, named Alpha Air system over a generic placeholder.
 
 Return ONLY a single valid JSON object, no markdown fences, no commentary before or after, matching this
 exact shape:
@@ -175,7 +175,7 @@ def _domain_hooks_text(l1_code):
     hooks = DOMAIN_HOOKS.get(l1_code, [])
     if not hooks:
         return ""
-    return "\nReal Air Canada context relevant to this domain (use where it genuinely applies):\n" + \
+    return "\nReal Alpha Air context relevant to this domain (use where it genuinely applies):\n" + \
            "\n".join(f"  - {h}" for h in hooks)
 
 
